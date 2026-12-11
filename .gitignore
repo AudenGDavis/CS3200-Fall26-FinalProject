@@ -3,3 +3,6 @@
 
 # stupid files macs add - auden
 .DS_Store
+
+# extra backups for mysql files
+*.bak
