@@ -21,8 +21,9 @@ CREATE TABLE station (
 -- StationCoordinate
 DROP TABLE IF EXISTS stationCoordinate;
 CREATE TABLE stationCoordinate (
-  coordinate_id int PRIMARY KEY,
-  station_id INT PRIMARY KEY,
+  station_coordinate_id INT PRIMARY KEY,
+  coordinate_id INT NOT NULL,
+  station_id INT NOT NULL,
   moved_as_of DATETIME DEFAULT NULL,
   CONSTRAINT fk_coordinate FOREIGN KEY (coordinate_id) REFERENCES coordinate (coordinate_id),
   CONSTRAINT fk_station FOREIGN KEY (station_id) REFERENCES station (station_id)
