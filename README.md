@@ -117,6 +117,42 @@ Applies to April–December 2023 and every available month in 2024. New rideable
 </tr>
 </table>
 
+## Data Processing
+
+Because of the varying format of the data, it is important to pre-process the data in python rather than deal with it in SQL scripts. To process this, the data is fed through a python script that standardizes column names and outputs the csv's with in /data_processed.
+
+- **start_station:** a.k.a `Start station name`, `start station name`, `"start station name"`, `start_station_name`, `"start_station_name"`
+- **start_time:** a.k.a `Start date`, `starttime`, `"starttime"`, `started_at`, `"started_at"`
+- **start_longitude:** a.k.a `start station longitude`, `"start station longitude"`, `start_lng`, `"start_lng"`
+- **start_latitude:** a.k.a `start station latitude`, `"start station latitude"`, `start_lat`, `"start_lat"`
+- **end_station:** a.k.a `End station name`, `end station name`, `"end station name"`, `end_station_name`, `"end_station_name"`
+- **end_time:** a.k.a `End date`, `stoptime`, `"stoptime"`, `ended_at`, `"ended_at"`
+- **end_longitude:** a.k.a `end station longitude`, `"end station longitude"`, `end_lng`, `"end_lng"`
+- **end_latitude:** a.k.a `end station latitude`, `"end station latitude"`, `end_lat`, `"end_lat"`
+- **member_status:** a.k.a `Member type`, `usertype`, `"usertype"`, `member_casual`, `"member_casual"`
+- **bike_type:** a.k.a `rideable_type`, `"rideable_type"`
+- **gender (nullable):** a.k.a `Gender`, `gender`, `"gender"`
+- **zip_code (nullable):** a.k.a `Zip code`, `postal code`, `"postal code"`
+- **birth_year (nullable):** a.k.a `birth year`, `"birth year"`
+- **bike_id (nullable):** a.k.a `Bike number`, `bikeid`, `"bikeid"`
+
+Gender values are written as `male` or `female`; source values `0`, `NULL`, `\N`, and blanks are written as blank. `NULL` and `\N` values in other retained attributes are also written as blank.
+
+Only the attributes listed above are retained. Other fields, such as station IDs and trip duration, are dropped because they are not used in the database.
+
+
+The `./process` shell script wraps `process_data.py` and accepts one or more `.csv` files or directories, recursively searching directories for CSV files. All files are output to `./data_processed` with no subfolders. Processed filenames are prefixed with `processed_`.
+
+
+```
+$ ./process */data/file.csv
+
+$ ./process */data/file1.csv */file2.csv
+
+$ ./process */data
+```
+
+
 ## Helpful Queries
 
 ### Get Stations and their Location
