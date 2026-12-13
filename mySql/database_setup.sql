@@ -64,7 +64,7 @@ CREATE TABLE ride (
   bike_id INT,
   rider_type_id INT NOT NULL,
   zipcode VARCHAR(4),
-  gender ENUM("Male", "Female"),
+  gender ENUM("male", "female"),
   CONSTRAINT fk_start_station FOREIGN KEY (start_station_id) REFERENCES station (station_id),
   CONSTRAINT fk_end_station FOREIGN KEY (end_station_id) REFERENCES station (station_id),
   CONSTRAINT fk_bike_ride FOREIGN KEY (bike_id) REFERENCES bike (bike_id),
