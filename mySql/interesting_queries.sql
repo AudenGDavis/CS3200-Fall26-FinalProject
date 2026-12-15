@@ -93,3 +93,84 @@ JOIN riderType AS rt
   ON rt.rider_type_id = r.rider_type_id
 GROUP BY HOUR(r.start_time), rt.rider_type_name
 ORDER BY start_hour, ride_count DESC;
+
+-- rank station traffic for 2024
+WITH station_traffic AS (
+  SELECT start_station_id AS station_id
+  FROM ride
+  WHERE start_time >= '2024-01-01'
+    AND start_time < '2025-01-01'
+
+  UNION ALL
+
+  SELECT end_station_id AS station_id
+  FROM ride
+  WHERE end_time >= '2024-01-01'
+    AND end_time < '2025-01-01'
+),
+traffic_totals AS (
+  SELECT station_id, COUNT(*) AS ride_count
+  FROM station_traffic
+  GROUP BY station_id
+),
+ranked_stations AS (
+  SELECT
+    s.station_id,
+    s.station_name,
+    t.ride_count,
+    DENSE_RANK() OVER (ORDER BY t.ride_count DESC) AS traffic_rank
+  FROM traffic_totals AS t
+  JOIN station AS s
+    ON s.station_id = t.station_id
+)
+SELECT station_id, station_name, ride_count, traffic_rank
+FROM ranked_stations
+ORDER BY traffic_rank, station_name;
+
+-- find bike types with above-average ride duration
+SELECT
+  bt.bike_type_name,
+  COUNT(*) AS ride_count,
+  ROUND(AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)), 1) AS average_minutes
+FROM ride AS r
+JOIN bike AS b
+  ON b.bike_id = r.bike_id
+JOIN bikeType AS bt
+  ON bt.bike_type_id = r.bike_type_id
+WHERE r.end_time >= r.start_time
+GROUP BY bt.bike_type_id, bt.bike_type_name
+HAVING AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)) > (
+  SELECT AVG(TIMESTAMPDIFF(MINUTE, start_time, end_time))
+  FROM ride
+  WHERE end_time >= start_time
+)
+ORDER BY average_minutes DESC;
+
+-- compare monthly rider-type distribution
+WITH monthly_totals AS (
+  SELECT
+    DATE_FORMAT(r.start_time, '%Y-%m') AS ride_month,
+    r.rider_type_id,
+    COUNT(*) AS ride_count
+  FROM ride AS r
+  WHERE r.start_time >= '2024-01-01'
+    AND r.start_time < '2025-01-01'
+  GROUP BY DATE_FORMAT(r.start_time, '%Y-%m'), r.rider_type_id
+)
+SELECT
+  m.ride_month,
+  rt.rider_type_name,
+  m.ride_count,
+  SUM(m.ride_count) OVER (
+    PARTITION BY m.ride_month
+  ) AS monthly_ride_count,
+  ROUND(
+    100 * m.ride_count / SUM(m.ride_count) OVER (
+      PARTITION BY m.ride_month
+    ),
+    1
+  ) AS percent_of_month
+FROM monthly_totals AS m
+JOIN riderType AS rt
+  ON rt.rider_type_id = m.rider_type_id
+ORDER BY m.ride_month, percent_of_month DESC;

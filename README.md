@@ -335,7 +335,7 @@ LIMIT 100;
 | Linear Park - Mass. Ave. at Cameron Ave. | Davis Square | 20 | 2.7 |
 | Commonwealth Ave at Agganis Way | 700 Commonwealth Ave. | 20 | 6.8 |
 | One Kendall Square at Hampshire St / Portland St | Ames St at Main St | 19 | 3.4 |
-| ...|
+| ... |
 
 ### 6. Compare Usage by Hour and Rider Type
 
@@ -367,4 +367,138 @@ ORDER BY start_hour, ride_count DESC;
 | 1 | casual | 15 |
 | 2 | Subscriber | 325 |
 | 2 | Customer | 97 |
-| ...|
+| ... |
+
+### 7. Rank Station Traffic for 2024
+
+Combines starting and ending rides, totals traffic per station, joins station names, and ranks stations by 2024 activity.
+
+```sql
+WITH station_traffic AS (
+  SELECT start_station_id AS station_id
+  FROM ride
+  WHERE start_time >= '2024-01-01'
+    AND start_time < '2025-01-01'
+
+  UNION ALL
+
+  SELECT end_station_id AS station_id
+  FROM ride
+  WHERE end_time >= '2024-01-01'
+    AND end_time < '2025-01-01'
+),
+traffic_totals AS (
+  SELECT station_id, COUNT(*) AS ride_count
+  FROM station_traffic
+  GROUP BY station_id
+),
+ranked_stations AS (
+  SELECT
+    s.station_id,
+    s.station_name,
+    t.ride_count,
+    DENSE_RANK() OVER (ORDER BY t.ride_count DESC) AS traffic_rank
+  FROM traffic_totals AS t
+  JOIN station AS s
+    ON s.station_id = t.station_id
+)
+SELECT station_id, station_name, ride_count, traffic_rank
+FROM ranked_stations
+ORDER BY traffic_rank, station_name;
+```
+
+##### Results
+
+| station_id | station_name | ride_count | traffic_rank |
+|---|---|---|---|
+| 481 | Nashua Street at Red Auerbach Way | 67 | 1 |
+| 44 | Ames St at Main St | 59 | 2 |
+| 247 | Davis Square | 49 | 3 |
+| 208 | Commonwealth Ave at Agganis Way | 48 | 4 |
+| 700 | Washington St at Rutland St | 43 | 5 |
+| 395 | Kendall T | 41 | 6 |
+| 453 | Maverick St at Massport Path | 41 | 6 |
+| 419 | Longwood Ave at Binney St | 40 | 7 |
+| 593 | South Station - 700 Atlantic Ave | 38 | 8 |
+| 458 | Medford Sq - Riverside Ave at River St | 36 | 9 |
+| ... |
+
+### 8. Find Bike Types with Above-Average Ride Duration
+
+Joins ride, bike, and bike type records, calculates the average ride duration for each bike type, and compares it with the database-wide average.
+
+```sql
+SELECT
+  bt.bike_type_name,
+  COUNT(*) AS ride_count,
+  ROUND(AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)), 1) AS average_minutes
+FROM ride AS r
+JOIN bike AS b
+  ON b.bike_id = r.bike_id
+JOIN bikeType AS bt
+  ON bt.bike_type_id = r.bike_type_id
+WHERE r.end_time >= r.start_time
+GROUP BY bt.bike_type_id, bt.bike_type_name
+HAVING AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)) > (
+  SELECT AVG(TIMESTAMPDIFF(MINUTE, start_time, end_time))
+  FROM ride
+  WHERE end_time >= start_time
+)
+ORDER BY average_minutes DESC;
+```
+
+##### Results
+
+| bike_type_name | ride_count | average_minutes |
+|---|---|---|
+| unknown | 10081 | 100.2 |
+
+### 9. Compare Monthly Rider-Type Distribution
+
+Uses monthly aggregation and window functions to show each rider type's ride count and percentage of all rides for that month.
+
+```sql
+WITH monthly_totals AS (
+  SELECT
+    DATE_FORMAT(r.start_time, '%Y-%m') AS ride_month,
+    r.rider_type_id,
+    COUNT(*) AS ride_count
+  FROM ride AS r
+  WHERE r.start_time >= '2024-01-01'
+    AND r.start_time < '2025-01-01'
+  GROUP BY DATE_FORMAT(r.start_time, '%Y-%m'), r.rider_type_id
+)
+SELECT
+  m.ride_month,
+  rt.rider_type_name,
+  m.ride_count,
+  SUM(m.ride_count) OVER (
+    PARTITION BY m.ride_month
+  ) AS monthly_ride_count,
+  ROUND(
+    100 * m.ride_count / SUM(m.ride_count) OVER (
+      PARTITION BY m.ride_month
+    ),
+    1
+  ) AS percent_of_month
+FROM monthly_totals AS m
+JOIN riderType AS rt
+  ON rt.rider_type_id = m.rider_type_id
+ORDER BY m.ride_month, percent_of_month DESC;
+```
+
+##### Results
+
+| ride_month | rider_type_name | ride_count | monthly_ride_count | percent_of_month |
+|---|---|---|---|---|
+| 2024-01 | member | 89 | 99 | 89.9 |
+| 2024-01 | casual | 10 | 99 | 10.1 |
+| 2024-02 | member | 79 | 99 | 79.8 |
+| 2024-02 | casual | 20 | 99 | 20.2 |
+| 2024-03 | member | 86 | 99 | 86.9 |
+| 2024-03 | casual | 13 | 99 | 13.1 |
+| 2024-04 | member | 62 | 99 | 62.6 |
+| 2024-04 | casual | 37 | 99 | 37.4 |
+| 2024-05 | member | 76 | 99 | 76.8 |
+| 2024-05 | casual | 23 | 99 | 23.2 |
+| ... |
