@@ -1,3 +1,5 @@
+USE blue_bike;
+
 -- What is the most recently added location for each station?
 SELECT
   s.station_id,
