@@ -145,11 +145,11 @@ The `./process` shell script wraps `process_data.py` and accepts one or more `.c
 
 
 ```
-$ ./process */data/file.csv
+$ ./process file1.csv
 
-$ ./process */data/file1.csv */file2.csv
+$ ./process file1.csv file2.csv file3.csv
 
-$ ./process */data
+$ ./process data_directory
 ```
 
 To load the processed CSVs in MySQL Workbench, run [database_setup.sql](./mySql/database_setup.sql) first, then execute the entire [database_load_data.sql](./mySql/database_load_data.sql) file with `LOAD DATA LOCAL INFILE` enabled. It imports the listed CSVs and calls a stored procedure to populate the tables. Unnamed station endpoints are assigned an `Unknown station` placeholder. The file list covers the CSVs currently in `data_processed`; update it if that set changes.
@@ -157,43 +157,214 @@ To load the processed CSVs in MySQL Workbench, run [database_setup.sql](./mySql/
 
 ## Helpful Queries
 
-### Get Stations and their Location
+**the following qeuries used the data sample from data_test*
 
-Fetches all stations and their coordinates, can filter specify stations by coordiate range.
+### 1. Fetch Most Recent Station Locations
 
-```
-# SQL query here
-```
+Reports each station's most recent known latitude and longitude.
 
-### Get Stations, their location, and traffic levels
-
-Fetches all stations and their coordinates, can filter specify stations by coordiate range, date range, and traffic threshold.
-
-```
-# SQL query here
-```
-
-### Get Rides
-
-Fetch rides' info including the bike type, data/time, start and end station, and rider type. Can also filter by all of those categories.
-
-```
-# SQL query here
-```
-
-### Aggregate Ride by Data
-
-Aggregate bike traffic by time range and return the quanties. Can filter by every attribute as before.
-
-```
-# SQL query here
+```sql
+SELECT
+  s.station_id,
+  s.station_name,
+  c.latitude,
+  c.longitude,
+  sc.moved_as_of
+FROM station AS s
+JOIN stationCoordinate AS sc
+  ON sc.station_id = s.station_id
+JOIN coordinate AS c
+  ON c.coordinate_id = sc.coordinate_id
+WHERE sc.moved_as_of = (
+  SELECT MAX(moved_as_of)
+  FROM stationCoordinate
+  WHERE station_id = s.station_id
+)
+ORDER BY s.station_name;
 ```
 
-### Compare Gender Ridership (Pre 2020 only)
+#### Results
 
-Compare ridership by gender. Can filter by every attribute as before.
+| station_id | station_name | latitude | longitude | moved_as_of |
+|---|---|---|---|---|
+| 1 | 1200 Beacon St | 42.344050 | -71.115112 | 2026-07-18 13:11:35 |
+| 2 | 125 Cambridgepark Dr | 42.395857 | -71.145108 | 2026-07-08 19:08:55 |
+| 3 | 160 Arsenal | 42.364664 | -71.175694 | 2023-06-18 09:44:47 |
+| 4 | 160 Arsenal St | 42.364664 | -71.175694 | 2024-11-02 15:30:43 |
+| 5 | 175 N Harvard St | 42.364475 | -71.128408 | 2024-07-06 20:39:10 |
+| 6 | 18 Dorrance Warehouse | 42.387151 | -71.075978 | 2015-04-01 08:51:39 |
+| 7 | 191 Beacon St | 42.380378 | -71.108871 | 2025-09-08 12:51:52 |
+| 8 | 2 Hummingbird Lane at Olmsted Green | 42.288870 | -71.095003 | 2023-08-25 02:43:17 |
+| 9 | 30 Dane St | 42.380947 | -71.103978 | 2025-11-29 09:39:31 |
+| 10 | 300 Summer St | 42.349784 | -71.048935 | 2025-03-22 17:59:45 |
+| ...|
 
+### 2. Fetch Station Traffic for 2024
+
+Fetch station names and the number of rides starting or ending at each station during 2024.
+
+```sql
+SELECT
+  s.station_id,
+  s.station_name,
+  COUNT(*) AS ride_count
+FROM station AS s
+JOIN (
+  SELECT start_station_id AS station_id
+  FROM ride
+  WHERE start_time >= '2024-01-01'
+    AND start_time < '2025-01-01'
+  UNION ALL
+  SELECT end_station_id AS station_id
+  FROM ride
+  WHERE end_time >= '2024-01-01'
+    AND end_time < '2025-01-01'
+) AS station_traffic
+  ON station_traffic.station_id = s.station_id
+GROUP BY s.station_id, s.station_name
+ORDER BY ride_count DESC, s.station_name;
 ```
-# SQL query here
+
+#### Results
+
+| station_id | station_name | ride_count |
+|---|---|---|
+| 481 | Nashua Street at Red Auerbach Way | 67 |
+| 44 | Ames St at Main St | 59 |
+| 247 | Davis Square | 49 |
+| 208 | Commonwealth Ave at Agganis Way | 48 |
+| 700 | Washington St at Rutland St | 43 |
+| 395 | Kendall T | 41 |
+| 453 | Maverick St at Massport Path | 41 |
+| 419 | Longwood Ave at Binney St | 40 |
+| 593 | South Station - 700 Atlantic Ave | 38 |
+| 458 | Medford Sq - Riverside Ave at River St | 36 |
+| ...|
+
+### 3. Compare Gender Ridership Before 2020
+
+Compare male and female ridership
+
+```sql
+SELECT
+  r.gender,
+  COUNT(*) AS ride_count
+FROM ride AS r
+WHERE r.start_time < '2020-01-01'
+GROUP BY r.gender
+ORDER BY ride_count DESC;
 ```
 
+#### Results
+
+| gender | ride_count |
+|---|---|
+| male | 4300 |
+| female | 1132 |
+| NULL | 904 |
+
+### 4. Compare Age Ridership Before 2020
+
+Compare different aged riders during 2019.
+
+```sql
+SELECT
+  CASE
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 18 AND 24 THEN '18-24'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 25 AND 34 THEN '25-34'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 35 AND 44 THEN '35-44'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 45 AND 54 THEN '45-54'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 55 AND 64 THEN '55-64'
+    WHEN YEAR(r.start_time) - r.birth_year >= 65 THEN '65+'
+    ELSE 'Other'
+  END AS age_range,
+  COUNT(*) AS ride_count
+FROM ride AS r
+WHERE r.start_time >= '2019-01-01'
+  AND r.start_time < '2020-01-01'
+  AND r.birth_year IS NOT NULL
+GROUP BY age_range
+ORDER BY MIN(YEAR(r.start_time) - r.birth_year);
+```
+
+#### Results
+
+| age_range | ride_count |
+|---|---|
+| Other | 2 |
+| 18-24 | 260 |
+| 25-34 | 498 |
+| 35-44 | 139 |
+| 45-54 | 219 |
+| 55-64 | 64 |
+| 65+ | 6 |
+
+### 5. Find the Most Popular Routes
+
+Reports the busiest start-and-end station pairs, useful for identifying common travel corridors.
+
+```sql
+SELECT
+  start_station.station_name AS start_station,
+  end_station.station_name AS end_station,
+  COUNT(*) AS ride_count,
+  ROUND(AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)), 1) AS average_minutes
+FROM ride AS r
+JOIN station AS start_station
+  ON start_station.station_id = r.start_station_id
+JOIN station AS end_station
+  ON end_station.station_id = r.end_station_id
+GROUP BY r.start_station_id, r.end_station_id,
+         start_station.station_name, end_station.station_name
+HAVING COUNT(*) >= 1
+ORDER BY ride_count DESC
+LIMIT 100;
+```
+
+##### Results
+
+| start_station | end_station | ride_count | average_minutes |
+|---|---|---|---|
+| Teele Square | Davis Square | 37 | 3.3 |
+| Pier 4 Blvd at Autumn Ln | South Station - 700 Atlantic Ave | 36 | 6.5 |
+| Porter Square Station | One Kendall Square at Hampshire St / Portland St | 30 | 12.9 |
+| MIT at Mass Ave / Amherst St | MIT Pacific St at Purrington St | 23 | 4.3 |
+| Back Bay T Stop - Dartmouth St at Stuart St | Washington St at Rutland St | 22 | 6.1 |
+| Ames St at Main St | Central Square at Mass Ave / Essex St | 21 | 7.4 |
+| MIT at Mass Ave / Amherst St | Beacon St at Massachusetts Ave | 21 | 6.3 |
+| Linear Park - Mass. Ave. at Cameron Ave. | Davis Square | 20 | 2.7 |
+| Commonwealth Ave at Agganis Way | 700 Commonwealth Ave. | 20 | 6.8 |
+| One Kendall Square at Hampshire St / Portland St | Ames St at Main St | 19 | 3.4 |
+| ...|
+
+### 6. Compare Usage by Hour and Rider Type
+
+Shows how member and casual ridership varies by hour of the day.
+
+```sql
+SELECT
+  HOUR(r.start_time) AS start_hour,
+  rt.rider_type_name,
+  COUNT(*) AS ride_count
+FROM ride AS r
+JOIN riderType AS rt
+  ON rt.rider_type_id = r.rider_type_id
+GROUP BY HOUR(r.start_time), rt.rider_type_name
+ORDER BY start_hour, ride_count DESC;
+```
+
+##### Results
+
+| start_hour | rider_type_name | ride_count |
+|---|---|---|
+| 0 | Subscriber | 3655 |
+| 0 | Customer | 1349 |
+| 0 | member | 24 |
+| 0 | casual | 10 |
+| 1 | Subscriber | 896 |
+| 1 | Customer | 356 |
+| 1 | member | 15 |
+| 1 | casual | 15 |
+| 2 | Subscriber | 325 |
+| 2 | Customer | 97 |
+| ...|
