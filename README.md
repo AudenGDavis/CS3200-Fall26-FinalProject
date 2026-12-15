@@ -145,11 +145,11 @@ The `./process` shell script wraps `process_data.py` and accepts one or more `.c
 
 
 ```
-$ ./process */data/file.csv
+$ ./process file1.csv
 
-$ ./process */data/file1.csv */file2.csv
+$ ./process file1.csv file2.csv file3.csv
 
-$ ./process */data
+$ ./process data_directory
 ```
 
 To load the processed CSVs in MySQL Workbench, run [database_setup.sql](./mySql/database_setup.sql) first, then execute the entire [database_load_data.sql](./mySql/database_load_data.sql) file with `LOAD DATA LOCAL INFILE` enabled. It imports the listed CSVs and calls a stored procedure to populate the tables. Unnamed station endpoints are assigned an `Unknown station` placeholder. The file list covers the CSVs currently in `data_processed`; update it if that set changes.
@@ -157,43 +157,163 @@ To load the processed CSVs in MySQL Workbench, run [database_setup.sql](./mySql/
 
 ## Helpful Queries
 
-### Get Stations and their Location
+### Fetch Most Recent Station Locations
 
-Fetches all stations and their coordinates, can filter specify stations by coordiate range.
+Reports each station's most recent known latitude and longitude.
 
-```
-# SQL query here
-```
-
-### Get Stations, their location, and traffic levels
-
-Fetches all stations and their coordinates, can filter specify stations by coordiate range, date range, and traffic threshold.
-
-```
-# SQL query here
-```
-
-### Get Rides
-
-Fetch rides' info including the bike type, data/time, start and end station, and rider type. Can also filter by all of those categories.
-
-```
-# SQL query here
-```
-
-### Aggregate Ride by Data
-
-Aggregate bike traffic by time range and return the quanties. Can filter by every attribute as before.
-
-```
-# SQL query here
+```sql
+SELECT
+  s.station_id,
+  s.station_name,
+  c.latitude,
+  c.longitude,
+  sc.moved_as_of
+FROM station AS s
+JOIN stationCoordinate AS sc
+  ON sc.station_id = s.station_id
+JOIN coordinate AS c
+  ON c.coordinate_id = sc.coordinate_id
+WHERE sc.moved_as_of = (
+  SELECT MAX(moved_as_of)
+  FROM stationCoordinate
+  WHERE station_id = s.station_id
+)
+ORDER BY s.station_name;
 ```
 
-### Compare Gender Ridership (Pre 2020 only)
+### Fetch Station Traffic for 2024
 
-Compare ridership by gender. Can filter by every attribute as before.
+Fetch station names and the number of rides starting or ending at each station during 2024.
 
+```sql
+SELECT
+  s.station_id,
+  s.station_name,
+  COUNT(*) AS ride_count
+FROM station AS s
+JOIN (
+  SELECT start_station_id AS station_id
+  FROM ride
+  WHERE start_time >= '2024-01-01'
+    AND start_time < '2025-01-01'
+  UNION ALL
+  SELECT end_station_id AS station_id
+  FROM ride
+  WHERE end_time >= '2024-01-01'
+    AND end_time < '2025-01-01'
+) AS station_traffic
+  ON station_traffic.station_id = s.station_id
+GROUP BY s.station_id, s.station_name
+ORDER BY ride_count DESC, s.station_name;
 ```
-# SQL query here
+
+### Get Rides with Example Filters
+
+Fetch ride details for rides starting at station 1 and ending at station 2 in January 2024.
+
+```sql
+SELECT
+  r.ride_id,
+  r.start_time,
+  r.end_time,
+  start_station.station_name AS start_station,
+  end_station.station_name AS end_station,
+  bt.bike_type_name,
+  rt.rider_type_name
+FROM ride AS r
+JOIN station AS start_station
+  ON start_station.station_id = r.start_station_id
+JOIN station AS end_station
+  ON end_station.station_id = r.end_station_id
+JOIN bikeType AS bt
+  ON bt.bike_type_id = r.bike_type_id
+JOIN riderType AS rt
+  ON rt.rider_type_id = r.rider_type_id
+WHERE r.start_station_id = 1
+  AND r.end_station_id = 2
+  AND r.start_time >= '2024-01-01'
+  AND r.start_time < '2024-02-01'
+ORDER BY r.start_time DESC;
 ```
 
+### Compare Gender Ridership Before 2020
+
+Compare male ridership across the example bike and rider types for rides starting at station 1 and ending at station 2.
+
+```sql
+SELECT
+  r.gender,
+  COUNT(*) AS ride_count
+FROM ride AS r
+WHERE r.start_time < '2020-01-01'
+  AND r.gender = 'male'
+  AND r.bike_type_id = 1
+  AND r.rider_type_id = 1
+  AND r.start_station_id = 1
+  AND r.end_station_id = 2
+GROUP BY r.gender
+ORDER BY ride_count DESC;
+```
+
+### Compare Age Ridership Before 2020
+
+Compare 25-34 year-old riders during 2019. This is an example age and date filter.
+
+```sql
+SELECT
+  CASE
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 18 AND 24 THEN '18-24'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 25 AND 34 THEN '25-34'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 35 AND 44 THEN '35-44'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 45 AND 54 THEN '45-54'
+    WHEN YEAR(r.start_time) - r.birth_year BETWEEN 55 AND 64 THEN '55-64'
+    WHEN YEAR(r.start_time) - r.birth_year >= 65 THEN '65+'
+    ELSE 'Other'
+  END AS age_range,
+  COUNT(*) AS ride_count
+FROM ride AS r
+WHERE r.start_time >= '2019-01-01'
+  AND r.start_time < '2020-01-01'
+  AND r.birth_year IS NOT NULL
+  AND YEAR(r.start_time) - r.birth_year BETWEEN 25 AND 34
+GROUP BY age_range
+ORDER BY MIN(YEAR(r.start_time) - r.birth_year);
+```
+
+### Find the Most Popular Routes
+
+Reports the busiest start-and-end station pairs, useful for identifying common travel corridors.
+
+```sql
+SELECT
+  start_station.station_name AS start_station,
+  end_station.station_name AS end_station,
+  COUNT(*) AS ride_count,
+  ROUND(AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)), 1) AS average_minutes
+FROM ride AS r
+JOIN station AS start_station
+  ON start_station.station_id = r.start_station_id
+JOIN station AS end_station
+  ON end_station.station_id = r.end_station_id
+GROUP BY r.start_station_id, r.end_station_id,
+         start_station.station_name, end_station.station_name
+HAVING COUNT(*) >= 1
+ORDER BY ride_count DESC
+LIMIT 100;
+```
+
+### Compare Usage by Hour and Rider Type
+
+Shows how member and casual ridership varies by hour of the day.
+
+```sql
+SELECT
+  HOUR(r.start_time) AS start_hour,
+  rt.rider_type_name,
+  COUNT(*) AS ride_count
+FROM ride AS r
+JOIN riderType AS rt
+  ON rt.rider_type_id = r.rider_type_id
+GROUP BY HOUR(r.start_time), rt.rider_type_name
+ORDER BY start_hour, ride_count DESC;
+```

@@ -217,6 +217,7 @@ SELECT
       THEN STR_TO_DATE(TRIM(end_time), '%Y-%m-%d %H:%i:%s.%f')
     ELSE STR_TO_DATE(TRIM(end_time), '%Y-%m-%d %H:%i:%s')
   END AS end_time,
+  CAST(NULLIF(TRIM(birth_year), '') AS UNSIGNED) AS birth_year,
   NULLIF(TRIM(start_station), '') AS start_station,
   CAST(NULLIF(TRIM(start_latitude), '') AS DECIMAL(9, 6)) AS start_latitude,
   CAST(NULLIF(TRIM(start_longitude), '') AS DECIMAL(9, 6)) AS start_longitude,
@@ -434,7 +435,8 @@ INSERT INTO ride (
   bike_type_id,
   rider_type_id,
   zipcode,
-  gender
+  gender,
+  birth_year
 )
 SELECT
   rides.load_row_id,
@@ -446,7 +448,8 @@ SELECT
   bike_types.bike_type_id,
   rider_types.rider_type_id,
   rides.zip_code,
-  rides.gender
+  rides.gender,
+  rides.birth_year
 FROM load_normalized_rides AS rides
 LEFT JOIN load_station_dim AS start_stations
   ON start_stations.station_name = rides.start_station
