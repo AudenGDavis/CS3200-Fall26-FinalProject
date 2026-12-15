@@ -1,0 +1,100 @@
+start_time,end_time,start_station,start_latitude,start_longitude,end_station,end_latitude,end_longitude,bike_id,member_status,birth_year,gender
+2017-07-01 00:00:21,2017-07-01 00:08:05,South Station - 700 Atlantic Ave,42.352175,-71.055547,Charles Circle - Charles St at Cambridge St,42.36071444836764,-71.07092812657356,706,Subscriber,1993,male
+2017-07-01 00:00:30,2017-07-01 00:12:00,South Station - 700 Atlantic Ave,42.352175,-71.055547,Newbury St at Hereford St,42.348717,-71.085954,565,Subscriber,1971,male
+2017-07-01 00:01:16,2017-07-01 00:24:14,Packard's Corner - Commonwealth Ave at Brighton Ave,42.352261,-71.123831,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,567,Subscriber,1979,male
+2017-07-01 00:01:28,2017-07-01 00:02:43,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,484,Subscriber,1983,male
+2017-07-01 00:02:06,2017-07-01 00:10:07,Charles st and Beacon St,42.356052,-71.069849,Newbury St at Hereford St,42.348717,-71.085954,48,Subscriber,1984,male
+2017-07-01 00:02:53,2017-07-01 00:09:27,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,11,Subscriber,1983,male
+2017-07-01 00:03:53,2017-07-01 00:08:23,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,364,Subscriber,1993,male
+2017-07-01 00:04:34,2017-07-01 00:25:01,Rowes Wharf at Atlantic Ave,42.357143,-71.050699,Boston City Hall - 28 State St,42.35892,-71.057629,1163,Customer,,
+2017-07-01 00:05:07,2017-07-01 00:25:17,Rowes Wharf at Atlantic Ave,42.357143,-71.050699,Boston City Hall - 28 State St,42.35892,-71.057629,767,Customer,,
+2017-07-01 00:07:34,2017-07-01 00:12:58,Washington St at Lenox St,42.3350989929096,-71.07903778553009,Washington St at Waltham St,42.341522,-71.068922,1062,Subscriber,1979,male
+2017-07-01 00:07:39,2017-07-01 00:13:05,Washington St at Lenox St,42.3350989929096,-71.07903778553009,Washington St at Waltham St,42.341522,-71.068922,1234,Subscriber,1962,male
+2017-07-01 00:07:47,2017-07-01 00:23:03,Commonwealth Ave at Buick St,42.351246,-71.115639,Northeastern University - North Parking Lot,42.341814,-71.090179,254,Subscriber,1997,male
+2017-07-01 00:09:10,2017-07-01 00:13:53,Central Square at Mass Ave / Essex St,42.36507,-71.1031,MIT at Mass Ave / Amherst St,42.3581,-71.093198,841,Subscriber,1996,male
+2017-07-01 00:09:31,2017-07-01 00:16:55,State Street at Channel Center,42.344137,-71.052608,Ink Block - Harrison Ave at Herald St,42.345901,-71.063187,1941,Subscriber,1985,male
+2017-07-01 00:10:59,2017-07-01 00:30:03,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,MIT at Mass Ave / Amherst St,42.3581,-71.093198,506,Subscriber,1979,male
+2017-07-01 00:11:16,2017-07-01 00:16:14,MIT at Mass Ave / Amherst St,42.3581,-71.093198,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,1545,Subscriber,1987,male
+2017-07-01 00:11:23,2017-07-01 00:29:23,Harvard University River Houses at DeWolfe St / Cowperthwaite St,42.36919031768079,-71.11714124679565,Newbury St at Hereford St,42.348717,-71.085954,1280,Subscriber,1989,male
+2017-07-01 00:11:51,2017-07-01 00:36:10,Beacon St at Massachusetts Ave,42.35082680669095,-71.0898108780384,Porter Square Station,42.387995,-71.119084,1384,Subscriber,1991,male
+2017-07-01 00:11:55,2017-07-01 00:36:12,Beacon St at Massachusetts Ave,42.35082680669095,-71.0898108780384,Porter Square Station,42.387995,-71.119084,1747,Subscriber,1991,female
+2017-07-01 00:12:55,2017-07-01 00:23:03,Edwards Playground - Main St at Eden St,42.378965,-71.068607,Cross St at Hanover St,42.362811,-71.056067,1325,Subscriber,1988,male
+2017-07-01 00:13:19,2017-07-01 00:18:26,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,Wilson Square,42.385582,-71.113341,179,Subscriber,1989,male
+2017-07-01 00:13:50,2017-07-01 00:29:32,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,208,Subscriber,1987,female
+2017-07-01 00:14:12,2017-07-01 00:27:48,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3436658245146,-71.08582377433777,370,Subscriber,1988,male
+2017-07-01 00:16:56,2017-07-01 00:21:13,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,155,Subscriber,1985,female
+2017-07-01 00:19:22,2017-07-01 00:25:10,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,76,Subscriber,1995,male
+2017-07-01 00:20:07,2017-07-01 00:35:37,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Burlington Ave at Brookline Ave,42.345733,-71.100694,606,Subscriber,1991,male
+2017-07-01 00:20:38,2017-07-01 00:23:30,Davis Square,42.396969,-71.123024,Linear Park - Mass. Ave. at Cameron Ave. ,42.397828,-71.130516,956,Subscriber,1990,male
+2017-07-01 00:20:53,2017-07-01 00:26:18,Newbury St at Hereford St,42.348717,-71.085954,Beacon St at Massachusetts Ave,42.35082680669095,-71.0898108780384,48,Customer,,
+2017-07-01 00:21:33,2017-07-01 00:26:15,Newbury St at Hereford St,42.348717,-71.085954,Beacon St at Massachusetts Ave,42.35082680669095,-71.0898108780384,23,Customer,,
+2017-07-01 00:22:52,2017-07-01 00:30:10,Boylston St at Massachusetts Ave,42.347265,-71.088088,Tremont St at E Berkeley St,42.345392,-71.069616,1773,Subscriber,1976,male
+2017-07-01 00:23:52,2017-07-01 00:27:52,Chinatown Gate Plaza,42.351356,-71.059367,Congress St at Sleeper St,42.351004495946704,-71.04930013418198,249,Subscriber,1985,male
+2017-07-01 00:26:04,2017-07-01 00:42:37,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,MIT Vassar St,42.355601213279265,-71.10394477844238,37,Subscriber,1985,male
+2017-07-01 00:27:52,2017-07-01 00:40:00,Roxbury Crossing T Stop - Columbus Ave at Tremont St,42.331184,-71.095171,Roxbury Crossing T Stop - Columbus Ave at Tremont St,42.331184,-71.095171,1328,Subscriber,1984,male
+2017-07-01 00:28:13,2017-07-01 00:57:10,Chinatown Gate Plaza,42.351356,-71.059367,Broadway St at Mt Pleasant St,42.386141411639564,-71.07828140258789,864,Subscriber,1985,male
+2017-07-01 00:28:39,2017-07-01 00:43:45,South Station - 700 Atlantic Ave,42.352175,-71.055547,Edwards Playground - Main St at Eden St,42.378965,-71.068607,611,Subscriber,1984,male
+2017-07-01 00:31:11,2017-07-01 00:35:11,Columbus Ave at Massachusetts Ave,42.340542615516355,-71.08138847914233,Boylston St at Massachusetts Ave,42.347265,-71.088088,104,Subscriber,1985,male
+2017-07-01 00:31:36,2017-07-01 00:57:08,Ames St at Main St,42.3625,-71.08822,Beacon St at Washington / Kirkland,42.37842,-71.105668,1069,Subscriber,1982,male
+2017-07-01 00:31:39,2017-07-01 00:44:12,Surface Rd at India St,42.358155,-71.052163,W Broadway at D St,42.3391085,-71.0514432,32,Subscriber,1992,male
+2017-07-01 00:34:49,2017-07-01 00:50:00,MIT at Mass Ave / Amherst St,42.3581,-71.093198,EF - North Point Park,42.369885,-71.069957,506,Subscriber,1979,male
+2017-07-01 00:37:05,2017-07-01 00:41:53,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,454,Subscriber,1992,male
+2017-07-01 00:37:26,2017-07-01 00:49:12,Prudential Center - Belvedere St,42.345959,-71.082578,Brigham Circle - Francis St at Huntington Ave,42.33439781194515,-71.10507935285568,1525,Subscriber,1993,male
+2017-07-01 00:39:30,2017-07-01 00:49:49,Arch St at Franklin St,42.35530156110769,-71.0582560300827,Washington St at Rutland St,42.338514601785995,-71.07404083013535,171,Subscriber,1984,male
+2017-07-01 00:42:22,2017-07-01 00:47:28,MIT Vassar St,42.355601213279265,-71.10394477844238,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,986,Subscriber,1988,male
+2017-07-01 00:44:25,2017-07-01 01:06:31,Lesley University,42.38674802045056,-71.11901879310608,Charles Circle - Charles St at Cambridge St,42.36071444836764,-71.07092812657356,1612,Subscriber,1985,male
+2017-07-01 00:44:29,2017-07-01 01:14:16,Commonwealth Ave at Buick St,42.351246,-71.115639,Charles Circle - Charles St at Cambridge St,42.36071444836764,-71.07092812657356,1107,Subscriber,1997,male
+2017-07-01 00:46:07,2017-07-01 01:02:18,Kendall Street,42.363560158429884,-71.08216792345047,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,294,Subscriber,1988,male
+2017-07-01 00:46:24,2017-07-01 00:55:07,Newbury St at Hereford St,42.348717,-71.085954,Newbury St at Hereford St,42.348717,-71.085954,691,Subscriber,1993,male
+2017-07-01 00:47:41,2017-07-01 00:58:26,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Conway Park - Somerville Avenue,42.383405,-71.107593,382,Customer,,
+2017-07-01 00:50:32,2017-07-01 01:00:44,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,MIT Vassar St,42.355601213279265,-71.10394477844238,1010,Customer,,
+2017-07-01 00:51:07,2017-07-01 00:56:12,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,Soldiers Field Park - 111 Western Ave,42.365064,-71.119233,28,Subscriber,1988,male
+2017-07-01 00:51:43,2017-07-01 00:57:08,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,Lesley University,42.38674802045056,-71.11901879310608,208,Subscriber,1996,female
+2017-07-01 00:51:56,2017-07-01 01:03:09,Cambridge St at Joy St,42.36130407013564,-71.0652096569538,Ames St at Main St,42.3625,-71.08822,594,Subscriber,1989,male
+2017-07-01 00:53:10,2017-07-01 01:05:33,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,1189,Subscriber,1983,female
+2017-07-01 00:53:21,2017-07-01 01:05:55,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,1078,Customer,,
+2017-07-01 00:55:26,2017-07-01 01:23:11,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,State Street at Channel Center,42.344137,-71.052608,155,Subscriber,1990,male
+2017-07-01 00:56:03,2017-07-01 01:05:40,State Street at Channel Center,42.344137,-71.052608,Cross St at Hanover St,42.362811,-71.056067,212,Subscriber,1987,male
+2017-07-01 00:56:33,2017-07-01 01:03:25,Copley Square - Dartmouth St at Boylston St,42.34976701008725,-71.07732653617859,Tremont St at West St,42.354979,-71.063348,1035,Subscriber,1971,female
+2017-07-01 00:58:18,2017-07-01 01:05:29,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,36,Subscriber,1995,male
+2017-07-01 00:58:20,2017-07-01 01:11:46,Egleston Square - Atherton St at Washington St,42.315692,-71.098634,Washington St at Lenox St,42.3350989929096,-71.07903778553009,976,Subscriber,1986,male
+2017-07-01 00:59:22,2017-07-01 02:00:04,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,MIT at Mass Ave / Amherst St,42.3581,-71.093198,437,Customer,,
+2017-07-01 00:59:41,2017-07-01 01:05:15,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,MIT Vassar St,42.355601213279265,-71.10394477844238,986,Subscriber,1994,male
+2017-07-01 01:00:22,2017-07-01 01:26:16,Central Square at Mass Ave / Essex St,42.36507,-71.1031,JFK Crossing at Harvard St. / Thorndike St.,42.346563,-71.128374,1213,Subscriber,1991,female
+2017-07-01 01:01:16,2017-07-01 01:15:21,Davis Square,42.396969,-71.123024,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,637,Subscriber,1992,male
+2017-07-01 01:01:23,2017-07-01 02:00:11,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1912,Customer,,
+2017-07-01 01:02:46,2017-07-01 01:08:47,Surface Rd at India St,42.358155,-71.052163,Congress St at Northern Ave,42.3481,-71.03764,839,Subscriber,1990,male
+2017-07-01 01:03:47,2017-07-01 02:00:19,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,MIT at Mass Ave / Amherst St,42.3581,-71.093198,756,Customer,,
+2017-07-01 01:07:17,2017-07-01 01:14:49,Columbus Ave at Massachusetts Ave,42.340542615516355,-71.08138847914233,Ink Block - Harrison Ave at Herald St,42.345901,-71.063187,1877,Subscriber,1979,male
+2017-07-01 01:07:27,2017-07-01 01:26:16,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,B.U. Central - 725 Comm. Ave.,42.350406,-71.108279,1756,Customer,,
+2017-07-01 01:07:54,2017-07-01 01:26:11,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,B.U. Central - 725 Comm. Ave.,42.350406,-71.108279,1515,Customer,,
+2017-07-01 01:08:18,2017-07-01 01:35:06,Ink Block - Harrison Ave at Herald St,42.345901,-71.063187,Union Square - Somerville,42.379637,-71.095319,960,Customer,,
+2017-07-01 01:08:18,2017-07-01 01:42:55,Ink Block - Harrison Ave at Herald St,42.345901,-71.063187,Conway Park - Somerville Avenue,42.383405,-71.107593,1059,Customer,,
+2017-07-01 01:09:34,2017-07-01 01:17:16,Cross St at Hanover St,42.362811,-71.056067,Warren St at Chelsea St,42.371848,-71.060292,1188,Subscriber,1970,male
+2017-07-01 01:09:49,2017-07-01 01:16:58,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,1569,Subscriber,1988,male
+2017-07-01 01:10:38,2017-07-01 01:17:08,Cross St at Hanover St,42.362811,-71.056067,Warren St at Chelsea St,42.371848,-71.060292,829,Customer,,
+2017-07-01 01:11:47,2017-07-01 02:01:33,Brigham Circle - Francis St at Huntington Ave,42.33439781194515,-71.10507935285568,Yawkey Way at Boylston St.,42.3446808403874,-71.09785348176956,1525,Subscriber,1982,
+2017-07-01 01:12:23,2017-07-01 01:16:45,MIT at Mass Ave / Amherst St,42.3581,-71.093198,MIT Vassar St,42.355601213279265,-71.10394477844238,275,Subscriber,1988,male
+2017-07-01 01:14:22,2017-07-01 01:27:55,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,1733,Subscriber,1989,male
+2017-07-01 01:14:41,2017-07-01 01:45:29,Packard's Corner - Commonwealth Ave at Brighton Ave,42.352261,-71.123831,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1829,Customer,,
+2017-07-01 01:15:10,2017-07-01 01:45:35,Packard's Corner - Commonwealth Ave at Brighton Ave,42.352261,-71.123831,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1182,Customer,,
+2017-07-01 01:15:38,2017-07-01 01:45:32,Packard's Corner - Commonwealth Ave at Brighton Ave,42.352261,-71.123831,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1297,Customer,,
+2017-07-01 01:15:57,2017-07-01 01:45:37,Packard's Corner - Commonwealth Ave at Brighton Ave,42.352261,-71.123831,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1391,Customer,,
+2017-07-01 01:16:35,2017-07-01 01:37:38,Washington St at Lenox St,42.3350989929096,-71.07903778553009,Central Square at Mass Ave / Essex St,42.36507,-71.1031,976,Subscriber,1986,male
+2017-07-01 01:16:32,2017-07-01 01:33:21,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Brighton Center - Washington St at Cambridge St,42.34894857235593,-71.15027189254761,1199,Subscriber,1995,male
+2017-07-01 01:17:28,2017-07-01 01:37:14,MIT at Mass Ave / Amherst St,42.3581,-71.093198,Davis Square,42.396969,-71.123024,1244,Customer,,
+2017-07-01 01:20:03,2017-07-01 01:29:26,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3436658245146,-71.08582377433777,Central Square at Mass Ave / Essex St,42.36507,-71.1031,139,Customer,,
+2017-07-01 01:22:11,2017-07-01 01:26:05,Back Bay T Stop - Dartmouth St at Stuart St,42.34807412317439,-71.07657015323639,Stuart St at Charles St,42.351146,-71.066289,1103,Subscriber,1994,male
+2017-07-01 01:22:42,2017-07-01 01:48:12,Charles Circle - Charles St at Cambridge St,42.36071444836764,-71.07092812657356,Commonwealth Ave at Buick St,42.351246,-71.115639,706,Subscriber,1997,male
+2017-07-01 01:22:47,2017-07-01 02:00:53,South End Library - Tremont St at W Newton St,42.341332,-71.076847,Alewife Station at Russell Field,42.396105,-71.139459,1722,Subscriber,1958,male
+2017-07-01 01:24:46,2017-07-01 01:30:58,MIT at Mass Ave / Amherst St,42.3581,-71.093198,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,841,Subscriber,1993,male
+2017-07-01 01:25:04,2017-07-01 01:36:54,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Davis Square,42.396969,-71.123024,1533,Subscriber,1985,female
+2017-07-01 01:25:15,2017-07-01 01:29:33,State Street at Channel Center,42.344137,-71.052608,W Broadway at D St,42.3391085,-71.0514432,155,Subscriber,1990,male
+2017-07-01 01:25:38,2017-07-01 01:33:37,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,1938,Customer,,
+2017-07-01 01:25:44,2017-07-01 01:33:41,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,1439,Customer,,
+2017-07-01 01:26:13,2017-07-01 01:33:27,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,699,Customer,,
+2017-07-01 01:26:26,2017-07-01 01:33:33,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,888,Subscriber,1990,male
+2017-07-01 01:27:38,2017-07-01 01:42:10,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Wilson Square,42.385582,-71.113341,1711,Subscriber,1989,male
+2017-07-01 01:29:38,2017-07-01 01:41:04,MIT at Mass Ave / Amherst St,42.3581,-71.093198,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,789,Subscriber,1995,male
+2017-07-01 01:29:56,2017-07-01 01:44:36,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,22,Subscriber,1989,male
+2017-07-01 01:30:18,2017-07-01 01:42:29,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,263,Subscriber,1989,male

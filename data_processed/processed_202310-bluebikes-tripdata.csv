@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+docked_bike,2023-10-15 16:24:14,2023-10-15 16:41:52,One Kendall Square at Hampshire St / Portland St,Landmark Center - Brookline Ave at Park Dr,42.366277,-71.09169,42.343691,-71.102353,casual
+docked_bike,2023-10-29 19:13:31,2023-10-29 19:19:46,Broadway at Kittie Knox Bike Path,Gore Street at Lambert Street,42.364127,-71.087386,42.37308,-71.086342,member
+docked_bike,2023-10-26 21:36:25,2023-10-26 21:49:42,Harvard Square at Mass Ave/ Dunster,Gore Street at Lambert Street,42.373268,-71.118579,42.37308,-71.086342,member
+docked_bike,2023-10-18 19:59:27,2023-10-18 20:14:13,Harvard Square at Mass Ave/ Dunster,Gore Street at Lambert Street,42.373268,-71.118579,42.37308,-71.086342,member
+docked_bike,2023-10-25 06:02:22,2023-10-25 11:39:26,Andrew T Stop - Dorchester Ave at Dexter St,,42.330733,-71.056999,,,member
+docked_bike,2023-10-13 20:11:59,2023-10-13 20:29:01,One Kendall Square at Hampshire St / Portland St,Landmark Center - Brookline Ave at Park Dr,42.366277,-71.09169,42.343691,-71.102353,casual
+docked_bike,2023-10-15 16:25:30,2023-10-15 16:37:36,Harvard Square at Mass Ave/ Dunster,Gore Street at Lambert Street,42.373268,-71.118579,42.37308,-71.086342,member
+docked_bike,2023-10-28 11:16:27,2023-10-28 11:57:41,Conway Park - Somerville Avenue,Surface Rd at India St,42.383639,-71.108537,42.358155,-71.052163,casual
+docked_bike,2023-10-28 11:16:16,2023-10-28 11:57:40,Conway Park - Somerville Avenue,Surface Rd at India St,42.383639,-71.108537,42.358155,-71.052163,casual
+docked_bike,2023-10-28 11:16:27,2023-10-28 11:57:23,Conway Park - Somerville Avenue,Surface Rd at India St,42.383639,-71.108537,42.358155,-71.052163,casual
+docked_bike,2023-10-28 11:16:26,2023-10-28 12:05:44,Conway Park - Somerville Avenue,Surface Rd at India St,42.383639,-71.108537,42.358155,-71.052163,casual
+docked_bike,2023-10-19 14:38:33,2023-10-19 15:18:55,MIT Hayward St at Amherst St,Kendall T,42.360859,-71.085519,42.362428,-71.084955,member
+docked_bike,2023-10-22 00:48:20,2023-10-22 01:02:07,Broad St at Central St,Kendall T,42.358494,-71.054265,42.362428,-71.084955,member
+docked_bike,2023-10-19 14:41:40,2023-10-19 15:12:05,MIT Hayward St at Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,42.360859,-71.085519,42.362242,-71.083111,casual
+docked_bike,2023-10-06 23:18:11,2023-10-06 23:31:48,One Brigham Circle,MLK Blvd at Washington St,42.333923,-71.104465,42.321438,-71.091261,member
+docked_bike,2023-10-10 20:12:48,2023-10-10 20:50:43,Albany St at E. Brookline St,Landmark Center - Brookline Ave at Park Dr,42.336648,-71.068945,42.343691,-71.102353,member
+docked_bike,2023-10-08 18:48:45,2023-10-08 19:05:34,S Huntington Ave at Heath St,Landmark Center - Brookline Ave at Park Dr,42.327604,-71.110892,42.343691,-71.102353,member
+docked_bike,2023-10-24 11:55:21,2023-10-24 12:03:45,One Brigham Circle,Landmark Center - Brookline Ave at Park Dr,42.333923,-71.104465,42.343691,-71.102353,member
+docked_bike,2023-10-13 22:09:37,2023-10-13 22:16:52,S Huntington Ave at Heath St,Marion St at Harvard St,42.327604,-71.110892,42.340122,-71.120706,member
+docked_bike,2023-10-31 07:46:00,2023-10-31 08:01:25,S Huntington Ave at Heath St,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,42.327604,-71.110892,42.337417,-71.102861,member
+docked_bike,2023-10-14 16:34:21,2023-10-14 16:53:06,One Brigham Circle,Landmark Center - Brookline Ave at Park Dr,42.333923,-71.104465,42.343691,-71.102353,casual
+docked_bike,2023-10-08 11:16:22,2023-10-08 11:53:34,One Brigham Circle,Marion St at Harvard St,42.333923,-71.104465,42.340122,-71.120706,member
+docked_bike,2023-10-10 16:45:03,2023-10-10 17:13:22,One Brigham Circle,,42.333923,-71.104465,,,member
+docked_bike,2023-10-07 15:32:32,2023-10-07 15:39:57,One Brigham Circle,Landmark Center - Brookline Ave at Park Dr,42.333923,-71.104465,42.343691,-71.102353,member
+docked_bike,2023-10-12 18:50:12,2023-10-12 19:06:47,MIT Hayward St at Amherst St,Landmark Center - Brookline Ave at Park Dr,42.360859,-71.085519,42.343691,-71.102353,member
+docked_bike,2023-10-16 16:29:36,2023-10-16 16:40:41,Charlestown Navy Yard,Gore Street at Lambert Street,42.374125,-71.054812,42.37308,-71.086342,member
+docked_bike,2023-10-07 19:16:24,2023-10-07 19:32:45,S Huntington Ave at Heath St,Landmark Center - Brookline Ave at Park Dr,42.327604,-71.110892,42.343691,-71.102353,casual
+docked_bike,2023-10-04 08:30:39,2023-10-04 08:40:26,One Brigham Circle,Marion St at Harvard St,42.333923,-71.104465,42.340122,-71.120706,casual
+docked_bike,2023-10-31 17:17:09,2023-10-31 17:31:47,Charlestown Navy Yard,Gore Street at Lambert Street,42.374125,-71.054812,42.37308,-71.086342,member
+docked_bike,2023-10-13 13:58:12,2023-10-13 16:04:17,MIT Hayward St at Amherst St,,42.360859,-71.085519,,,member
+docked_bike,2023-10-28 15:48:21,2023-10-28 16:00:49,Broad St at Central St,MIT Carleton St at Amherst St,42.358494,-71.054265,42.360542,-71.086698,member
+docked_bike,2023-10-12 22:17:16,2023-10-12 22:27:09,One Brigham Circle,Marion St at Harvard St,42.333923,-71.104465,42.340122,-71.120706,casual
+docked_bike,2023-10-13 18:23:13,2023-10-13 18:47:43,S Huntington Ave at Heath St,Landmark Center - Brookline Ave at Park Dr,42.327604,-71.110892,42.343691,-71.102353,casual
+docked_bike,2023-10-19 17:36:30,2023-10-19 17:53:38,Charlestown Navy Yard,Gore Street at Lambert Street,42.374125,-71.054812,42.37308,-71.086342,member
+docked_bike,2023-10-16 17:33:27,2023-10-16 17:47:31,Charlestown Navy Yard,Gore Street at Lambert Street,42.374125,-71.054812,42.37308,-71.086342,member
+docked_bike,2023-10-30 16:20:42,2023-10-30 16:39:53,MIT Hayward St at Amherst St,Marion St at Harvard St,42.360859,-71.085519,42.340122,-71.120706,casual
+docked_bike,2023-10-24 19:17:37,2023-10-24 19:25:23,Cross St at Hanover St,One Broadway / Kendall Sq at Main St / 3rd St,42.362811,-71.056067,42.362242,-71.083111,member
+docked_bike,2023-10-03 18:02:01,2023-10-03 18:22:01,Cross St at Hanover St,One Broadway / Kendall Sq at Main St / 3rd St,42.362811,-71.056067,42.362242,-71.083111,member
+docked_bike,2023-10-08 17:20:20,2023-10-08 17:39:18,Cross St at Hanover St,One Broadway / Kendall Sq at Main St / 3rd St,42.362811,-71.056067,42.362242,-71.083111,casual
+docked_bike,2023-10-07 16:09:49,2023-10-07 16:29:03,Cross St at Hanover St,One Broadway / Kendall Sq at Main St / 3rd St,42.362811,-71.056067,42.362242,-71.083111,member
+docked_bike,2023-10-26 12:44:23,2023-10-26 13:00:33,Cross St at Hanover St,Kendall T,42.362811,-71.056067,42.362428,-71.084955,member
+docked_bike,2023-10-20 14:00:04,2023-10-20 14:26:40,Franklin Park Zoo - Franklin Park Rd at Blue Hill Ave,MLK Blvd at Washington St,42.303469,-71.085347,42.321438,-71.091261,member
+docked_bike,2023-10-02 12:01:15,2023-10-02 12:28:31,Broad Canal Way at Third Street,One Broadway / Kendall Sq at Main St / 3rd St,42.363045,-71.082871,42.362242,-71.083111,casual
+docked_bike,2023-10-20 16:58:42,2023-10-20 17:06:57,Broad Canal Way at Third Street,One Broadway / Kendall Sq at Main St / 3rd St,42.363045,-71.082871,42.362242,-71.083111,member
+docked_bike,2023-10-21 15:03:27,2023-10-21 15:26:58,Northeastern University - North Parking Lot,MLK Blvd at Washington St,42.341814,-71.090179,42.321438,-71.091261,casual
+docked_bike,2023-10-08 13:38:32,2023-10-08 13:42:17,Broad Canal Way at Third Street,One Broadway / Kendall Sq at Main St / 3rd St,42.363045,-71.082871,42.362242,-71.083111,member
+docked_bike,2023-10-02 16:06:38,2023-10-02 16:07:38,Broad Canal Way at Third Street,One Broadway / Kendall Sq at Main St / 3rd St,42.363045,-71.082871,42.362242,-71.083111,member
+docked_bike,2023-10-02 18:48:15,2023-10-02 18:55:55,Charlestown Navy Yard,Main St at Thompson Sq,42.374125,-71.054812,42.374878,-71.063835,casual
+docked_bike,2023-10-06 17:36:36,2023-10-06 17:45:13,Broad St at Central St,Main St at Thompson Sq,42.358494,-71.054265,42.374878,-71.063835,member
+docked_bike,2023-10-11 12:22:31,2023-10-11 12:28:13,Charlestown Navy Yard,Main St at Thompson Sq,42.374125,-71.054812,42.374878,-71.063835,member
+docked_bike,2023-10-21 11:53:58,2023-10-21 11:59:09,Charlestown Navy Yard,Main St at Thompson Sq,42.374125,-71.054812,42.374878,-71.063835,member
+docked_bike,2023-10-02 12:14:55,2023-10-02 12:43:48,Harvard Square at Mass Ave/ Dunster,Longwood Ave at Binney St,42.373268,-71.118579,42.338629,-71.1065,member
+docked_bike,2023-10-22 17:42:36,2023-10-22 17:54:45,Harvard Square at Mass Ave/ Dunster,Old Morse Park at Putnam Ave,42.373268,-71.118579,42.357662,-71.108413,member
+docked_bike,2023-10-27 17:35:58,2023-10-27 17:45:39,Harvard Square at Mass Ave/ Dunster,Old Morse Park at Putnam Ave,42.373268,-71.118579,42.357662,-71.108413,member
+docked_bike,2023-10-25 14:29:16,2023-10-25 14:51:30,Harvard Square at Mass Ave/ Dunster,Old Morse Park at Putnam Ave,42.373268,-71.118579,42.357662,-71.108413,member
+docked_bike,2023-10-21 23:41:40,2023-10-21 23:50:40,One Kendall Square at Hampshire St / Portland St,Old Morse Park at Putnam Ave,42.366277,-71.09169,42.357662,-71.108413,member
+docked_bike,2023-10-19 16:48:09,2023-10-19 17:26:40,Danehy Park at New Street,Vassal Lane at Tobin/VLUS,42.389456,-71.139019,42.385368,-71.137757,member
+docked_bike,2023-10-13 08:40:43,2023-10-13 08:58:18,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-20 08:57:21,2023-10-20 09:13:11,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-10 08:37:16,2023-10-10 08:54:49,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-16 08:23:25,2023-10-16 08:39:50,Mass Ave T Station,Kendall T,42.341356,-71.08337,42.362428,-71.084955,member
+docked_bike,2023-10-27 08:45:34,2023-10-27 09:02:44,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-23 08:46:16,2023-10-23 09:04:52,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-28 14:23:07,2023-10-28 14:41:09,Mass Ave T Station,Kendall T,42.341356,-71.08337,42.362428,-71.084955,member
+docked_bike,2023-10-24 08:39:55,2023-10-24 08:59:45,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-18 08:20:13,2023-10-18 08:38:35,Mass Ave T Station,Kendall T,42.341356,-71.08337,42.362428,-71.084955,member
+docked_bike,2023-10-19 08:33:49,2023-10-19 08:51:53,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-03 08:26:16,2023-10-03 08:42:15,Mass Ave T Station,One Broadway / Kendall Sq at Main St / 3rd St,42.341356,-71.08337,42.362242,-71.083111,member
+docked_bike,2023-10-23 15:46:09,2023-10-23 15:55:46,Gore Street at Lambert Street,Kendall T,42.37308,-71.086342,42.362428,-71.084955,member
+docked_bike,2023-10-22 19:23:02,2023-10-22 19:25:37,MIT Carleton St at Amherst St,Kendall T,42.360542,-71.086698,42.362428,-71.084955,member
+docked_bike,2023-10-09 14:22:51,2023-10-09 14:34:46,Gore Street at Lambert Street,Kendall T,42.37308,-71.086342,42.362428,-71.084955,member
+docked_bike,2023-10-15 21:12:30,2023-10-15 21:28:48,MIT Carleton St at Amherst St,Kendall T,42.360542,-71.086698,42.362428,-71.084955,member
+docked_bike,2023-10-27 10:15:34,2023-10-27 11:01:51,MIT Carleton St at Amherst St,Kendall T,42.360542,-71.086698,42.362428,-71.084955,casual
+docked_bike,2023-10-27 08:01:56,2023-10-27 08:10:30,Gore Street at Lambert Street,Kendall T,42.37308,-71.086342,42.362428,-71.084955,casual
+docked_bike,2023-10-25 11:31:05,2023-10-25 11:49:20,Columbus Ave at W. Canton St,Kendall T,42.344742,-71.076482,42.362428,-71.084955,casual
+docked_bike,2023-10-15 15:33:23,2023-10-15 15:52:38,Columbus Ave at W. Canton St,One Broadway / Kendall Sq at Main St / 3rd St,42.344742,-71.076482,42.362242,-71.083111,member
+docked_bike,2023-10-09 08:56:41,2023-10-09 09:17:42,Rindge Avenue - O'Neill Library,One Broadway / Kendall Sq at Main St / 3rd St,42.392766,-71.129042,42.362242,-71.083111,member
+docked_bike,2023-10-09 11:45:53,2023-10-09 11:55:59,Gore Street at Lambert Street,Kendall T,42.37308,-71.086342,42.362428,-71.084955,member
+docked_bike,2023-10-15 09:18:37,2023-10-15 09:21:10,MIT Carleton St at Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,42.360542,-71.086698,42.362242,-71.083111,member
+docked_bike,2023-10-23 08:12:01,2023-10-23 11:30:58,Gore Street at Lambert Street,Kendall T,42.37308,-71.086342,42.362428,-71.084955,casual
+docked_bike,2023-10-02 17:22:20,2023-10-02 17:24:20,MIT Carleton St at Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,42.360542,-71.086698,42.362242,-71.083111,member
+docked_bike,2023-10-07 16:31:57,2023-10-07 16:33:39,MIT Carleton St at Amherst St,Kendall T,42.360542,-71.086698,42.362428,-71.084955,member
+docked_bike,2023-10-13 08:37:00,2023-10-13 09:04:03,Marion St at Harvard St,Kendall T,42.340122,-71.120706,42.362428,-71.084955,member
+docked_bike,2023-10-06 16:24:56,2023-10-06 16:36:21,Gore Street at Lambert Street,One Broadway / Kendall Sq at Main St / 3rd St,42.37308,-71.086342,42.362242,-71.083111,casual
+docked_bike,2023-10-11 10:16:57,2023-10-11 10:21:37,MIT Carleton St at Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,42.360542,-71.086698,42.362242,-71.083111,member
+docked_bike,2023-10-25 08:06:58,2023-10-25 08:16:15,Gore Street at Lambert Street,Kendall T,42.37308,-71.086342,42.362428,-71.084955,casual
+docked_bike,2023-10-26 19:06:53,2023-10-26 19:21:46,Columbus Ave at W. Canton St,One Broadway / Kendall Sq at Main St / 3rd St,42.344742,-71.076482,42.362242,-71.083111,member
+docked_bike,2023-10-14 11:29:01,2023-10-14 11:39:03,Gore Street at Lambert Street,Kendall T,42.37308,-71.086342,42.362428,-71.084955,member
+docked_bike,2023-10-18 17:11:48,2023-10-18 18:14:40,Albany St at E. Brookline St,Harrison Ave at E. Dedham St,42.336648,-71.068945,42.339194,-71.06975,casual
+docked_bike,2023-10-31 16:04:12,2023-10-31 16:15:25,Albany St at E. Brookline St,State Street at Channel Center,42.336648,-71.068945,42.344137,-71.052608,casual
+docked_bike,2023-10-15 09:42:51,2023-10-15 09:51:33,Broad St at Central St,State Street at Channel Center,42.358494,-71.054265,42.344137,-71.052608,member
+docked_bike,2023-10-29 09:44:58,2023-10-29 09:52:45,Broad St at Central St,State Street at Channel Center,42.358494,-71.054265,42.344137,-71.052608,member
+docked_bike,2023-10-24 17:05:33,2023-10-24 17:23:21,Broad St at Central St,Harrison Ave at E. Dedham St,42.358494,-71.054265,42.339194,-71.06975,casual
+docked_bike,2023-10-15 10:56:26,2023-10-15 11:31:42,Cross St at Hanover St,Main St at Thompson Sq,42.362811,-71.056067,42.374878,-71.063835,casual
+docked_bike,2023-10-28 10:51:17,2023-10-28 11:10:28,Cross St at Hanover St,Main St at Thompson Sq,42.362811,-71.056067,42.374878,-71.063835,member
+docked_bike,2023-10-02 14:59:09,2023-10-02 16:17:55,Broadway at Lynde St,Chelsea Square,42.396484,-71.065468,42.390227,-71.03857,casual
+docked_bike,2023-10-15 08:26:22,2023-10-15 08:32:02,Harvard Square at Mass Ave/ Dunster,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.373268,-71.118579,42.380287,-71.125107,casual
+docked_bike,2023-10-01 16:08:07,2023-10-01 16:36:46,Harvard Square at Mass Ave/ Dunster,Charles Circle - Charles St at Cambridge St,42.373268,-71.118579,42.360793,-71.07119,casual
+docked_bike,2023-10-12 20:34:02,2023-10-12 21:15:27,Harvard Square at Mass Ave/ Dunster,Watertown Town Hall,42.373268,-71.118579,42.367593,-71.187514,casual

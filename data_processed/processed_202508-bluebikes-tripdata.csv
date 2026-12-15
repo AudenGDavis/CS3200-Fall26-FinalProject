@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2025-08-19 07:35:27.830,2025-08-19 07:45:58.788,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,member
+electric_bike,2025-08-19 08:19:35.451,2025-08-19 08:38:54.573,Foss Park,South Station - 700 Atlantic Ave,42.391035318,-71.090420485,42.352175,-71.055547,member
+classic_bike,2025-08-20 07:45:16.086,2025-08-20 07:56:40.386,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,member
+classic_bike,2025-08-21 07:41:15.140,2025-08-21 07:53:14.966,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,member
+classic_bike,2025-08-22 07:44:10.700,2025-08-22 07:56:41.044,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,member
+classic_bike,2025-08-18 07:35:32.714,2025-08-18 07:46:01.279,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,member
+classic_bike,2025-08-09 13:17:05.604,2025-08-09 15:12:45.486,Wilson Square,Western Ave at Leo Birmingham Pkwy,42.38567578752914,-71.11412136298895,42.36155856,-71.14506038,casual
+classic_bike,2025-08-17 00:29:11.818,2025-08-17 00:36:14.001,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-16 06:37:25.014,2025-08-16 07:03:15.454,Wilson Square,Commonwealth Ave at Agganis Way,42.38567578752914,-71.11412136298895,42.35169201885973,-71.11903488636017,member
+classic_bike,2025-08-28 14:45:21.643,2025-08-28 14:54:24.164,Ames St at Broadway,Nashua Street at Red Auerbach Way,42.3636929,-71.0875672,42.365673,-71.064263,member
+classic_bike,2025-08-02 17:10:19.511,2025-08-02 17:28:36.200,Newbury St at Hereford St,Soldiers Field Park - 111 Western Ave,42.348717,-71.085954,42.364263440638524,-71.1182756971175,member
+classic_bike,2025-08-24 17:54:04.996,2025-08-24 18:05:01.989,Harrison Ave at Mullins Way,Massachusetts Ave at Boylston St.,42.34521562115022,-71.0638403149278,42.34752,-71.088012,member
+classic_bike,2025-08-16 18:29:38.437,2025-08-16 18:40:30.017,Charlestown Navy Yard,Berkshire Street at Cambridge Street,42.374124549426526,-71.05481199938367,42.37207657915397,-71.08995433905875,member
+electric_bike,2025-08-06 16:11:35.582,2025-08-06 16:19:01.734,MIT Hayward St at Amherst St,Tremont St at Court St,42.36085937353302,-71.08551858007559,42.359086,-71.05971,member
+classic_bike,2025-08-18 14:13:21.551,2025-08-18 14:17:49.063,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-08 19:24:20.140,2025-08-08 19:29:44.043,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-21 20:41:14.079,2025-08-21 20:47:06.354,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-11 19:22:09.717,2025-08-11 19:27:38.000,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-26 14:12:59.191,2025-08-26 15:10:57.823,Murphy Skating Rink - 1880 Day Blvd,South Station - 700 Atlantic Ave,42.336448,-71.023739,42.352175,-71.055547,casual
+electric_bike,2025-08-23 20:05:45.091,2025-08-23 20:09:22.782,Faneuil St at Bothwell Rd,Washington St at Mina Way,42.35334878,-71.159358,42.35298248,-71.17322383,member
+classic_bike,2025-08-12 19:25:57.578,2025-08-12 19:35:17.452,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-25 17:16:34.906,2025-08-25 17:22:38.914,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+electric_bike,2025-08-05 17:27:03.908,2025-08-05 17:34:34.328,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+electric_bike,2025-08-18 19:54:34.792,2025-08-18 20:31:31.867,Discovery Park - 30 Acorn Park Drive,Cambridge Dept. of Public Works -147 Hampshire St.,42.39790817368333,-71.14797130814623,42.37119727759414,-71.09759867191315,member
+electric_bike,2025-08-19 06:23:18.180,2025-08-19 06:35:30.520,Morgan Ave at North First St,South Station - 700 Atlantic Ave,42.372196674,-71.076128125,42.352175,-71.055547,member
+classic_bike,2025-08-24 14:01:46.407,2025-08-24 14:07:25.498,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-15 20:35:34.194,2025-08-15 20:42:07.370,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-20 16:34:25.293,2025-08-20 16:39:52.174,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-16 17:39:54.526,2025-08-16 17:46:22.617,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,member
+classic_bike,2025-08-04 19:40:49.245,2025-08-04 19:47:28.018,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+electric_bike,2025-08-14 16:36:05.929,2025-08-14 16:40:17.075,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-01 20:43:23.019,2025-08-01 20:48:55.773,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-07 20:43:15.932,2025-08-07 20:48:12.216,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+electric_bike,2025-08-06 20:43:21.043,2025-08-06 20:49:38.376,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.35006547,-71.044652939,42.352175,-71.055547,member
+classic_bike,2025-08-28 15:04:50.485,2025-08-28 15:09:21.926,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-01 19:31:02.180,2025-08-01 19:35:14.939,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-06 16:44:38.939,2025-08-06 16:50:02.816,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-20 16:42:36.816,2025-08-20 16:47:33.705,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-28 18:31:25.160,2025-08-28 18:38:31.747,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,member
+classic_bike,2025-08-19 17:49:35.265,2025-08-19 17:54:37.010,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-14 17:17:12.793,2025-08-14 17:22:10.015,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-07 16:52:11.200,2025-08-07 16:58:59.997,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-20 18:10:29.064,2025-08-20 18:16:02.752,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-03 19:33:45.860,2025-08-03 19:43:44.902,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,casual
+classic_bike,2025-08-15 17:19:56.783,2025-08-15 17:24:57.332,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-29 11:50:34.630,2025-08-29 12:07:49.676,Wilson Square,Cambridge Dept. of Public Works -147 Hampshire St.,42.38567578752914,-71.11412136298895,42.37119727759414,-71.09759867191315,member
+electric_bike,2025-08-27 11:39:24.205,2025-08-27 11:57:12.013,Discovery Park - 30 Acorn Park Drive,Cambridge Dept. of Public Works -147 Hampshire St.,42.39790817368333,-71.14797130814623,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-08 18:06:51.193,2025-08-08 18:12:03.187,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+electric_bike,2025-08-19 12:06:52.274,2025-08-19 12:26:20.454,Discovery Park - 30 Acorn Park Drive,Cambridge Dept. of Public Works -147 Hampshire St.,42.39790817368333,-71.14797130814623,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-09 09:07:50.208,2025-08-09 09:22:07.949,Morgan Ave at North First St,Cambridge Dept. of Public Works -147 Hampshire St.,42.37197725963389,-71.07585847383234,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-11 09:20:21.995,2025-08-11 09:42:58.638,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,casual
+classic_bike,2025-08-02 19:40:58.369,2025-08-02 20:21:55.527,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,casual
+classic_bike,2025-08-18 18:39:51.580,2025-08-18 18:54:15.622,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,casual
+classic_bike,2025-08-01 17:17:23.365,2025-08-01 17:26:05.361,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-01 23:48:39.726,2025-08-01 23:56:38.696,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+electric_bike,2025-08-23 11:58:41.441,2025-08-23 12:08:57.299,Newbury St at Hereford St,Cambridge Dept. of Public Works -147 Hampshire St.,42.348717,-71.085954,42.37119727759414,-71.09759867191315,casual
+electric_bike,2025-08-17 01:48:23.112,2025-08-17 01:52:46.436,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-13 17:29:32.321,2025-08-13 17:52:47.269,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,casual
+classic_bike,2025-08-09 11:47:23.446,2025-08-09 11:53:42.479,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,casual
+classic_bike,2025-08-13 18:26:27.207,2025-08-13 18:41:16.205,Wilson Square,Cambridge Dept. of Public Works -147 Hampshire St.,42.38567578752914,-71.11412136298895,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-28 15:47:55.791,2025-08-28 15:53:55.420,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,casual
+electric_bike,2025-08-31 12:51:10.363,2025-08-31 12:54:51.337,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,casual
+classic_bike,2025-08-07 18:14:50.149,2025-08-07 18:45:52.925,Pier 4 Blvd at Autumn Ln,Cambridge Dept. of Public Works -147 Hampshire St.,42.3502102,-71.0446705,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-07 18:14:47.494,2025-08-07 18:44:58.757,Pier 4 Blvd at Autumn Ln,Cambridge Dept. of Public Works -147 Hampshire St.,42.3502102,-71.0446705,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-26 17:15:45.969,2025-08-26 17:20:43.110,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-06 16:05:20.609,2025-08-06 16:10:51.563,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-07 12:44:45.063,2025-08-07 13:11:59.768,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,casual
+classic_bike,2025-08-14 10:03:25.300,2025-08-14 15:23:30.130,Ames St at Broadway,South Station - 700 Atlantic Ave,42.3636929,-71.0875672,42.352175,-71.055547,casual
+classic_bike,2025-08-03 03:05:49.486,2025-08-03 03:17:41.436,Foss Park,Cambridge Dept. of Public Works -147 Hampshire St.,42.39108438146733,-71.09039425849915,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-12 09:27:01.616,2025-08-12 09:34:17.979,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,casual
+electric_bike,2025-08-12 23:02:40.892,2025-08-12 23:13:40.405,Morgan Ave at North First St,Cambridge Dept. of Public Works -147 Hampshire St.,42.37218082,-71.076118112,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-13 17:34:18.544,2025-08-13 17:52:57.559,Newbury St at Hereford St,Cambridge Dept. of Public Works -147 Hampshire St.,42.348717,-71.085954,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-08 20:33:01.143,2025-08-08 20:47:56.970,Newbury St at Hereford St,Cambridge Dept. of Public Works -147 Hampshire St.,42.348717,-71.085954,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-05 07:56:44.680,2025-08-05 08:04:12.495,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,casual
+classic_bike,2025-08-14 17:15:34.130,2025-08-14 17:19:17.532,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-30 13:43:23.599,2025-08-30 13:48:53.153,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-12 07:29:49.860,2025-08-12 07:37:55.348,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,member
+classic_bike,2025-08-26 15:32:51.129,2025-08-26 15:37:25.824,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-08-19 16:08:54.592,2025-08-19 16:14:21.634,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-05 16:02:00.811,2025-08-05 16:07:34.179,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-18 16:20:02.975,2025-08-18 16:27:36.611,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,member
+classic_bike,2025-08-16 20:58:38.221,2025-08-16 21:37:37.372,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,casual
+electric_bike,2025-08-06 17:27:17.718,2025-08-06 17:38:38.187,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348745227,-71.085884571,42.352175,-71.055547,casual
+classic_bike,2025-08-19 20:57:11.555,2025-08-19 21:10:58.929,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,casual
+classic_bike,2025-08-08 08:42:41.195,2025-08-08 08:57:13.007,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,casual
+classic_bike,2025-08-11 16:32:46.352,2025-08-11 17:05:37.540,Wilson Square,South Station - 700 Atlantic Ave,42.38567578752914,-71.11412136298895,42.352175,-71.055547,casual
+electric_bike,2025-08-22 09:08:37.442,2025-08-22 09:17:00.766,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348808646,-71.085904241,42.352175,-71.055547,casual
+electric_bike,2025-08-01 08:20:48.588,2025-08-01 08:25:13.570,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,member
+electric_bike,2025-08-19 15:07:04.219,2025-08-19 15:10:59.193,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.35019958,-71.044519663,42.352175,-71.055547,member
+electric_bike,2025-08-21 09:34:13.638,2025-08-21 09:46:12.180,Morgan Ave at North First St,South Station - 700 Atlantic Ave,42.37197725963389,-71.07585847383234,42.352175,-71.055547,member
+electric_bike,2025-08-29 11:26:28.867,2025-08-29 11:30:25.492,Pier 4 Blvd at Autumn Ln,South Station - 700 Atlantic Ave,42.3502102,-71.0446705,42.352175,-71.055547,casual
+classic_bike,2025-08-02 19:38:00.561,2025-08-02 19:54:51.461,Newbury St at Hereford St,Cambridge Dept. of Public Works -147 Hampshire St.,42.348717,-71.085954,42.37119727759414,-71.09759867191315,casual
+classic_bike,2025-08-02 19:40:55.197,2025-08-02 20:21:50.411,Newbury St at Hereford St,South Station - 700 Atlantic Ave,42.348717,-71.085954,42.352175,-71.055547,casual
+classic_bike,2025-08-11 06:33:30.111,2025-08-11 06:39:16.627,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,casual
+classic_bike,2025-08-25 08:21:36.762,2025-08-25 08:28:10.238,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,member
+classic_bike,2025-08-18 08:28:54.110,2025-08-18 08:34:56.718,Harrison Ave at Mullins Way,South Station - 700 Atlantic Ave,42.34521562115022,-71.0638403149278,42.352175,-71.055547,member
+classic_bike,2025-08-16 15:48:35.921,2025-08-16 16:03:13.307,Walbridge St at Commonwealth Ave,Western Ave at Leo Birmingham Pkwy,42.34775567,-71.1356758,42.36155856,-71.14506038,casual
+classic_bike,2025-08-08 11:31:12.043,2025-08-08 11:36:00.594,Ames St at Broadway,Cambridge Dept. of Public Works -147 Hampshire St.,42.3636929,-71.0875672,42.37119727759414,-71.09759867191315,member
+electric_bike,2025-08-23 10:14:42.872,2025-08-23 10:23:02.158,Washington St at Waltham St,South Station - 700 Atlantic Ave,42.34153223,-71.068761587,42.352175,-71.055547,member

@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2024-04-30 16:56:01,2024-04-30 19:12:48,Everett Square (Broadway at Norwood St),Chelsea St at Vine St,42.40672099242264,-71.0564382089648,42.403369462300134,-71.04731440549585,casual
+classic_bike,2024-04-15 17:27:02,2024-04-15 17:38:13,Nashua Street at Red Auerbach Way,Chinatown T Stop,42.365673,-71.064263,42.352409,-71.062679,casual
+electric_bike,2024-04-01 18:07:03,2024-04-01 18:19:58,St Mary's,Chinatown T Stop,42.346225619,-71.107077599,42.352409,-71.062679,casual
+electric_bike,2024-04-01 17:09:18,2024-04-01 17:15:54,Nashua Street at Red Auerbach Way,Chinatown T Stop,42.365749478,-71.064280152,42.352409,-71.062679,casual
+electric_bike,2024-04-12 21:35:23,2024-04-12 21:57:52,Nashua Street at Red Auerbach Way,Kennedy-Longfellow School 158 Spring St,42.365689993,-71.064094424,42.36955297756508,-71.08579014980933,casual
+classic_bike,2024-04-17 09:42:29,2024-04-17 10:02:58,Sydney St at Carson St,Chinatown T Stop,42.32039374304257,-71.05355408051764,42.352409,-71.062679,member
+classic_bike,2024-04-02 16:05:03,2024-04-02 16:24:47,New Balance - 20 Guest St,Brookline Town Hall,42.35732921867706,-71.14673539996147,42.33376472623494,-71.12046446660315,member
+classic_bike,2024-04-23 19:58:12,2024-04-23 20:05:27,Museum of Science,Kennedy-Longfellow School 158 Spring St,42.36769018024484,-71.07116281986237,42.36955297756508,-71.08579014980933,member
+classic_bike,2024-04-21 11:24:01,2024-04-21 11:45:00,Soldiers Field Park - 111 Western Ave,Brookline Town Hall,42.364263440638524,-71.1182756971175,42.33376472623494,-71.12046446660315,casual
+classic_bike,2024-04-28 17:57:27,2024-04-28 18:28:10,Nashua Street at Red Auerbach Way,Chinatown T Stop,42.365673,-71.064263,42.352409,-71.062679,casual
+classic_bike,2024-04-24 18:43:13,2024-04-24 18:54:00,Washington St at Rutland St,Chinatown T Stop,42.338514601785995,-71.07404083013535,42.352409,-71.062679,member
+classic_bike,2024-04-13 07:38:37,2024-04-13 07:42:39,South Station - 700 Atlantic Ave,Chinatown T Stop,42.352175,-71.055547,42.352409,-71.062679,member
+classic_bike,2024-04-29 17:56:18,2024-04-29 18:07:34,Ames St at Main St,Chinatown T Stop,42.3625,-71.08822,42.352409,-71.062679,member
+electric_bike,2024-04-03 19:04:42,2024-04-03 19:11:56,Ames St at Main St,Chinatown T Stop,42.362435818,-71.08839488,42.352409,-71.062679,member
+classic_bike,2024-04-06 12:17:37,2024-04-06 12:24:23,Stuart St at Charles St,Chinatown T Stop,42.351146,-71.066289,42.352409,-71.062679,casual
+classic_bike,2024-04-19 13:49:48,2024-04-19 14:19:28,Nashua Street at Red Auerbach Way,Cross St at Hanover St,42.365673,-71.064263,42.362811,-71.056067,member
+electric_bike,2024-04-22 18:41:02,2024-04-22 18:47:50,Main St at Thompson Sq,Cross St at Hanover St,42.374789119,-71.063882589,42.362811,-71.056067,member
+electric_bike,2024-04-14 23:34:22,2024-04-14 23:45:44,Tremont St at Northampton St,Hancock St at Pleasant St,42.338547707,-71.081623673,42.30981924861789,-71.06019938382815,member
+electric_bike,2024-04-02 07:33:47,2024-04-02 07:52:01,Sydney St at Carson St,One Brigham Circle,42.320130348,-71.053357959,42.333922701369964,-71.10446508982932,member
+classic_bike,2024-04-16 07:31:17,2024-04-16 07:56:01,Broadway at Maple St,Cross St at Hanover St,42.410346909767846,-71.05260457852637,42.362811,-71.056067,casual
+classic_bike,2024-04-16 10:19:23,2024-04-16 10:47:03,Broadway at Maple St,Cross St at Hanover St,42.410346909767846,-71.05260457852637,42.362811,-71.056067,casual
+electric_bike,2024-04-22 17:23:51,2024-04-22 17:31:18,Main St at Thompson Sq,Cross St at Hanover St,42.374870777,-71.06382966,42.362811,-71.056067,member
+classic_bike,2024-04-28 11:19:47,2024-04-28 11:38:22,Broadway at Maple St,Cross St at Hanover St,42.410346909767846,-71.05260457852637,42.362811,-71.056067,casual
+classic_bike,2024-04-09 17:13:07,2024-04-09 17:41:40,Sydney St at Carson St,Cross St at Hanover St,42.32039374304257,-71.05355408051764,42.362811,-71.056067,casual
+classic_bike,2024-04-19 18:38:24,2024-04-19 18:52:43,Main St at Thompson Sq,Cross St at Hanover St,42.374878467440965,-71.06383498767171,42.362811,-71.056067,casual
+classic_bike,2024-04-26 11:45:22,2024-04-26 11:54:27,Main St at Thompson Sq,Cross St at Hanover St,42.374878467440965,-71.06383498767171,42.362811,-71.056067,member
+classic_bike,2024-04-05 09:15:32,2024-04-05 09:42:01,ID Building West,Cross St at Hanover St,42.344796,-71.031614,42.362811,-71.056067,casual
+classic_bike,2024-04-26 15:14:19,2024-04-26 15:24:27,ID Building West,Cross St at Hanover St,42.344796,-71.031614,42.362811,-71.056067,member
+classic_bike,2024-04-20 13:51:58,2024-04-20 14:07:16,ID Building West,Cross St at Hanover St,42.344796,-71.031614,42.362811,-71.056067,member
+electric_bike,2024-04-04 18:20:50,2024-04-04 18:26:46,South Station - 700 Atlantic Ave,Cross St at Hanover St,42.352220893,-71.056013942,42.362811,-71.056067,member
+classic_bike,2024-04-27 15:50:41,2024-04-27 16:02:14,South Station - 700 Atlantic Ave,Cross St at Hanover St,42.352175,-71.055547,42.362811,-71.056067,casual
+classic_bike,2024-04-29 18:28:56,2024-04-29 18:36:10,South Station - 700 Atlantic Ave,Cross St at Hanover St,42.352175,-71.055547,42.362811,-71.056067,casual
+electric_bike,2024-04-16 12:36:01,2024-04-16 12:51:55,South Station - 700 Atlantic Ave,Cross St at Hanover St,42.352091551,-71.05559063,42.362811,-71.056067,casual
+electric_bike,2024-04-17 10:09:55,2024-04-17 10:19:06,ID Building West,Cross St at Hanover St,42.344802737,-71.031645298,42.362811,-71.056067,casual
+electric_bike,2024-04-23 16:25:36,2024-04-23 16:39:52,Stuart St at Charles St,Cross St at Hanover St,42.350867033,-71.066076398,42.362811,-71.056067,casual
+classic_bike,2024-04-21 12:48:51,2024-04-21 13:03:39,Boston Convention and Exhibition Center - Summer St at West Side Dr,Cross St at Hanover St,42.347763454147454,-71.0453599691391,42.362811,-71.056067,casual
+classic_bike,2024-04-18 12:13:17,2024-04-18 12:36:02,Boston Convention and Exhibition Center - Summer St at West Side Dr,Cross St at Hanover St,42.347763454147454,-71.0453599691391,42.362811,-71.056067,casual
+electric_bike,2024-04-11 15:54:04,2024-04-11 16:03:57,ID Building West,Cross St at Hanover St,42.344808221,-71.031726837,42.362811,-71.056067,member
+classic_bike,2024-04-24 08:15:46,2024-04-24 08:23:19,Main St at Thompson Sq,Cross St at Hanover St,42.374878467440965,-71.06383498767171,42.362811,-71.056067,member
+classic_bike,2024-04-12 21:36:30,2024-04-12 21:44:13,Nashua Street at Red Auerbach Way,Cross St at Hanover St,42.365673,-71.064263,42.362811,-71.056067,member
+classic_bike,2024-04-12 17:23:18,2024-04-12 18:05:10,Soldiers Field Park - 111 Western Ave,Cross St at Hanover St,42.364263440638524,-71.1182756971175,42.362811,-71.056067,member
+classic_bike,2024-04-07 12:20:55,2024-04-07 13:10:23,Nashua Street at Red Auerbach Way,Cross St at Hanover St,42.365673,-71.064263,42.362811,-71.056067,casual
+classic_bike,2024-04-07 12:20:10,2024-04-07 13:10:21,Nashua Street at Red Auerbach Way,Cross St at Hanover St,42.365673,-71.064263,42.362811,-71.056067,casual
+classic_bike,2024-04-07 12:20:37,2024-04-07 13:10:13,Nashua Street at Red Auerbach Way,Cross St at Hanover St,42.365673,-71.064263,42.362811,-71.056067,casual
+classic_bike,2024-04-16 07:37:12,2024-04-16 07:44:58,South Station - 700 Atlantic Ave,Albany St at E. Brookline St,42.352175,-71.055547,42.33664795427071,-71.0689445958451,member
+classic_bike,2024-04-16 18:13:37,2024-04-16 18:19:55,Cambridge Dept. of Public Works -147 Hampshire St.,MIT Hayward St at Amherst St,42.37119727759414,-71.09759867191315,42.36085937353302,-71.08551858007559,casual
+electric_bike,2024-04-03 13:57:56,2024-04-03 14:12:07,St Mary's,MIT Hayward St at Amherst St,42.346223354,-71.107058644,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-29 08:58:19,2024-04-29 09:00:13,Harrison Ave at E. Dedham St,Albany St at E. Brookline St,42.339194,-71.06975,42.33664795427071,-71.0689445958451,member
+electric_bike,2024-04-07 13:40:11,2024-04-07 13:45:26,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.364906192,-71.102962017,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-24 20:47:30,2024-04-24 20:53:06,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-21 12:14:07,2024-04-21 12:27:08,Ball Sq,Auburn St. at Mystic River,42.39936816059618,-71.11111521723615,42.41759089672136,-71.12608127863496,casual
+classic_bike,2024-04-18 12:30:11,2024-04-18 12:51:53,Innovation Lab - 125 Western Ave at Batten Way,MIT Hayward St at Amherst St,42.36371276003581,-71.12459778785706,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-08 12:37:35,2024-04-08 12:45:04,Dorchester Ave at Gillette Park,Albany St at E. Brookline St,42.34401536,-71.057399273,42.33664795427071,-71.0689445958451,member
+classic_bike,2024-04-01 14:46:39,2024-04-01 15:22:33,Washington St at Myrtle St,S Huntington Ave at Heath St,42.3817508,-71.0839523,42.32760387040573,-71.11089169979095,member
+classic_bike,2024-04-01 15:37:06,2024-04-01 15:52:27,Innovation Lab - 125 Western Ave at Batten Way,MIT Hayward St at Amherst St,42.36371276003581,-71.12459778785706,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-26 20:51:26,2024-04-26 21:05:28,Tremont St at Northampton St,S Huntington Ave at Heath St,42.338551283,-71.081635356,42.32760387040573,-71.11089169979095,member
+classic_bike,2024-04-17 18:45:50,2024-04-17 19:06:10,Innovation Lab - 125 Western Ave at Batten Way,MIT Hayward St at Amherst St,42.36371276003581,-71.12459778785706,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-16 17:00:28,2024-04-16 17:14:08,Main St at Thompson Sq,Broad St at Central St,42.374878467440965,-71.06383498767171,42.35849449039304,-71.05426469875965,casual
+classic_bike,2024-04-22 14:38:28,2024-04-22 14:55:11,Washington St at Myrtle St,MIT Hayward St at Amherst St,42.3817508,-71.0839523,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-19 17:36:06,2024-04-19 17:46:28,Deerfield St at Commonwealth Ave,MIT Hayward St at Amherst St,42.34924376955301,-71.09728209692548,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-10 12:44:36,2024-04-10 12:54:29,Main St at Thompson Sq,Broad St at Central St,42.374875307,-71.063916683,42.35849449039304,-71.05426469875965,casual
+classic_bike,2024-04-05 08:22:54,2024-04-05 08:48:07,Clarendon Hill at Broadway,MIT Hayward St at Amherst St,42.406302,-71.132446,42.36085937353302,-71.08551858007559,casual
+electric_bike,2024-04-13 09:38:49,2024-04-13 09:52:18,Clarendon Hill at Broadway,Auburn St. at Mystic River,42.406205773,-71.132326484,42.41759089672136,-71.12608127863496,casual
+electric_bike,2024-04-15 08:01:14,2024-04-15 08:17:44,Sydney St at Carson St,Broad St at Central St,42.320123672,-71.053256512,42.35849449039304,-71.05426469875965,member
+classic_bike,2024-04-03 09:41:30,2024-04-03 09:56:38,Sydney St at Carson St,Albany St at E. Brookline St,42.32039374304257,-71.05355408051764,42.33664795427071,-71.0689445958451,member
+classic_bike,2024-04-09 09:15:37,2024-04-09 09:32:15,Sydney St at Carson St,Albany St at E. Brookline St,42.32039374304257,-71.05355408051764,42.33664795427071,-71.0689445958451,member
+classic_bike,2024-04-29 14:42:15,2024-04-29 14:56:43,Main St at Thompson Sq,MIT Hayward St at Amherst St,42.374878467440965,-71.06383498767171,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-27 11:19:44,2024-04-27 11:32:47,ID Building West,Albany St at E. Brookline St,42.344900846,-71.031642318,42.33664795427071,-71.0689445958451,casual
+classic_bike,2024-04-08 15:32:29,2024-04-08 15:47:35,Innovation Lab - 125 Western Ave at Batten Way,MIT Hayward St at Amherst St,42.36371276003581,-71.12459778785706,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-17 15:40:01,2024-04-17 15:57:26,Innovation Lab - 125 Western Ave at Batten Way,MIT Hayward St at Amherst St,42.36371276003581,-71.12459778785706,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-25 12:00:04,2024-04-25 12:12:16,Main St at Thompson Sq,Broad St at Central St,42.374878467440965,-71.06383498767171,42.35849449039304,-71.05426469875965,member
+classic_bike,2024-04-01 12:01:45,2024-04-01 12:07:40,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-23 07:47:27,2024-04-23 08:11:15,Harvard Stadium: N. Harvard St at Soldiers Field Rd,MIT Hayward St at Amherst St,42.367938876,-71.12425065,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-07 11:22:26,2024-04-07 11:33:31,Stuart St at Charles St,MIT Hayward St at Amherst St,42.351146,-71.066289,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-17 13:15:30,2024-04-17 13:26:20,Northeastern University - North Parking Lot,S Huntington Ave at Heath St,42.34181881,-71.09022522,42.32760387040573,-71.11089169979095,member
+classic_bike,2024-04-16 18:12:38,2024-04-16 19:42:31,Central Square at Mass Ave / Essex St,S Huntington Ave at Heath St,42.36507,-71.1031,42.32760387040573,-71.11089169979095,casual
+classic_bike,2024-04-25 15:14:18,2024-04-25 15:23:39,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-25 18:11:35,2024-04-25 18:21:23,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36502707,-71.103013754,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-16 14:25:37,2024-04-16 14:33:52,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-18 14:24:53,2024-04-18 14:43:48,Stuart St at Charles St,MIT Hayward St at Amherst St,42.351146,-71.066289,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-12 15:32:53,2024-04-12 15:39:41,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-25 00:42:13,2024-04-25 00:49:03,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-22 08:18:36,2024-04-22 08:25:29,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-26 17:32:23,2024-04-26 17:41:32,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-20 21:11:47,2024-04-20 21:19:48,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+classic_bike,2024-04-21 15:07:21,2024-04-21 15:14:37,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.36507,-71.1031,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-14 12:22:42,2024-04-14 12:29:25,Central Square at Mass Ave / Essex St,MIT Hayward St at Amherst St,42.365047097,-71.102925301,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-23 22:48:09,2024-04-23 22:57:45,St. Alphonsus St at Tremont St,One Brigham Circle,42.333267927,-71.101178408,42.333922701369964,-71.10446508982932,member
+classic_bike,2024-04-24 16:32:10,2024-04-24 16:34:59,Ames St at Main St,MIT Hayward St at Amherst St,42.3625,-71.08822,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-12 17:39:07,2024-04-12 17:51:29,One Memorial Drive,Broad St at Central St,42.361722231,-71.08026886,42.35849449039304,-71.05426469875965,member
+classic_bike,2024-04-29 12:46:49,2024-04-29 12:49:12,One Memorial Drive,MIT Hayward St at Amherst St,42.361619320766856,-71.0804355052096,42.36085937353302,-71.08551858007559,member
+electric_bike,2024-04-03 07:22:58,2024-04-03 07:40:24,Sydney St at Carson St,One Brigham Circle,42.320089817,-71.053364873,42.333922701369964,-71.10446508982932,member
+classic_bike,2024-04-11 09:07:02,2024-04-11 09:23:22,Sydney St at Carson St,Albany St at E. Brookline St,42.32039374304257,-71.05355408051764,42.33664795427071,-71.0689445958451,member
+classic_bike,2024-04-18 09:07:30,2024-04-18 09:23:37,Sydney St at Carson St,Albany St at E. Brookline St,42.32039374304257,-71.05355408051764,42.33664795427071,-71.0689445958451,member
+classic_bike,2024-04-17 18:43:23,2024-04-17 18:56:56,Soldiers Field Park - 111 Western Ave,Harvard St at Greene-Rose Heritage Park,42.364263440638524,-71.1182756971175,42.36599432867437,-71.09522221614498,casual
+classic_bike,2024-04-21 11:24:40,2024-04-21 11:38:09,Nashua Street at Red Auerbach Way,Park Plaza at Charles St S.,42.365673,-71.064263,42.351828068920675,-71.06781138111728,casual
+classic_bike,2024-04-21 11:26:04,2024-04-21 11:38:03,Nashua Street at Red Auerbach Way,Park Plaza at Charles St S.,42.365673,-71.064263,42.351828068920675,-71.06781138111728,casual
+classic_bike,2024-04-21 11:25:10,2024-04-21 17:41:20,Nashua Street at Red Auerbach Way,Park Plaza at Charles St S.,42.365673,-71.064263,42.351828068920675,-71.06781138111728,casual
+classic_bike,2024-04-21 11:24:55,2024-04-21 11:38:16,Nashua Street at Red Auerbach Way,Park Plaza at Charles St S.,42.365673,-71.064263,42.351828068920675,-71.06781138111728,casual

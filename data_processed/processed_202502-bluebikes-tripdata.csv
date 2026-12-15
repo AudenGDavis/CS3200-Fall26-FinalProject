@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2025-02-22 12:47:40.253,2025-02-22 12:56:05.650,Western Ave at Leo Birmingham Pkwy,Innovation Lab - 125 Western Ave at Batten Way,42.36155856,-71.14506038,42.36371276003581,-71.12459778785706,member
+electric_bike,2025-02-12 16:54:52.874,2025-02-12 16:56:47.568,Sumner St at Shirley Ave,Orr Sq (Shirley Ave),42.408337058129746,-70.99804848432541,42.40715655698643,-70.99272429943085,casual
+electric_bike,2025-02-11 18:42:36.893,2025-02-11 18:50:21.876,Western Ave at Leo Birmingham Pkwy,Brighton Center - Washington St at Cambridge St,42.361565709,-71.145029187,42.34894857235593,-71.15027189254761,member
+classic_bike,2025-02-11 06:00:52.669,2025-02-11 06:09:19.624,Kendall Street,West End Park,42.363076,-71.082321,42.36590788445084,-71.06446668505669,member
+classic_bike,2025-02-19 07:05:32.433,2025-02-19 07:15:59.839,Kendall Street,West End Park,42.363076,-71.082321,42.36590788445084,-71.06446668505669,member
+classic_bike,2025-02-01 07:51:35.124,2025-02-01 07:59:26.265,Kendall Street,West End Park,42.363076,-71.082321,42.36590788445084,-71.06446668505669,member
+classic_bike,2025-02-26 16:58:01.486,2025-02-26 17:09:16.546,Park Plaza at Charles St S.,West End Park,42.351828068920675,-71.06781138111728,42.36590788445084,-71.06446668505669,member
+classic_bike,2025-02-05 09:28:39.390,2025-02-05 10:02:51.121,Park Plaza at Charles St S.,Foley St at Grand Union Blvd,42.351828068920675,-71.06781138111728,42.39301840035393,-71.08071684837341,casual
+classic_bike,2025-02-27 17:53:39.386,2025-02-27 18:08:35.984,Prudential Center - 101 Huntington Ave,West End Park,42.34652003998412,-71.08065776545118,42.36590788445084,-71.06446668505669,member
+electric_bike,2025-02-12 17:15:20.574,2025-02-12 17:27:38.531,Washington St at Waltham St,West End Park,42.341574718737476,-71.06890439987183,42.36590788445084,-71.06446668505669,member
+electric_bike,2025-02-04 17:20:14.932,2025-02-04 17:31:50.452,Washington St at Waltham St,West End Park,42.341482162,-71.068861365,42.36590788445084,-71.06446668505669,member
+electric_bike,2025-02-11 16:54:28.246,2025-02-11 16:55:47.887,Kendall Street,Kendall Street,42.363075018,-71.082317948,42.363076,-71.082321,member
+classic_bike,2025-02-26 13:06:51.355,2025-02-26 13:20:29.330,Congress St at Northern Ave,Congress St at Northern Ave,42.3481,-71.03764,42.3481,-71.03764,member
+classic_bike,2025-02-07 22:55:59.048,2025-02-07 23:11:58.075,Congress St at Northern Ave,Congress St at Northern Ave,42.3481,-71.03764,42.3481,-71.03764,member
+electric_bike,2025-02-25 07:30:51.703,2025-02-25 08:12:54.344,Congress St at Northern Ave,Congress St at Northern Ave,42.3481,-71.03764,42.3481,-71.03764,member
+electric_bike,2025-02-17 13:54:23.023,2025-02-17 14:15:44.954,Congress St at Northern Ave,Congress St at Northern Ave,42.3481,-71.03764,42.3481,-71.03764,member
+classic_bike,2025-02-12 07:50:24.012,2025-02-12 08:27:41.901,Western Ave at Leo Birmingham Pkwy,Boynton Yards at 101 South Street,42.36155856,-71.14506038,42.37546,-71.091217,member
+classic_bike,2025-02-12 16:01:50.137,2025-02-12 16:25:24.215,Grove Hall Library - 41 Geneva Ave,St. Alphonsus St at Tremont St,42.30791,-71.080952,42.33329254719182,-71.10124647617339,member
+electric_bike,2025-02-10 08:39:48.907,2025-02-10 08:55:11.274,Congress St at Northern Ave,Lechmere Canal Park,42.3481,-71.03764,42.36984,-71.076079,member
+electric_bike,2025-02-20 21:41:01.027,2025-02-20 21:51:48.742,Boylston St at Massachusetts Ave,St. Alphonsus St at Tremont St,42.34740620525209,-71.08678414955648,42.33329254719182,-71.10124647617339,member
+electric_bike,2025-02-21 09:20:56.809,2025-02-21 09:39:16.851,Congress St at Northern Ave,Lechmere Canal Park,42.3481,-71.03764,42.36984,-71.076079,member
+electric_bike,2025-02-11 17:17:30.321,2025-02-11 17:21:07.984,Kendall Street,One Memorial Drive,42.363075733,-71.08229351,42.36184554836038,-71.08200997856305,member
+electric_bike,2025-02-27 12:01:24.252,2025-02-27 12:10:38.880,Boylston St at Massachusetts Ave,St. Alphonsus St at Tremont St,42.347458601,-71.086759448,42.33329254719182,-71.10124647617339,member
+electric_bike,2025-02-24 11:59:26.875,2025-02-24 12:05:42.379,Boylston St at Massachusetts Ave,Ames St at Main St,42.347384334,-71.086807609,42.3625,-71.08822,member
+classic_bike,2025-02-22 11:57:12.546,2025-02-22 11:59:18.001,Park Plaza at Charles St S.,Charles St S at Stuart St,42.351828068920675,-71.06781138111728,42.35077778,-71.06669444,member
+classic_bike,2025-02-22 12:01:53.884,2025-02-22 12:03:05.684,Park Plaza at Charles St S.,Charles St S at Stuart St,42.351828068920675,-71.06781138111728,42.35077778,-71.06669444,member
+classic_bike,2025-02-03 16:58:25.641,2025-02-03 17:10:31.368,Western Ave at Leo Birmingham Pkwy,Packard's Corner - Commonwealth Ave at Brighton Ave,42.36155856,-71.14506038,42.352261,-71.123831,member
+classic_bike,2025-02-12 16:57:40.671,2025-02-12 17:11:44.611,Kendall Street,Massachusetts Ave at Boylston St.,42.363076,-71.082321,42.34752,-71.088012,member
+electric_bike,2025-02-17 19:46:15.808,2025-02-17 20:00:50.818,Boylston St at Massachusetts Ave,Union Square - Brighton Ave at Cambridge St,42.347415924,-71.086846828,42.353334,-71.137313,member
+electric_bike,2025-02-25 06:52:03.256,2025-02-25 06:53:21.377,Boylston St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.34740901,-71.086794019,42.34752,-71.088012,member
+electric_bike,2025-02-14 21:55:07.325,2025-02-14 22:01:50.201,Boylston St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.347421646,-71.086836576,42.34752,-71.088012,member
+electric_bike,2025-02-17 18:36:10.945,2025-02-17 18:43:00.218,Boylston St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.34740620525209,-71.08678414955648,42.34752,-71.088012,member
+classic_bike,2025-02-02 14:52:19.544,2025-02-02 14:53:20.042,Boylston St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.34740620525209,-71.08678414955648,42.34752,-71.088012,member
+classic_bike,2025-02-02 14:54:42.157,2025-02-02 14:55:44.611,Boylston St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.34740620525209,-71.08678414955648,42.34752,-71.088012,member
+electric_bike,2025-02-22 16:12:10.942,2025-02-22 16:47:04.703,Boylston St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.34740620525209,-71.08678414955648,42.34752,-71.088012,casual
+classic_bike,2025-02-22 16:11:57.065,2025-02-22 16:47:12.041,Boylston St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.34740620525209,-71.08678414955648,42.34752,-71.088012,casual
+electric_bike,2025-02-20 17:58:14.327,2025-02-20 18:04:43.770,Boylston St at Massachusetts Ave,Columbus Ave at W. Canton St,42.34740620525209,-71.08678414955648,42.34474224772802,-71.07648162175792,member
+electric_bike,2025-02-22 19:22:51.965,2025-02-22 19:38:12.637,Boylston St at Massachusetts Ave,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,42.34740620525209,-71.08678414955648,42.3374174845973,-71.10286116600037,member
+classic_bike,2025-02-27 18:15:52.983,2025-02-27 18:32:00.925,Boylston St at Massachusetts Ave,Marion St at Harvard St,42.34740620525209,-71.08678414955648,42.340122426966424,-71.12070563810447,member
+classic_bike,2025-02-02 14:24:07.545,2025-02-02 14:34:27.912,Boylston St at Massachusetts Ave,Landmark Center - Brookline Ave at Park Dr,42.34740620525209,-71.08678414955648,42.343690557197476,-71.10235286881107,member
+classic_bike,2025-02-21 21:12:53.848,2025-02-21 21:41:54.788,Grove Hall Library - 41 Geneva Ave,Four Corners/Geneva T Stop,42.30791,-71.080952,42.30321534982497,-71.07820987712329,member
+classic_bike,2025-02-28 17:57:05.233,2025-02-28 18:01:09.456,Boylston St at Massachusetts Ave,Columbus Ave at W. Canton St,42.34740620525209,-71.08678414955648,42.34474224772802,-71.07648162175792,member
+electric_bike,2025-02-23 20:08:40.852,2025-02-23 20:13:34.217,Shawmut Ave at Herald St,Columbus Ave at W. Canton St,42.346627235,-71.066093206,42.34474224772802,-71.07648162175792,member
+classic_bike,2025-02-08 23:13:30.928,2025-02-08 23:21:47.805,Boylston St at Massachusetts Ave,Landmark Center - Brookline Ave at Park Dr,42.34740620525209,-71.08678414955648,42.343690557197476,-71.10235286881107,member
+classic_bike,2025-02-04 15:03:28.319,2025-02-04 15:22:59.933,Back Bay T Stop - Dartmouth St at Stuart St,Hancock St at Pleasant St,42.34807412317439,-71.07657015323639,42.30981924861789,-71.06019938382815,member
+electric_bike,2025-02-11 14:19:04.665,2025-02-11 14:36:39.306,Back Bay T Stop - Dartmouth St at Stuart St,Hancock St at Pleasant St,42.34807412317439,-71.07657015323639,42.30981924861789,-71.06019938382815,member
+electric_bike,2025-02-15 22:22:39.674,2025-02-15 22:42:30.730,Longwood Ave at Binney St,Perry Park,42.338629,-71.1065,42.37927324600841,-71.10341902831351,member
+electric_bike,2025-02-07 13:00:10.116,2025-02-07 13:08:19.022,Longwood Ave at Binney St,Washington Sq,42.338629,-71.1065,42.33985827126298,-71.13421171095978,casual
+electric_bike,2025-02-24 19:05:27.401,2025-02-24 19:21:25.915,Prudential Center - 101 Huntington Ave,South Boston Library - 646 E Broadway,42.34657836,-71.080598474,42.335741,-71.03877,member
+electric_bike,2025-02-05 11:37:29.305,2025-02-05 11:45:57.027,Congress St at Northern Ave,Surface Rd at Summer St,42.3481,-71.03764,42.35294569782581,-71.05656400803126,member
+classic_bike,2025-02-03 19:38:34.968,2025-02-03 19:48:59.098,Congress St at Northern Ave,Surface Rd at Summer St,42.3481,-71.03764,42.35294569782581,-71.05656400803126,member
+classic_bike,2025-02-10 08:12:13.850,2025-02-10 08:20:10.509,Shawmut Ave at Herald St,Surface Rd at Summer St,42.346647,-71.066049,42.35294569782581,-71.05656400803126,member
+classic_bike,2025-02-11 08:04:13.938,2025-02-11 08:09:58.419,Shawmut Ave at Herald St,Surface Rd at Summer St,42.346647,-71.066049,42.35294569782581,-71.05656400803126,member
+classic_bike,2025-02-10 12:32:42.208,2025-02-10 12:37:19.123,Shawmut Ave at Herald St,Surface Rd at Summer St,42.346647,-71.066049,42.35294569782581,-71.05656400803126,casual
+classic_bike,2025-02-26 07:36:49.718,2025-02-26 07:47:19.575,Western Ave at Leo Birmingham Pkwy,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.36155856,-71.14506038,42.368019,-71.1242,casual
+classic_bike,2025-02-24 08:45:51.033,2025-02-24 08:55:21.159,Western Ave at Leo Birmingham Pkwy,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.36155856,-71.14506038,42.368019,-71.1242,casual
+classic_bike,2025-02-23 12:07:38.931,2025-02-23 12:15:33.016,Western Ave at Leo Birmingham Pkwy,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.36155856,-71.14506038,42.368019,-71.1242,casual
+classic_bike,2025-02-20 08:07:56.022,2025-02-20 08:17:40.495,Western Ave at Leo Birmingham Pkwy,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.36155856,-71.14506038,42.368019,-71.1242,casual
+classic_bike,2025-02-25 09:04:30.041,2025-02-25 09:13:02.397,Western Ave at Leo Birmingham Pkwy,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.36155856,-71.14506038,42.368019,-71.1242,casual
+classic_bike,2025-02-28 08:46:13.552,2025-02-28 08:54:12.137,Western Ave at Leo Birmingham Pkwy,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.36155856,-71.14506038,42.368019,-71.1242,casual
+classic_bike,2025-02-12 09:07:26.340,2025-02-12 09:16:06.599,Washington St at Waltham St,Pearl St at Milk St,42.341574718737476,-71.06890439987183,42.35677593,-71.05549774,member
+classic_bike,2025-02-01 08:35:14.435,2025-02-01 08:40:23.111,Columbia Rd at Tierney Community Center,JFK/UMass T Stop,42.33023070528729,-71.05060093123029,42.32033973515723,-71.05118036270142,member
+electric_bike,2025-02-23 11:31:37.867,2025-02-23 11:35:57.666,Columbia Rd at Tierney Community Center,JFK/UMass T Stop,42.33023070528729,-71.05060093123029,42.32033973515723,-71.05118036270142,member
+classic_bike,2025-02-11 17:51:00.387,2025-02-11 17:57:17.774,Sennott Park Broadway at Norfolk Street,Beacon St at Washington / Kirkland,42.36860524248197,-71.09930185605663,42.37875351212593,-71.10707223415375,member
+classic_bike,2025-02-17 18:35:17.211,2025-02-17 18:42:43.531,Sennott Park Broadway at Norfolk Street,Beacon St at Washington / Kirkland,42.36860524248197,-71.09930185605663,42.37875351212593,-71.10707223415375,member
+electric_bike,2025-02-28 14:16:23.582,2025-02-28 14:23:21.485,Sennott Park Broadway at Norfolk Street,Beacon St at Washington / Kirkland,42.368587852,-71.099314928,42.37875351212593,-71.10707223415375,casual
+electric_bike,2025-02-27 07:16:55.123,2025-02-27 07:26:09.182,Western Ave at Leo Birmingham Pkwy,Boston College T,42.361554742,-71.144998908,42.33987891612856,-71.16708934307098,member
+electric_bike,2025-02-28 08:21:15.876,2025-02-28 08:31:28.109,Western Ave at Leo Birmingham Pkwy,Boston College T,42.361572862,-71.145047307,42.33987891612856,-71.16708934307098,member
+electric_bike,2025-02-28 05:57:02.282,2025-02-28 06:00:57.243,Talbot Ave T Station,Shawmut T Stop,42.29225148276875,-71.07797205453608,42.292917,-71.06575,casual
+electric_bike,2025-02-07 16:43:52.446,2025-02-07 17:09:26.027,Park Plaza at Charles St S.,Park Plaza at Charles St S.,42.351828068920675,-71.06781138111728,42.351828068920675,-71.06781138111728,member
+electric_bike,2025-02-07 15:59:32.102,2025-02-07 16:43:00.409,Park Plaza at Charles St S.,Park Plaza at Charles St S.,42.351828068920675,-71.06781138111728,42.351828068920675,-71.06781138111728,member
+classic_bike,2025-02-25 12:53:21.174,2025-02-25 13:05:28.865,Christian Science Plaza - Massachusetts Ave at Westland Ave,Copley Square - Dartmouth St at Boylston St,42.3436658245146,-71.08582377433777,42.34992828230057,-71.07739206866427,casual
+classic_bike,2025-02-27 12:38:33.417,2025-02-27 12:46:04.479,Christian Science Plaza - Massachusetts Ave at Westland Ave,Copley Square - Dartmouth St at Boylston St,42.3436658245146,-71.08582377433777,42.34992828230057,-71.07739206866427,casual
+classic_bike,2025-02-12 16:30:49.638,2025-02-12 16:36:11.225,Boylston St at Massachusetts Ave,Copley Square - Dartmouth St at Boylston St,42.34740620525209,-71.08678414955648,42.34992828230057,-71.07739206866427,member
+classic_bike,2025-02-05 08:55:17.181,2025-02-05 08:58:20.491,Boylston St at Massachusetts Ave,Copley Square - Dartmouth St at Boylston St,42.34740620525209,-71.08678414955648,42.34992828230057,-71.07739206866427,member
+electric_bike,2025-02-07 11:01:13.773,2025-02-07 11:11:22.859,Kendall Street,Silber Way,42.36308074,-71.082247853,42.34949599514002,-71.10057592391968,member
+electric_bike,2025-02-22 18:06:19.478,2025-02-22 18:12:51.324,Boylston St at Massachusetts Ave,Silber Way,42.34740620525209,-71.08678414955648,42.34949599514002,-71.10057592391968,member
+classic_bike,2025-02-26 13:04:27.644,2025-02-26 13:22:05.138,Boylston St at Massachusetts Ave,Copley Square - Dartmouth St at Boylston St,42.34740620525209,-71.08678414955648,42.34992828230057,-71.07739206866427,member
+classic_bike,2025-02-25 19:25:09.854,2025-02-25 19:39:18.186,Congress St at Northern Ave,Tremont St at E Berkeley St,42.3481,-71.03764,42.345392,-71.069616,member
+electric_bike,2025-02-18 08:03:53.338,2025-02-18 08:06:17.445,Shawmut Ave at Herald St,Tremont St at E Berkeley St,42.346666217,-71.066029549,42.345392,-71.069616,member
+electric_bike,2025-02-18 16:58:44.232,2025-02-18 17:30:11.085,Shawmut Ave at Herald St,Tremont St at E Berkeley St,42.346657038,-71.065988541,42.345392,-71.069616,member
+electric_bike,2025-02-04 08:45:56.850,2025-02-04 08:59:17.285,Kendall Street,Riverway at Brookline Ave,42.363076,-71.082321,42.33661005730433,-71.11004680395126,member
+classic_bike,2025-02-25 17:02:10.661,2025-02-25 17:54:32.595,Pearl St at Milk St,Teele Square,42.35677593,-71.05549774,42.40087950159558,-71.12590793383788,member
+electric_bike,2025-02-18 18:04:50.018,2025-02-18 18:11:21.576,Sumner St at Shirley Ave,Revere City Hall,42.408337058129746,-70.99804848432541,42.40741,-71.0139,casual
+electric_bike,2025-02-13 17:35:56.990,2025-02-13 17:46:21.933,Western Ave at Leo Birmingham Pkwy,Commonwealth Ave at Chiswick Rd,42.361508846,-71.145035744,42.34024644768889,-71.15168806174552,member
+electric_bike,2025-02-10 18:06:46.206,2025-02-10 18:22:22.857,Boylston St at Massachusetts Ave,Hyde Square - Centre St at Perkins St,42.347444296,-71.086861134,42.32176525723952,-71.10984160567114,member
+classic_bike,2025-02-26 18:06:15.709,2025-02-26 18:35:31.336,Boylston St at Massachusetts Ave,Williams St at Washington St,42.34740620525209,-71.08678414955648,42.306539,-71.107669,member
+electric_bike,2025-02-17 14:19:26.583,2025-02-17 14:33:44.858,Boylston St at Massachusetts Ave,Ink Block - Harrison Ave at Herald St,42.347416997,-71.086850762,42.345901,-71.063187,member
+classic_bike,2025-02-08 16:32:11.217,2025-02-08 16:34:16.315,Shawmut Ave at Herald St,Ink Block - Harrison Ave at Herald St,42.346647,-71.066049,42.345901,-71.063187,member
+classic_bike,2025-02-14 08:30:56.051,2025-02-14 08:44:50.764,Boylston St at Massachusetts Ave,Cambridgeside Pl at Land Blvd,42.34740620525209,-71.08678414955648,42.366929,-71.076512,member
+electric_bike,2025-02-23 14:52:56.992,2025-02-23 14:58:00.176,Kendall Street,Cambridgeside Pl at Land Blvd,42.363076,-71.082321,42.366929,-71.076512,casual
+classic_bike,2025-02-23 20:26:54.234,2025-02-23 20:34:42.212,Grove Hall Library - 41 Geneva Ave,NCAAA - Walnut Ave at Crawford St,42.30791,-71.080952,42.316902,-71.091946,member
+classic_bike,2025-02-06 07:10:28.558,2025-02-06 07:14:26.871,Congress St at Northern Ave,Seaport Blvd at Sleeper St,42.3481,-71.03764,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-02-20 18:49:24.689,2025-02-20 18:53:45.240,Congress St at Northern Ave,Seaport Blvd at Sleeper St,42.3481,-71.03764,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-02-28 17:03:20.515,2025-02-28 17:07:10.170,Congress St at Northern Ave,Seaport Blvd at Sleeper St,42.3481,-71.03764,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-02-14 08:32:31.328,2025-02-14 08:37:45.068,Congress St at Northern Ave,Seaport Blvd at Sleeper St,42.3481,-71.03764,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-02-20 17:48:22.426,2025-02-20 17:55:51.704,Congress St at Northern Ave,Seaport Blvd at Sleeper St,42.3481,-71.03764,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-02-25 07:52:34.682,2025-02-25 08:02:10.712,Shawmut Ave at Herald St,Seaport Blvd at Sleeper St,42.346647,-71.066049,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-02-17 12:35:08.536,2025-02-17 12:40:39.440,Congress St at Northern Ave,Seaport Blvd at Sleeper St,42.3481,-71.03764,42.35317809186252,-71.04817356923377,member

@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+electric_bike,2024-11-09 15:04:32.589,2024-11-09 15:12:26.672,160 Arsenal St,Arsenal Yards,42.36466403441681,-71.17569386959076,42.36277388549605,-71.15764854490408,member
+classic_bike,2024-11-01 14:34:44.907,2024-11-01 14:44:56.918,New Balance - 20 Guest St,Arsenal Yards,42.35732921867706,-71.14673539996147,42.36277388549605,-71.15764854490408,casual
+electric_bike,2024-11-23 01:15:10.202,2024-11-23 01:27:39.223,New Balance - 20 Guest St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.357322097,-71.146834373,42.366426,-71.105495,member
+classic_bike,2024-11-05 22:29:11.079,2024-11-05 22:48:35.156,New Balance - 20 Guest St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.35732921867706,-71.14673539996147,42.366426,-71.105495,member
+electric_bike,2024-11-06 16:39:56.374,2024-11-06 16:48:43.541,Innovation Lab - 125 Western Ave at Batten Way,Arsenal Yards,42.36371276003581,-71.12459778785706,42.36277388549605,-71.15764854490408,member
+classic_bike,2024-11-08 09:50:12.859,2024-11-08 10:03:20.928,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-11 08:53:21.367,2024-11-11 09:07:00.954,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-13 10:25:15.874,2024-11-13 10:43:11.556,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-04 09:17:21.935,2024-11-04 09:34:25.853,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-20 09:28:12.174,2024-11-20 09:43:34.683,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-05 10:11:44.088,2024-11-05 10:34:49.470,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-06 11:13:08.011,2024-11-06 11:28:46.410,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-12 09:59:51.590,2024-11-12 10:16:40.804,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+electric_bike,2024-11-04 07:50:26.034,2024-11-04 08:14:07.741,New Balance - 20 Guest St,Broadway St at Mt Pleasant St,42.357284904,-71.146706939,42.386141411639564,-71.07828140258789,member
+classic_bike,2024-11-05 09:22:22.935,2024-11-05 09:37:46.186,West End Park,Galileo Galilei Way at Main Street,42.36590788445084,-71.06446668505669,42.363003781560096,-71.08974037706501,member
+classic_bike,2024-11-06 08:47:36.606,2024-11-06 09:01:17.155,West End Park,Galileo Galilei Way at Main Street,42.36590788445084,-71.06446668505669,42.363003781560096,-71.08974037706501,member
+classic_bike,2024-11-15 17:43:43.281,2024-11-15 18:21:05.783,Foley St at Grand Union Blvd,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.39301840035393,-71.08071684837341,42.366426,-71.105495,member
+classic_bike,2024-11-20 13:21:36.504,2024-11-20 13:33:31.699,Washington St at Myrtle St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.3817508,-71.0839523,42.366426,-71.105495,casual
+electric_bike,2024-11-01 23:43:49.119,2024-11-01 23:55:51.718,Tremont St at Northampton St,Green Street T Stop - Green St at Amory St,42.338431795290944,-71.08169049924982,42.310579,-71.107341,casual
+classic_bike,2024-11-20 18:32:03.741,2024-11-20 18:50:52.268,New Balance - 20 Guest St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.35732921867706,-71.14673539996147,42.366426,-71.105495,member
+classic_bike,2024-11-05 13:17:32.403,2024-11-05 13:35:38.757,New Balance - 20 Guest St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.35732921867706,-71.14673539996147,42.366426,-71.105495,member
+classic_bike,2024-11-02 15:30:42.527,2024-11-02 15:36:24.299,160 Arsenal St,Arsenal Yards,42.36466403441681,-71.17569386959076,42.36277388549605,-71.15764854490408,member
+classic_bike,2024-11-14 16:56:59.625,2024-11-14 17:14:11.455,Tremont St at Northampton St,Green Street T Stop - Green St at Amory St,42.338431795290944,-71.08169049924982,42.310579,-71.107341,casual
+electric_bike,2024-11-01 19:49:14.006,2024-11-01 19:51:55.386,Centre St at Seaverns Ave,Green Street T Stop - Green St at Amory St,42.3121203,-71.1142981,42.310579,-71.107341,member
+classic_bike,2024-11-22 11:48:40.494,2024-11-22 11:56:37.912,160 Arsenal St,Arsenal Yards,42.36466403441681,-71.17569386959076,42.36277388549605,-71.15764854490408,casual
+classic_bike,2024-11-07 13:20:47.029,2024-11-07 13:33:59.023,Washington St at Myrtle St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.3817508,-71.0839523,42.366426,-71.105495,casual
+classic_bike,2024-11-24 14:17:00.046,2024-11-24 14:24:14.474,Centre St at Seaverns Ave,Green Street T Stop - Green St at Amory St,42.3121203,-71.1142981,42.310579,-71.107341,casual
+classic_bike,2024-11-07 08:43:03.827,2024-11-07 09:03:12.518,Tremont St at Northampton St,Green Street T Stop - Green St at Amory St,42.338431795290944,-71.08169049924982,42.310579,-71.107341,member
+classic_bike,2024-11-24 12:06:01.847,2024-11-24 12:16:10.256,Perry Park,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.37927324600841,-71.10341902831351,42.366426,-71.105495,casual
+classic_bike,2024-11-20 07:08:38.816,2024-11-20 07:26:46.361,Beacon St at Massachusetts Ave,Main St at Baldwin St,42.35082680669095,-71.0898108780384,42.380857,-71.070629,member
+classic_bike,2024-11-18 07:47:30.802,2024-11-18 08:05:45.767,Beacon St at Massachusetts Ave,Main St at Baldwin St,42.35082680669095,-71.0898108780384,42.380857,-71.070629,member
+classic_bike,2024-11-14 06:57:22.495,2024-11-14 07:16:23.733,Beacon St at Massachusetts Ave,Main St at Baldwin St,42.35082680669095,-71.0898108780384,42.380857,-71.070629,member
+classic_bike,2024-11-07 17:19:41.766,2024-11-07 17:34:35.644,Chinatown T Stop,Dudley Square - Bolling Building,42.352409,-71.062679,42.329842993518085,-71.08386572459494,casual
+electric_bike,2024-11-04 18:27:06.223,2024-11-04 18:33:00.657,Foley St at Grand Union Blvd,Broadway St at Mt Pleasant St,42.39301840035393,-71.08071684837341,42.386141411639564,-71.07828140258789,member
+classic_bike,2024-11-07 01:24:41.002,2024-11-07 01:30:08.652,Foley St at Grand Union Blvd,Broadway St at Mt Pleasant St,42.39301840035393,-71.08071684837341,42.386141411639564,-71.07828140258789,casual
+electric_bike,2024-11-12 09:33:31.907,2024-11-12 09:46:51.565,Innovation Lab - 125 Western Ave at Batten Way,Longwood Ave at Binney St,42.363746285,-71.124574184,42.338629,-71.1065,member
+electric_bike,2024-11-20 10:02:12.393,2024-11-20 10:20:06.772,Innovation Lab - 125 Western Ave at Batten Way,Longwood Ave at Binney St,42.363768101,-71.124598622,42.338629,-71.1065,member
+electric_bike,2024-11-05 08:57:51.017,2024-11-05 09:11:52.905,Innovation Lab - 125 Western Ave at Batten Way,Longwood Ave at Binney St,42.363742709,-71.124518871,42.338629,-71.1065,member
+classic_bike,2024-11-06 18:02:28.156,2024-11-06 18:21:12.090,Beacon St at Massachusetts Ave,Jackson Square T Stop,42.35082680669095,-71.0898108780384,42.32293117195949,-71.10014140605927,member
+electric_bike,2024-11-28 09:21:25.119,2024-11-28 09:37:26.626,Perry Park,Longwood Ave at Binney St,42.37927324600841,-71.10341902831351,42.338629,-71.1065,member
+electric_bike,2024-11-27 13:52:14.357,2024-11-27 14:06:25.719,Perry Park,Longwood Ave at Binney St,42.37927324600841,-71.10341902831351,42.338629,-71.1065,member
+electric_bike,2024-11-02 06:59:58.626,2024-11-02 07:14:24.849,Perry Park,Longwood Ave at Binney St,42.37927324600841,-71.10341902831351,42.338629,-71.1065,member
+classic_bike,2024-11-13 20:12:06.021,2024-11-13 20:40:15.180,Harvard Stadium: N. Harvard St at Soldiers Field Rd,Longwood Ave at Binney St,42.368019,-71.1242,42.338629,-71.1065,member
+classic_bike,2024-11-20 19:59:30.404,2024-11-20 20:26:19.971,Harvard Stadium: N. Harvard St at Soldiers Field Rd,Longwood Ave at Binney St,42.368019,-71.1242,42.338629,-71.1065,member
+classic_bike,2024-11-17 18:07:25.609,2024-11-17 18:24:55.304,Central Square at Mass Ave / Essex St,Longwood Ave at Binney St,42.36507,-71.1031,42.338629,-71.1065,member
+classic_bike,2024-11-08 09:45:41.546,2024-11-08 09:56:32.017,Washington St at Myrtle St,Galileo Galilei Way at Main Street,42.3817508,-71.0839523,42.363003781560096,-71.08974037706501,member
+classic_bike,2024-11-12 09:36:40.626,2024-11-12 09:46:14.664,Washington St at Myrtle St,Galileo Galilei Way at Main Street,42.3817508,-71.0839523,42.363003781560096,-71.08974037706501,member
+classic_bike,2024-11-05 07:30:33.429,2024-11-05 07:49:27.517,Innovation Lab - 125 Western Ave at Batten Way,Galileo Galilei Way at Main Street,42.36371276003581,-71.12459778785706,42.363003781560096,-71.08974037706501,member
+classic_bike,2024-11-04 16:52:11.777,2024-11-04 17:10:42.579,Museum of Science,Beacon St at Washington / Kirkland,42.36769018024484,-71.07116281986237,42.37875351212593,-71.10707223415375,member
+classic_bike,2024-11-11 10:19:57.657,2024-11-11 10:34:41.008,Washington St at Myrtle St,Beacon St at Washington / Kirkland,42.3817508,-71.0839523,42.37875351212593,-71.10707223415375,member
+classic_bike,2024-11-05 17:41:40.778,2024-11-05 18:08:01.369,160 Arsenal St,Alewife Station at Russell Field,42.36466403441681,-71.17569386959076,42.39612002152537,-71.13953635139326,member
+classic_bike,2024-11-23 17:27:05.928,2024-11-23 17:51:55.699,Washington St at Rutland St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.338514601785995,-71.07404083013535,42.366426,-71.105495,member
+electric_bike,2024-11-11 19:54:08.515,2024-11-11 20:00:05.556,699 Mt Auburn St,Arsenal Yards,42.37500235137831,-71.14871613699506,42.36277388549605,-71.15764854490408,member
+electric_bike,2024-11-18 21:01:35.988,2024-11-18 21:09:06.438,Innovation Lab - 125 Western Ave at Batten Way,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.363743901,-71.124533415,42.366426,-71.105495,member
+classic_bike,2024-11-18 13:19:23.846,2024-11-18 13:32:29.377,Washington St at Myrtle St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.3817508,-71.0839523,42.366426,-71.105495,casual
+classic_bike,2024-11-23 13:24:44.373,2024-11-23 13:33:46.995,160 Arsenal St,Arsenal Yards,42.36466403441681,-71.17569386959076,42.36277388549605,-71.15764854490408,member
+classic_bike,2024-11-25 14:53:56.814,2024-11-25 15:04:03.967,Innovation Lab - 125 Western Ave at Batten Way,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36371276003581,-71.12459778785706,42.366426,-71.105495,casual
+classic_bike,2024-11-12 13:20:01.302,2024-11-12 13:31:06.196,Washington St at Myrtle St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.3817508,-71.0839523,42.366426,-71.105495,casual
+electric_bike,2024-11-15 17:08:26.240,2024-11-15 17:17:43.770,New Balance - 20 Guest St,Arsenal Yards,42.357349396,-71.146789432,42.36277388549605,-71.15764854490408,member
+classic_bike,2024-11-25 17:10:59.612,2024-11-25 17:18:03.347,Washington St at Myrtle St,Main St at Baldwin St,42.3817508,-71.0839523,42.380857,-71.070629,member
+electric_bike,2024-11-05 08:37:56.227,2024-11-05 08:43:43.887,Innovation Lab - 125 Western Ave at Batten Way,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36371276003581,-71.12459778785706,42.366426,-71.105495,member
+electric_bike,2024-11-16 15:35:55.736,2024-11-16 15:38:32.865,Centre St at Seaverns Ave,Green Street T Stop - Green St at Amory St,42.3121203,-71.1142981,42.310579,-71.107341,casual
+classic_bike,2024-11-20 20:02:32.479,2024-11-20 20:09:14.525,New Balance - 20 Guest St,Arsenal Yards,42.35732921867706,-71.14673539996147,42.36277388549605,-71.15764854490408,member
+classic_bike,2024-11-16 14:59:26.480,2024-11-16 15:07:25.345,Innovation Lab - 125 Western Ave at Batten Way,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36371276003581,-71.12459778785706,42.366426,-71.105495,casual
+classic_bike,2024-11-29 15:13:49.837,2024-11-29 15:20:55.447,160 Arsenal St,Arsenal Yards,42.36466403441681,-71.17569386959076,42.36277388549605,-71.15764854490408,casual
+electric_bike,2024-11-26 08:17:55.898,2024-11-26 08:21:55.345,Centre St at Seaverns Ave,Green Street T Stop - Green St at Amory St,42.3121203,-71.1142981,42.310579,-71.107341,casual
+classic_bike,2024-11-07 17:23:19.978,2024-11-07 17:32:51.360,Innovation Lab - 125 Western Ave at Batten Way,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36371276003581,-71.12459778785706,42.366426,-71.105495,member
+electric_bike,2024-11-13 21:07:31.640,2024-11-13 21:15:03.054,New Balance - 20 Guest St,Arsenal Yards,42.35732921867706,-71.14673539996147,42.36277388549605,-71.15764854490408,casual
+classic_bike,2024-11-13 21:07:26.772,2024-11-13 21:15:53.879,New Balance - 20 Guest St,Arsenal Yards,42.35732921867706,-71.14673539996147,42.36277388549605,-71.15764854490408,casual
+classic_bike,2024-11-24 14:29:21.680,2024-11-24 14:37:50.573,Perry Park,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.37927324600841,-71.10341902831351,42.366426,-71.105495,casual
+electric_bike,2024-11-20 17:22:54.402,2024-11-20 17:30:34.048,New Balance - 20 Guest St,Nichols Ave. at Watertown Greenway,42.35732921867706,-71.14673539996147,42.36762048745005,-71.1565663665533,member
+classic_bike,2024-11-27 16:03:29.923,2024-11-27 16:08:02.401,Foley St at Grand Union Blvd,Broadway St at Mt Pleasant St,42.39301840035393,-71.08071684837341,42.386141411639564,-71.07828140258789,member
+classic_bike,2024-11-25 08:21:52.980,2024-11-25 08:45:26.985,West End Park,Longwood Ave at Binney St,42.36590788445084,-71.06446668505669,42.338629,-71.1065,member
+classic_bike,2024-11-19 10:56:22.439,2024-11-19 11:19:03.849,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-13 20:16:13.968,2024-11-13 20:21:41.866,Foley St at Grand Union Blvd,Broadway St at Mt Pleasant St,42.39301840035393,-71.08071684837341,42.386141411639564,-71.07828140258789,member
+classic_bike,2024-11-17 19:54:55.611,2024-11-17 19:59:05.153,Foley St at Grand Union Blvd,Broadway St at Mt Pleasant St,42.39301840035393,-71.08071684837341,42.386141411639564,-71.07828140258789,member
+classic_bike,2024-11-26 07:28:00.061,2024-11-26 07:54:42.305,West End Park,Longwood Ave at Binney St,42.36590788445084,-71.06446668505669,42.338629,-71.1065,member
+classic_bike,2024-11-25 07:27:16.446,2024-11-25 07:53:53.107,West End Park,Longwood Ave at Binney St,42.36590788445084,-71.06446668505669,42.338629,-71.1065,member
+electric_bike,2024-11-23 21:25:32.689,2024-11-23 21:31:37.444,Centre St at Seaverns Ave,Jackson Square T Stop,42.3121203,-71.1142981,42.32293117195949,-71.10014140605927,member
+classic_bike,2024-11-06 07:53:23.979,2024-11-06 08:22:38.643,West End Park,Longwood Ave at Binney St,42.36590788445084,-71.06446668505669,42.338629,-71.1065,member
+electric_bike,2024-11-16 07:33:27.469,2024-11-16 07:43:58.379,Centre St at Seaverns Ave,Longwood Ave at Binney St,42.3121203,-71.1142981,42.338629,-71.1065,member
+classic_bike,2024-11-01 17:07:04.078,2024-11-01 17:15:41.888,Centre St at Seaverns Ave,Jackson Square T Stop,42.3121203,-71.1142981,42.32293117195949,-71.10014140605927,casual
+classic_bike,2024-11-12 13:33:24.483,2024-11-12 13:40:17.217,Centre St at Seaverns Ave,Jackson Square T Stop,42.3121203,-71.1142981,42.32293117195949,-71.10014140605927,member
+classic_bike,2024-11-05 09:51:50.365,2024-11-05 10:05:45.353,Centre St at Seaverns Ave,Longwood Ave at Binney St,42.3121203,-71.1142981,42.338629,-71.1065,member
+classic_bike,2024-11-25 09:55:07.282,2024-11-25 10:13:56.373,Centre St at Seaverns Ave,Longwood Ave at Binney St,42.3121203,-71.1142981,42.338629,-71.1065,member
+classic_bike,2024-11-06 09:16:53.702,2024-11-06 09:30:29.785,Centre St at Seaverns Ave,Longwood Ave at Binney St,42.3121203,-71.1142981,42.338629,-71.1065,member
+classic_bike,2024-11-18 11:27:27.853,2024-11-18 11:49:52.472,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+classic_bike,2024-11-11 11:25:04.665,2024-11-11 11:48:00.186,New Balance - 20 Guest St,Longwood Ave at Binney St,42.35732921867706,-71.14673539996147,42.338629,-71.1065,member
+electric_bike,2024-11-21 05:47:13.935,2024-11-21 05:52:48.925,Centre St at Seaverns Ave,Jackson Square T Stop,42.3121203,-71.1142981,42.32293117195949,-71.10014140605927,member
+classic_bike,2024-11-15 10:28:15.778,2024-11-15 10:42:25.834,Centre St at Seaverns Ave,Longwood Ave at Binney St,42.3121203,-71.1142981,42.338629,-71.1065,member
+classic_bike,2024-11-19 13:44:34.608,2024-11-19 13:59:12.380,Centre St at Seaverns Ave,Longwood Ave at Binney St,42.3121203,-71.1142981,42.338629,-71.1065,member
+classic_bike,2024-11-24 12:20:14.393,2024-11-24 12:26:32.780,Innovation Lab - 125 Western Ave at Batten Way,Lincoln St at Empire St,42.36371276003581,-71.12459778785706,42.357651,-71.128513,member
+classic_bike,2024-11-09 21:21:17.271,2024-11-09 21:27:18.263,Innovation Lab - 125 Western Ave at Batten Way,Lincoln St at Empire St,42.36371276003581,-71.12459778785706,42.357651,-71.128513,member
+classic_bike,2024-11-20 09:47:33.737,2024-11-20 10:11:17.512,Chinatown T Stop,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.352409,-71.062679,42.366426,-71.105495,casual
+classic_bike,2024-11-03 20:44:43.427,2024-11-03 20:58:42.981,Kennedy-Longfellow School 158 Spring St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36955297756508,-71.08579014980933,42.366426,-71.105495,member
+electric_bike,2024-11-07 21:13:27.661,2024-11-07 21:26:01.741,Central Square at Mass Ave / Essex St,Arsenal Yards,42.365060687,-71.102992892,42.36277388549605,-71.15764854490408,member
+classic_bike,2024-11-25 12:16:40.557,2024-11-25 12:18:06.732,Central Square at Mass Ave / Essex St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36507,-71.1031,42.366426,-71.105495,member
+classic_bike,2024-11-27 09:25:30.695,2024-11-27 09:27:03.665,Central Square at Mass Ave / Essex St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36507,-71.1031,42.366426,-71.105495,member
+classic_bike,2024-11-27 09:25:21.533,2024-11-27 09:27:09.742,Central Square at Mass Ave / Essex St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36507,-71.1031,42.366426,-71.105495,member

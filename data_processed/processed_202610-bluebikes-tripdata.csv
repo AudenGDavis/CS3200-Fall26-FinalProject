@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2026-10-06 15:15:42.288,2026-10-06 15:22:17.490,Brigham Circle - Francis St at Huntington Ave,Parker St at Huntington Ave,42.33462893055976,-71.10407917767589,42.3384884941905,-71.09261138044758,member
+classic_bike,2026-10-06 08:40:19.964,2026-10-06 09:07:02.065,Lower Cambridgeport at Magazine St / Riverside Rd,Ames St at Main St,42.357218503176526,-71.1138716340065,42.3625,-71.08822,casual
+classic_bike,2026-10-06 17:32:38.027,2026-10-06 18:13:58.788,Innovation Lab - 125 Western Ave at Batten Way,955 Mass Ave,42.36371276003581,-71.12459778785706,42.36895180540729,-71.10998779535294,member
+electric_bike,2026-10-05 21:41:41.012,2026-10-05 21:48:23.871,Brighton Ave at Linden St,Innovation Lab - 125 Western Ave at Batten Way,42.3528376,-71.1296752,42.36371276003581,-71.12459778785706,member
+electric_bike,2026-10-24 16:14:54.031,2026-10-24 16:20:42.377,Forsyth St at Huntington Ave,Brigham Circle - Francis St at Huntington Ave,42.34002048,-71.09068836,42.33462893055976,-71.10407917767589,member
+electric_bike,2026-10-24 16:12:42.882,2026-10-24 16:26:54.806,Washington St at Waltham St,Charles Circle - Charles St at Cambridge St,42.341574718737476,-71.06890439987183,42.36079296858265,-71.07118962337152,member
+electric_bike,2026-10-24 10:47:32.497,2026-10-24 10:51:26.626,Cambridge Dept. of Public Works -147 Hampshire St.,Galileo Galilei Way at Main Street,42.37119727759414,-71.09759867191315,42.363003781560096,-71.08974037706501,member
+electric_bike,2026-10-24 15:08:42.800,2026-10-24 17:08:19.969,Bridge Street Neck,Bridge Street Neck,42.52810051875824,-70.88971138000488,42.52810051875824,-70.88971138000488,casual
+classic_bike,2026-10-12 07:13:19.482,2026-10-12 07:26:05.566,Charles Circle - Charles St at Cambridge St,359 Broadway - Broadway at Fayette Street,42.36079296858265,-71.07118962337152,42.370803,-71.104412,member
+electric_bike,2026-10-12 15:21:24.890,2026-10-12 15:33:51.262,Washington St at Waltham St,Lewis Wharf at Atlantic Ave,42.341574718737476,-71.06890439987183,42.363871,-71.050877,member
+electric_bike,2026-10-12 15:22:55.960,2026-10-12 15:37:36.719,Boylston St at Berkeley St,Shawmut Ave at Lenox St,42.3511419825475,-71.07329249382019,42.33584612997077,-71.08038157224655,member
+electric_bike,2026-10-18 00:19:28.786,2026-10-18 00:35:06.771,Mass Ave/Lafayette Square,Linear Park - Mass. Ave. at Cameron Ave. ,42.36356498989399,-71.10044184048091,42.397898,-71.129808,member
+electric_bike,2026-10-17 20:32:27.267,2026-10-17 20:37:58.912,Packard's Corner - Commonwealth Ave at Brighton Ave,Walbridge St at Commonwealth Ave,42.352261,-71.123831,42.34708220716352,-71.13458870331844,member
+electric_bike,2026-10-18 09:56:10.117,2026-10-18 09:58:40.921,Mass Ave at Hadley/Walden,Porter Square Station,42.39120971915856,-71.12260755160605,42.387995,-71.119084,member
+classic_bike,2026-10-17 23:58:12.091,2026-10-18 00:06:58.178,Washington St at Peters Park,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.342958,-71.067052,42.3436658245146,-71.08582377433777,member
+electric_bike,2026-10-17 21:53:51.073,2026-10-17 22:05:59.729,Boylston St at Jersey St,Brighton Ave at Linden St,42.344650628878306,-71.09732501226972,42.3528376,-71.1296752,member
+classic_bike,2026-10-14 07:11:28.686,2026-10-14 07:26:42.553,Charles Circle - Charles St at Cambridge St,359 Broadway - Broadway at Fayette Street,42.36079296858265,-71.07118962337152,42.370803,-71.104412,member
+classic_bike,2026-10-14 17:11:52.524,2026-10-14 17:23:11.460,Broad Canal Way North,Nashua Street at Red Auerbach Way,42.363219,-71.082811,42.365673,-71.064263,member
+electric_bike,2026-10-14 11:04:24.435,2026-10-14 11:20:40.462,Harvard Square at Mass Ave/ Dunster,Newbury St at Hereford St,42.373268,-71.118579,42.348696571668725,-71.0856199263563,member
+classic_bike,2026-10-14 17:20:27.128,2026-10-14 17:38:57.309,359 Broadway - Broadway at Fayette Street,Charles Circle - Charles St at Cambridge St,42.370803,-71.104412,42.36079296858265,-71.07118962337152,member
+classic_bike,2026-10-13 22:07:07.005,2026-10-13 22:14:08.860,Lansdowne T Stop,Huntington Ave at St. Alphonsus St,42.34734473177431,-71.1001680795016,42.33611341,-71.09921672,member
+electric_bike,2026-10-14 11:32:42.191,2026-10-14 11:40:48.474,Newbury St at Hereford St,Huntington Ave at St. Alphonsus St,42.348696571668725,-71.0856199263563,42.33611341,-71.09921672,member
+classic_bike,2026-10-13 22:27:29.406,2026-10-13 22:29:27.531,Tremont St at Northampton St,Shawmut Ave at Lenox St,42.338431795290944,-71.08169049924982,42.33584612997077,-71.08038157224655,member
+classic_bike,2026-10-14 07:49:15.747,2026-10-14 07:59:48.363,Cambridge Dept. of Public Works -147 Hampshire St.,MIT Carleton St at Amherst St,42.37119727759414,-71.09759867191315,42.36054174140606,-71.08669817447662,member
+electric_bike,2026-10-14 17:18:02.834,2026-10-14 17:33:21.037,St. Alphonsus St at Tremont St,Franklin Park Zoo - Franklin Park Rd at Blue Hill Ave,42.33329254719182,-71.10124647617339,42.303469,-71.085347,member
+electric_bike,2026-10-14 17:26:11.306,2026-10-14 17:35:14.883,Lewis Wharf at Atlantic Ave,Surface Rd at Summer St,42.363871,-71.050877,42.35294569782581,-71.05656400803126,member
+electric_bike,2026-10-14 10:44:21.822,2026-10-14 10:46:59.209,Tremont St at W. Dedham St,Massachusetts Ave at Columbus Ave,42.34254913737952,-71.07421449387857,42.340783,-71.081255,member
+classic_bike,2026-10-14 19:16:28.133,2026-10-14 19:30:50.663,175 N Harvard St,Western Ave at Everett St,42.364474565180565,-71.12840831285212,42.363168,-71.134719,member
+classic_bike,2026-10-14 18:12:46.043,2026-10-14 19:16:08.815,MIT at Mass Ave / Amherst St,175 N Harvard St,42.3583056,-71.0932723,42.364474565180565,-71.12840831285212,member
+electric_bike,2026-10-15 12:06:43.657,2026-10-15 12:21:03.262,Foss Park,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.39108438146733,-71.09039425849915,42.366426,-71.105495,member
+classic_bike,2026-10-15 16:27:03.368,2026-10-15 16:36:57.127,One Brigham Circle,Lansdowne T Stop,42.333922701369964,-71.10446508982932,42.34734473177431,-71.1001680795016,member
+classic_bike,2026-10-15 17:08:19.772,2026-10-15 17:14:51.233,MIT at Mass Ave / Amherst St,Central Square at Mass Ave / Essex St,42.3583056,-71.0932723,42.36507,-71.1031,member
+classic_bike,2026-10-15 07:47:17.858,2026-10-15 07:53:17.611,Mass Ave/Lafayette Square,Kendall T,42.36356498989399,-71.10044184048091,42.362427842912396,-71.08495473861694,member
+electric_bike,2026-10-07 08:17:33.539,2026-10-07 08:36:24.167,Main St at Brooks Park,Harvard Square at Brattle St / Eliot St,42.411709,-71.110444,42.373328798874056,-71.12098601080106,member
+electric_bike,2026-10-07 13:36:05.517,2026-10-07 14:11:06.568,Packard Ave at Powderhouse Blvd,Forsyth St at Huntington Ave,42.40449,-71.123413,42.34002048,-71.09068836,member
+classic_bike,2026-10-07 17:49:09.862,2026-10-07 18:05:24.897,Harvard University Gund Hall at Quincy St / Kirkland St,Ames St at Main St,42.376369,-71.114025,42.3625,-71.08822,member
+classic_bike,2026-10-07 09:33:07.309,2026-10-07 09:40:48.681,Porter Square Station,30 Dane St,42.387995,-71.119084,42.38100143038052,-71.10402522613185,member
+electric_bike,2026-10-07 07:29:05.673,2026-10-07 07:31:25.369,Shawmut Ave at Lenox St,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.33584612997077,-71.08038157224655,42.33624444796878,-71.08798563480377,member
+classic_bike,2026-10-13 07:28:38.514,2026-10-13 07:33:13.451,Powder House Circle - Nathan Tufts Park,Davis Square,42.400877,-71.116772,42.396969,-71.123024,member
+classic_bike,2026-10-13 17:12:06.005,2026-10-13 17:23:37.559,75 Binney St,Staniford St at Merrimac St,42.36550728505653,-71.0801375997653,42.36358,-71.063721,member
+electric_bike,2026-10-13 07:34:00.974,2026-10-13 07:44:08.220,Davis Square,55 Wheeler Street,42.396969,-71.123024,42.390821,-71.143946,member
+electric_bike,2026-10-13 09:16:07.674,2026-10-13 09:20:40.252,Porter Square Station,30 Dane St,42.387995,-71.119084,42.38100143038052,-71.10402522613185,member
+classic_bike,2026-10-12 20:25:05.594,2026-10-12 20:27:28.413,Tremont St at Northampton St,Shawmut Ave at Lenox St,42.338431795290944,-71.08169049924982,42.33584612997077,-71.08038157224655,member
+electric_bike,2026-10-13 18:06:09.542,2026-10-13 18:20:21.875,55 Wheeler Street,Powder House Circle - Nathan Tufts Park,42.390821,-71.143946,42.400877,-71.116772,member
+electric_bike,2026-10-13 14:19:30.854,2026-10-13 14:26:10.107,Galileo Galilei Way at Main Street,MIT Vassar St,42.363003781560096,-71.08974037706501,42.355601213279265,-71.10394477844238,member
+electric_bike,2026-10-13 07:15:27.567,2026-10-13 07:38:22.926,Back Bay T Stop - Dartmouth St at Stuart St,Arsenal on the Charles,42.34807412317439,-71.07657015323639,42.36349850640871,-71.16421658177295,member
+electric_bike,2026-10-13 16:44:37.567,2026-10-13 16:49:51.308,Huntington Ave at Mass Art,Lansdowne T Stop,42.336585554561154,-71.0988699646623,42.34734473177431,-71.1001680795016,member
+classic_bike,2026-10-13 14:52:47.911,2026-10-13 14:58:44.038,One Brigham Circle,Parker St at Huntington Ave,42.333922701369964,-71.10446508982932,42.3384884941905,-71.09261138044758,member
+electric_bike,2026-10-13 17:34:54.140,2026-10-13 17:39:47.751,Lewis Wharf at Atlantic Ave,Surface Rd at Summer St,42.363871,-71.050877,42.35294569782581,-71.05656400803126,member
+electric_bike,2026-10-13 11:31:51.139,2026-10-13 11:49:35.474,Valenti Way at Haverhill St,Huntington Ave at St. Alphonsus St,42.36473898691789,-71.05934903025626,42.33611341,-71.09921672,member
+electric_bike,2026-10-13 17:16:46.371,2026-10-13 17:41:47.149,Arsenal on the Charles,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.36349850640871,-71.16421658177295,42.33624444796878,-71.08798563480377,member
+electric_bike,2026-10-13 17:44:35.340,2026-10-13 18:00:36.549,University Park,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.36264779118595,-71.10006093978882,42.33624444796878,-71.08798563480377,member
+electric_bike,2026-10-13 19:14:51.729,2026-10-13 19:18:42.670,Washington St at Melnea Cass Blvd,Parker St at Huntington Ave,42.332817,-71.081198,42.3384884941905,-71.09261138044758,member
+classic_bike,2026-10-13 16:43:39.697,2026-10-13 16:57:11.805,359 Broadway - Broadway at Fayette Street,Charles Circle - Charles St at Cambridge St,42.370803,-71.104412,42.36079296858265,-71.07118962337152,member
+electric_bike,2026-10-09 08:51:00.636,2026-10-09 08:56:57.225,High St at Federal St,Lewis Wharf at Atlantic Ave,42.35352778,-71.05622222,42.363871,-71.050877,member
+classic_bike,2026-10-09 09:54:39.092,2026-10-09 10:05:56.317,Charles Circle - Charles St at Cambridge St,Central Square at Mass Ave / Essex St,42.36079296858265,-71.07118962337152,42.36507,-71.1031,member
+classic_bike,2026-10-09 18:57:14.619,2026-10-09 19:04:16.858,Parker St at Huntington Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3384884941905,-71.09261138044758,42.3436658245146,-71.08582377433777,member
+classic_bike,2026-10-09 17:19:53.776,2026-10-09 17:29:00.937,Teele Square,Lesley University,42.40087950159558,-71.12590793383788,42.38674802045056,-71.11901879310608,member
+electric_bike,2026-10-09 18:23:05.447,2026-10-09 18:32:17.648,St. Alphonsus St at Tremont St,Lansdowne T Stop,42.33329254719182,-71.10124647617339,42.34734473177431,-71.1001680795016,member
+classic_bike,2026-10-09 16:48:00.395,2026-10-09 17:00:15.690,Pier 4 Blvd at Autumn Ln,Albany St at E. Brookline St,42.3502102,-71.0446705,42.33664795427071,-71.0689445958451,member
+electric_bike,2026-10-09 18:13:49.351,2026-10-09 18:29:01.387,Charles Circle - Charles St at Cambridge St,359 Broadway - Broadway at Fayette Street,42.36079296858265,-71.07118962337152,42.370803,-71.104412,member
+classic_bike,2026-10-09 12:20:15.174,2026-10-09 12:33:05.167,359 Broadway - Broadway at Fayette Street,Charles Circle - Charles St at Cambridge St,42.370803,-71.104412,42.36079296858265,-71.07118962337152,member
+electric_bike,2026-10-09 16:30:57.619,2026-10-09 16:47:56.178,St. Alphonsus St at Tremont St,Valenti Way at Haverhill St,42.33329254719182,-71.10124647617339,42.36473898691789,-71.05934903025626,member
+electric_bike,2026-10-26 13:00:40.590,2026-10-26 13:10:07.682,Boylston St at Berkeley St,Boston Public Market - Surface Rd at Sudbury St,42.3511419825475,-71.07329249382019,42.362561,-71.057489,member
+electric_bike,2026-10-26 17:59:56.783,2026-10-26 18:04:26.437,MIT Carleton St at Amherst St,Mass Ave/Lafayette Square,42.36054174140606,-71.08669817447662,42.36356498989399,-71.10044184048091,member
+classic_bike,2026-10-26 08:39:55.410,2026-10-26 08:46:37.534,Cambridge Dept. of Public Works -147 Hampshire St.,Ames St at Broadway,42.37119727759414,-71.09759867191315,42.3636929,-71.0875672,member
+classic_bike,2026-10-30 15:20:49.850,2026-10-30 15:27:01.938,955 Mass Ave,Dana Park,42.36895180540729,-71.10998779535294,42.361780439606044,-71.10809952020645,member
+classic_bike,2026-10-30 16:42:15.177,2026-10-30 16:56:19.725,Dana Park,Harvard Square at Mass Ave/ Dunster,42.361780439606044,-71.10809952020645,42.373268,-71.118579,member
+classic_bike,2026-10-30 16:05:37.661,2026-10-30 16:08:49.774,Western Ave at Everett St,Innovation Lab - 125 Western Ave at Batten Way,42.363168,-71.134719,42.36371276003581,-71.12459778785706,member
+classic_bike,2026-10-30 18:09:00.272,2026-10-30 19:16:52.835,Innovation Lab - 125 Western Ave at Batten Way,Innovation Lab - 125 Western Ave at Batten Way,42.36371276003581,-71.12459778785706,42.36371276003581,-71.12459778785706,member
+electric_bike,2026-10-30 07:21:55.623,2026-10-30 07:32:52.921,Lewis Wharf at Atlantic Ave,Clarendon St at Newbury St,42.363871,-71.050877,42.35158970719186,-71.07571057475647,member
+classic_bike,2026-10-30 16:28:33.733,2026-10-30 16:37:06.025,Harvard Square at Mass Ave/ Dunster,Mass Ave/Lafayette Square,42.373268,-71.118579,42.36356498989399,-71.10044184048091,member
+classic_bike,2026-10-29 23:59:09.878,2026-10-30 00:16:25.724,University Park,Honan Library,42.36264779118595,-71.10006093978882,42.36027370454934,-71.12852452327388,member
+electric_bike,2026-10-29 20:20:04.725,2026-10-29 20:25:41.323,Mass Ave/Lafayette Square,Beacon St at Massachusetts Ave,42.36356498989399,-71.10044184048091,42.35082680669095,-71.0898108780384,member
+electric_bike,2026-10-29 22:36:52.269,2026-10-29 22:41:30.319,Beacon St at Massachusetts Ave,Mass Ave/Lafayette Square,42.35082680669095,-71.0898108780384,42.36356498989399,-71.10044184048091,member
+electric_bike,2026-10-30 16:17:40.267,2026-10-30 16:26:02.355,Lewis Wharf at Atlantic Ave,Surface Rd at Summer St,42.363871,-71.050877,42.35294569782581,-71.05656400803126,member
+electric_bike,2026-10-30 08:59:28.410,2026-10-30 09:04:14.257,Surface Rd at Summer St,Lewis Wharf at Atlantic Ave,42.35294569782581,-71.05656400803126,42.363871,-71.050877,member
+electric_bike,2026-10-30 14:35:52.705,2026-10-30 14:56:10.424,Pearl St at Milk St,Somerville City Hall Annex,42.35677593,-71.05549774,42.39189811591863,-71.09745375830244,member
+electric_bike,2026-10-30 16:53:58.041,2026-10-30 16:56:25.959,Shawmut Ave at Lenox St,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.33584612997077,-71.08038157224655,42.33624444796878,-71.08798563480377,member
+electric_bike,2026-10-29 20:18:30.299,2026-10-29 20:30:18.888,Shawmut Ave at Herald St,Huntington Ave at St. Alphonsus St,42.346647,-71.066049,42.33611341,-71.09921672,member
+electric_bike,2026-10-30 16:05:20.907,2026-10-30 16:21:09.854,Fenway at Museum Rd,Valenti Way at Haverhill St,42.33919988,-71.09662527,42.36473898691789,-71.05934903025626,member
+electric_bike,2026-10-29 22:58:16.891,2026-10-29 23:12:44.772,Nashua Street at Red Auerbach Way,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.365673,-71.064263,42.3436658245146,-71.08582377433777,member
+electric_bike,2026-10-30 07:38:15.699,2026-10-30 07:48:41.571,Davis Square,55 Wheeler Street,42.396969,-71.123024,42.390821,-71.143946,member
+electric_bike,2026-10-30 07:34:32.910,2026-10-30 07:37:46.432,Powder House Circle - Nathan Tufts Park,Davis Square,42.400877,-71.116772,42.396969,-71.123024,member
+electric_bike,2026-10-30 18:07:01.611,2026-10-30 18:19:24.262,55 Wheeler Street,Powder House Circle - Nathan Tufts Park,42.390821,-71.143946,42.400877,-71.116772,member
+classic_bike,2026-10-30 06:35:12.152,2026-10-30 06:50:19.474,359 Broadway - Broadway at Fayette Street,Charles Circle - Charles St at Cambridge St,42.370803,-71.104412,42.36079296858265,-71.07118962337152,member
+classic_bike,2026-10-30 17:29:06.841,2026-10-30 17:44:06.466,Charles Circle - Charles St at Cambridge St,359 Broadway - Broadway at Fayette Street,42.36079296858265,-71.07118962337152,42.370803,-71.104412,member
+classic_bike,2026-10-29 17:13:21.723,2026-10-29 17:23:29.462,75 Binney St,Staniford St at Merrimac St,42.36550728505653,-71.0801375997653,42.36358,-71.063721,member
+classic_bike,2026-10-29 15:26:40.010,2026-10-29 15:39:48.155,Post Office Square,Staniford St at Merrimac St,42.35585435522005,-71.05459745998814,42.36358,-71.063721,member
+electric_bike,2026-10-29 18:06:14.886,2026-10-29 18:16:09.523,Shawmut Ave at Lenox St,Washington St at Melnea Cass Blvd,42.33584612997077,-71.08038157224655,42.332817,-71.081198,member
+electric_bike,2026-10-29 07:28:22.408,2026-10-29 07:30:34.229,Shawmut Ave at Lenox St,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.33584612997077,-71.08038157224655,42.33624444796878,-71.08798563480377,member
+classic_bike,2026-10-29 17:02:55.431,2026-10-29 17:06:58.924,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,Shawmut Ave at Lenox St,42.33624444796878,-71.08798563480377,42.33584612997077,-71.08038157224655,member
+electric_bike,2026-10-29 16:17:02.827,2026-10-29 16:35:29.972,Post Office Square,Somerville City Hall Annex,42.35585435522005,-71.05459745998814,42.39189811591863,-71.09745375830244,member
+classic_bike,2026-10-28 21:52:25.945,2026-10-28 21:57:44.146,Beacon St at Massachusetts Ave,New Edgerly Plaza - Westland Ave at Edgerly Rd,42.35082680669095,-71.0898108780384,42.34367194,-71.08742,member
+electric_bike,2026-10-29 07:16:22.779,2026-10-29 07:29:39.790,Ball Sq,55 Wheeler Street,42.39936816059618,-71.11111521723615,42.390821,-71.143946,member
+electric_bike,2026-10-29 18:16:40.147,2026-10-29 18:29:29.631,55 Wheeler Street,Powder House Circle - Nathan Tufts Park,42.390821,-71.143946,42.400877,-71.116772,member
+classic_bike,2026-10-29 19:09:16.832,2026-10-29 19:40:13.823,Lechmere Canal Park,Forsyth St at Huntington Ave,42.36984,-71.076079,42.34002048,-71.09068836,member
+classic_bike,2026-10-29 15:08:16.105,2026-10-29 15:16:55.392,Parker St at Huntington Ave,One Brigham Circle,42.3384884941905,-71.09261138044758,42.333922701369964,-71.10446508982932,member
+classic_bike,2026-10-29 09:49:08.515,2026-10-29 10:01:48.193,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Charles Circle - Charles St at Cambridge St,42.366426,-71.105495,42.36079296858265,-71.07118962337152,member

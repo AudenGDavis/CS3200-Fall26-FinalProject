@@ -1,0 +1,100 @@
+start_time,end_time,start_station,end_station,bike_id,member_status,zip_code,gender
+12/31/2013 23:25,12/31/2013 23:29,Ames St at Main St,One Kendall Square at Hampshire St / Portland St,T01163,Member,2141,female
+12/31/2013 22:23,12/31/2013 22:31,One Broadway / Kendall Sq at Main St / 3rd St,Central Square at Mass Ave / Essex St,T01396,Member,2138,male
+12/31/2013 22:22,12/31/2013 22:27,Harvard Square at Mass Ave/ Dunster,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,T01230,Member,2138,male
+12/31/2013 22:21,12/31/2013 22:30,Harvard Square at Mass Ave/ Dunster,Porter Square Station,T01364,Member,2171,male
+12/31/2013 21:44,12/31/2013 21:57,MIT at Mass Ave / Amherst St,Harvard Square at Mass Ave/ Dunster,T01364,Member,2171,male
+12/31/2013 21:35,12/31/2013 21:43,Cambridge Main Library at Broadway / Trowbridge St,Porter Square Station,B01466,Member,2140,male
+12/31/2013 21:35,12/31/2013 21:43,Cambridge Main Library at Broadway / Trowbridge St,Porter Square Station,B01483,Member,2138,female
+12/31/2013 21:32,12/31/2013 21:51,Harvard Square at Mass Ave/ Dunster,Inman Square at Vellucci Plaza / Hampshire St,B01462,Casual,,
+12/31/2013 21:27,12/31/2013 21:29,359 Broadway - Broadway at Fayette Street,Cambridge Main Library at Broadway / Trowbridge St,T01255,Member,2138,male
+12/31/2013 21:18,12/31/2013 21:24,Harvard Square at Mass Ave/ Dunster,359 Broadway - Broadway at Fayette Street,T01428,Member,2139,male
+12/31/2013 21:15,12/31/2013 21:26,Inman Square at Vellucci Plaza / Hampshire St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01195,Member,2143,male
+12/31/2013 20:21,12/31/2013 20:29,Harvard University Gund Hall at Quincy St / Kirkland S,Harvard Square at Mass Ave/ Dunster,T01209,Casual,,
+12/31/2013 19:57,12/31/2013 20:03,Inman Square at Vellucci Plaza / Hampshire St,Central Square at Mass Ave / Essex St,T01068,Member,2143,male
+12/31/2013 19:43,12/31/2013 19:48,359 Broadway - Broadway at Fayette Street,Harvard Square at Mass Ave/ Dunster,T01192,Member,2139,male
+12/31/2013 19:41,12/31/2013 19:47,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,Harvard University River Houses - DeWolfe St at Grant St,T01156,Member,2138,male
+12/31/2013 18:56,12/31/2013 19:05,Porter Square Station,Cambridge Main Library at Broadway / Trowbridge St,T01446,Member,2140,male
+12/31/2013 18:54,12/31/2013 18:59,MIT Stata Center at Vassar St / Main St,Central Square at Mass Ave / Essex St,T01145,Member,2139,male
+12/31/2013 18:39,12/31/2013 18:49,One Broadway / Kendall Sq at Main St / 3rd St,Cambridge Main Library at Broadway / Trowbridge St,T01331,Member,2139,male
+12/31/2013 18:28,12/31/2013 18:48,One Broadway / Kendall Sq at Main St / 3rd St,Lower Cambridgeport at Magazine St/Riverside Rd,T01137,Member,2139,male
+12/31/2013 18:20,12/31/2013 18:29,Lechmere Station at Cambridge St / First St,Cambridge St - at Columbia St / Webster Ave,T01198,Member,2141,female
+12/31/2013 18:11,12/31/2013 18:15,One Kendall Square at Hampshire St / Portland St,Ames St at Main St,T01163,Member,2139,male
+12/31/2013 17:55,12/31/2013 18:01,Lower Cambridgeport at Magazine St/Riverside Rd,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,T01199,Member,2138,female
+12/31/2013 17:43,12/31/2013 17:50,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,Harvard University Gund Hall at Quincy St / Kirkland S,T01351,Member,2138,female
+12/31/2013 17:37,12/31/2013 17:51,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,Central Square at Mass Ave / Essex St,T01212,Member,2139,female
+12/31/2013 17:37,12/31/2013 17:48,One Kendall Square at Hampshire St / Portland St,Harvard Square at Mass Ave/ Dunster,B01462,Member,2140,male
+12/31/2013 17:37,12/31/2013 17:39,One Kendall Square at Hampshire St / Portland St,Ames St at Main St,B01491,Member,2171,male
+12/31/2013 17:28,12/31/2013 17:36,One Kendall Square at Hampshire St / Portland St,Cambridge Main Library at Broadway / Trowbridge St,T01014,Member,2138,male
+12/31/2013 17:23,12/31/2013 17:33,MIT Stata Center at Vassar St / Main St,MIT at Mass Ave / Amherst St,B01479,Member,2215,male
+12/31/2013 17:09,12/31/2013 17:30,Harvard Square at Mass Ave/ Dunster,Cambridge St - at Columbia St / Webster Ave,T01205,Casual,,
+12/31/2013 17:05,12/31/2013 17:28,Harvard Square at Mass Ave/ Dunster,Cambridge St - at Columbia St / Webster Ave,T01052,Casual,,
+12/31/2013 16:52,12/31/2013 16:55,Inman Square at Vellucci Plaza / Hampshire St,359 Broadway - Broadway at Fayette Street,T01135,Member,2139,male
+12/31/2013 16:52,12/31/2013 16:59,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,MIT at Mass Ave / Amherst St,T01435,Member,2115,female
+12/31/2013 16:47,12/31/2013 16:57,Porter Square Station,Porter Square Station,T01446,Member,2144,male
+12/31/2013 16:43,12/31/2013 16:46,Harvard Square at Mass Ave/ Dunster,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,T01306,Member,2138,male
+12/31/2013 16:30,12/31/2013 16:37,Central Square at Mass Ave / Essex St,Inman Square at Vellucci Plaza / Hampshire St,T01083,Member,2446,female
+12/31/2013 16:25,12/31/2013 16:28,One Broadway / Kendall Sq at Main St / 3rd St,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,T01185,Member,2141,male
+12/31/2013 16:25,12/31/2013 16:37,Central Square at Mass Ave / Essex St,Porter Square Station,T01446,Member,2140,male
+12/31/2013 16:14,12/31/2013 16:23,Porter Square Station,Inman Square at Vellucci Plaza / Hampshire St,T01195,Member,2143,male
+12/31/2013 16:11,12/31/2013 16:18,MIT at Mass Ave / Amherst St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01435,Member,2115,female
+12/31/2013 16:09,12/31/2013 16:13,One Broadway / Kendall Sq at Main St / 3rd St,One Kendall Square at Hampshire St / Portland St,T01042,Member,2115,male
+12/31/2013 16:05,12/31/2013 16:09,Ames St at Main St,Binney St / Sixth St,T01325,Member,2139,female
+12/31/2013 16:03,12/31/2013 16:19,MIT Stata Center at Vassar St / Main St,Harvard Square at Brattle St / Eliot St,T01223,Member,2138,male
+12/31/2013 15:54,12/31/2013 16:00,Harvard Square at Brattle St / Eliot St,359 Broadway - Broadway at Fayette Street,B01469,Member,2143,female
+12/31/2013 15:46,12/31/2013 15:54,MIT Stata Center at Vassar St / Main St,Lower Cambridgeport at Magazine St/Riverside Rd,T01165,Member,2139,male
+12/31/2013 15:34,12/31/2013 15:43,Inman Square at Vellucci Plaza / Hampshire St,Porter Square Station,T01195,Member,2143,male
+12/31/2013 15:33,12/31/2013 15:39,Central Square at Mass Ave / Essex St,MIT Stata Center at Vassar St / Main St,T01049,Member,2139,male
+12/31/2013 15:26,12/31/2013 16:09,MIT at Mass Ave / Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,T01185,Casual,,
+12/31/2013 15:26,12/31/2013 16:10,MIT at Mass Ave / Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,T01137,Casual,,
+12/31/2013 15:22,12/31/2013 15:34,Harvard Square at Brattle St / Eliot St,Porter Square Station,T01065,Member,2138,female
+12/31/2013 15:18,12/31/2013 15:21,359 Broadway - Broadway at Fayette Street,Cambridge Main Library at Broadway / Trowbridge St,B01466,Member,2138,male
+12/31/2013 15:15,12/31/2013 15:21,Harvard Square at Brattle St / Eliot St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,T01294,Casual,,
+12/31/2013 15:07,12/31/2013 15:12,Harvard Square at Mass Ave/ Dunster,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,T01377,Member,2421,male
+12/31/2013 15:01,12/31/2013 15:07,Harvard Square at Mass Ave/ Dunster,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01274,Member,2138,male
+12/31/2013 15:02,12/31/2013 15:07,Harvard Square at Mass Ave/ Dunster,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01168,Casual,,
+12/31/2013 15:01,12/31/2013 15:07,Harvard Square at Mass Ave/ Dunster,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01175,Casual,,
+12/31/2013 14:58,12/31/2013 15:01,Cambridge Main Library at Broadway / Trowbridge St,359 Broadway - Broadway at Fayette Street,B01466,Member,2138,male
+12/31/2013 14:57,12/31/2013 15:04,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Harvard Square at Mass Ave/ Dunster,T01220,Member,2139,male
+12/31/2013 14:52,12/31/2013 15:08,One Kendall Square at Hampshire St / Portland St,Harvard Square at Brattle St / Eliot St,T01134,Casual,,
+12/31/2013 14:52,12/31/2013 14:58,MIT at Mass Ave / Amherst St,Ames St at Main St,T01393,Member,2139,male
+12/31/2013 14:37,12/31/2013 14:43,Ames St at Main St,MIT at Mass Ave / Amherst St,T01125,Member,2139,male
+12/31/2013 14:37,12/31/2013 14:47,Cambridge St - at Columbia St / Webster Ave,MIT at Mass Ave / Amherst St,T01393,Member,2139,male
+12/31/2013 14:32,12/31/2013 14:53,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Linear Park - Mass. Ave. at Cameron Ave. ,T01233,Member,2474,female
+12/31/2013 14:15,12/31/2013 14:29,MIT at Mass Ave / Amherst St,Ames St at Main St,T01323,Member,2142,male
+12/31/2013 14:15,12/31/2013 14:28,Harvard Square at Mass Ave/ Dunster,MIT at Mass Ave / Amherst St,T01185,Casual,,
+12/31/2013 14:14,12/31/2013 14:29,Harvard Square at Mass Ave/ Dunster,MIT at Mass Ave / Amherst St,T01137,Casual,,
+12/31/2013 14:12,12/31/2013 14:18,One Kendall Square at Hampshire St / Portland St,One Broadway / Kendall Sq at Main St / 3rd St,T01042,Member,2115,male
+12/31/2013 14:09,12/31/2013 14:14,One Broadway / Kendall Sq at Main St / 3rd St,MIT at Mass Ave / Amherst St,T01174,Member,2144,male
+12/31/2013 14:01,12/31/2013 14:05,MIT at Mass Ave / Amherst St,One Kendall Square at Hampshire St / Portland St,T01163,Member,2115,male
+12/31/2013 13:59,12/31/2013 14:05,Ames St at Main St,MIT at Mass Ave / Amherst St,T01388,Member,2142,male
+12/31/2013 13:55,12/31/2013 14:02,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Ames St at Main St,T01101,Member,2139,male
+12/31/2013 13:52,12/31/2013 14:09,Cambridge St - at Columbia St / Webster Ave,Harvard Square at Mass Ave/ Dunster,T01168,Casual,,
+12/31/2013 13:52,12/31/2013 14:09,Cambridge St - at Columbia St / Webster Ave,Harvard Square at Mass Ave/ Dunster,T01175,Casual,,
+12/31/2013 13:48,12/31/2013 13:51,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,Ames St at Main St,T01325,Member,2131,male
+12/31/2013 13:46,12/31/2013 13:48,MIT Stata Center at Vassar St / Main St,Ames St at Main St,T01342,Member,2142,male
+12/31/2013 13:42,12/31/2013 13:49,Central Square at Mass Ave / Essex St,One Kendall Square at Hampshire St / Portland St,T01134,Member,2139,male
+12/31/2013 13:40,12/31/2013 13:45,Harvard University Gund Hall at Quincy St / Kirkland S,Inman Square at Vellucci Plaza / Hampshire St,T01230,Member,2210,male
+12/31/2013 13:35,12/31/2013 13:50,Ames St at Main St,Central Square at Mass Ave / Essex St,B01468,Member,2139,female
+12/31/2013 13:29,12/31/2013 14:15,One Broadway / Kendall Sq at Main St / 3rd St,One Broadway / Kendall Sq at Main St / 3rd St,T01331,Member,2142,male
+12/31/2013 13:26,12/31/2013 13:32,Porter Square Station,Linear Park - Mass. Ave. at Cameron Ave. ,T01229,Member,2144,female
+12/31/2013 13:21,12/31/2013 13:25,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Inman Square at Vellucci Plaza / Hampshire St,T01195,Member,2139,male
+12/31/2013 13:12,12/31/2013 13:18,One Kendall Square at Hampshire St / Portland St,Inman Square at Vellucci Plaza / Hampshire St,T01306,Member,2141,male
+12/31/2013 13:07,12/31/2013 13:14,MIT Stata Center at Vassar St / Main St,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,T01268,Member,2460,male
+12/31/2013 12:55,12/31/2013 13:04,MIT at Mass Ave / Amherst St,Cambridge St - at Columbia St / Webster Ave,T01393,Member,2143,male
+12/31/2013 12:42,12/31/2013 12:51,MIT Stata Center at Vassar St / Main St,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,T01033,Member,2140,female
+12/31/2013 12:28,12/31/2013 12:37,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,MIT Stata Center at Vassar St / Main St,T01354,Member,2140,female
+12/31/2013 12:24,12/31/2013 12:26,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,B01112,Member,2140,female
+12/31/2013 12:24,12/31/2013 12:28,MIT at Mass Ave / Amherst St,MIT Stata Center at Vassar St / Main St,T01223,Member,2139,male
+12/31/2013 12:22,12/31/2013 12:23,MIT at Mass Ave / Amherst St,MIT at Mass Ave / Amherst St,T01163,Member,2139,male
+12/31/2013 12:18,12/31/2013 13:06,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,One Broadway / Kendall Sq at Main St / 3rd St,T01387,Casual,,
+12/31/2013 12:19,12/31/2013 13:06,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,One Broadway / Kendall Sq at Main St / 3rd St,B01462,Casual,,
+12/31/2013 12:12,12/31/2013 12:19,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,MIT Stata Center at Vassar St / Main St,T01268,Member,2460,male
+12/31/2013 12:08,12/31/2013 12:13,MIT Stata Center at Vassar St / Main St,Central Square at Mass Ave / Essex St,T01358,Member,2467,male
+12/31/2013 12:04,12/31/2013 12:10,One Kendall Square at Hampshire St / Portland St,MIT at Mass Ave / Amherst St,T01106,Member,2134,male
+12/31/2013 11:52,12/31/2013 11:57,One Kendall Square at Hampshire St / Portland St,359 Broadway - Broadway at Fayette Street,T01210,Member,2141,male
+12/31/2013 11:50,12/31/2013 12:07,Lower Cambridgeport at Magazine St/Riverside Rd,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,T01387,Member,2139,male
+12/31/2013 11:44,12/31/2013 11:50,One Kendall Square at Hampshire St / Portland St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01177,Member,2478,male
+12/31/2013 11:26,12/31/2013 11:33,Central Square at Mass Ave / Essex St,Inman Square at Vellucci Plaza / Hampshire St,B01474,Member,2139,female
+12/31/2013 11:16,12/31/2013 11:28,Harvard Square at Brattle St / Eliot St,MIT Stata Center at Vassar St / Main St,T01165,Member,2138,male
+12/31/2013 11:09,12/31/2013 11:16,Central Square at Mass Ave / Essex St,MIT at Mass Ave / Amherst St,T01435,Member,2142,male

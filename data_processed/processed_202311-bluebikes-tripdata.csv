@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+docked_bike,2023-11-05 15:11:33,2023-11-05 15:31:10,Alewife Station at Russell Field,Harvard Square at Brattle St / Eliot St,42.396105,-71.139459,42.373329,-71.120986,casual
+docked_bike,2023-11-07 17:01:55,2023-11-07 17:13:34,Main St at Austin St,Gore Street at Lambert Street,42.375603,-71.064608,42.37308,-71.086342,member
+docked_bike,2023-11-09 20:26:49,2023-11-10 07:42:11,Purchase St at Pearl St,,42.354659,-71.053181,,,casual
+docked_bike,2023-11-30 18:16:44,2023-11-30 18:35:16,Seaport Square - Seaport Blvd at Northern Ave,Cambridge Crossing at North First Street,42.351481,-71.04436,42.371141,-71.076198,member
+docked_bike,2023-11-29 17:09:36,2023-11-29 17:23:58,Seaport Square - Seaport Blvd at Northern Ave,Cambridge Crossing at North First Street,42.351481,-71.04436,42.371141,-71.076198,member
+docked_bike,2023-11-24 14:50:53,2023-11-24 15:04:00,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,Murphy Skating Rink - 1880 Day Blvd,42.351586,-71.045692,42.336448,-71.023739,member
+docked_bike,2023-11-20 20:38:03,2023-11-20 20:53:33,Seaport Square - Seaport Blvd at Northern Ave,Murphy Skating Rink - 1880 Day Blvd,42.351481,-71.04436,42.336448,-71.023739,casual
+docked_bike,2023-11-07 16:45:48,2023-11-07 16:59:51,Galileo Galilei Way at Main Street,Kenmore Square,42.363004,-71.08974,42.348706,-71.097009,member
+docked_bike,2023-11-26 08:49:06,2023-11-26 09:02:22,Alewife Station at Russell Field,Railroad Lot and Minuteman Bikeway,42.396105,-71.139459,42.41606457115141,-71.15336636682059,member
+docked_bike,2023-11-02 19:08:41,2023-11-02 19:14:20,Ames St at Main St,Cambridge Dept. of Public Works -147 Hampshire St.,42.3625,-71.08822,42.371197,-71.097599,member
+docked_bike,2023-11-01 12:20:24,2023-11-01 12:36:04,Church St,One Broadway / Kendall Sq at Main St / 3rd St,42.374339,-71.119664,42.362242,-71.083111,member
+docked_bike,2023-11-18 21:39:52,2023-11-18 21:50:02,Alewife MBTA at Steel Place,Mass Ave at Hadley/Walden,42.395588,-71.142606,42.39120971915856,-71.12260755160605,casual
+docked_bike,2023-11-16 16:53:26,2023-11-16 17:02:52,Ames St at Main St,University Park,42.3625,-71.08822,42.36264779118595,-71.10006093978882,member
+docked_bike,2023-11-01 17:41:55,2023-11-01 18:07:11,Nichols Ave. at Watertown Greenway,Linear Park - Mass. Ave. at Cameron Ave. ,42.36762,-71.156566,42.397828,-71.130516,member
+docked_bike,2023-11-03 08:36:59,2023-11-03 08:49:09,State Street at Channel Center,Cross St at Hanover St,42.344137,-71.052608,42.362811,-71.056067,member
+docked_bike,2023-11-17 14:30:27,2023-11-17 14:48:06,Washington Sq,Parker St at Huntington Ave,42.339858,-71.134211,42.3384884941905,-71.09261138044758,member
+docked_bike,2023-11-16 08:47:43,2023-11-16 08:59:02,Hyde Square - Barbara St at Centre St,Hyde Square - Barbara St at Centre St,42.321765,-71.109841,42.32176525723952,-71.10984160567114,member
+docked_bike,2023-11-02 13:52:22,2023-11-02 14:16:50,Williams St at Washington St,Williams St at Washington St,42.306539,-71.107669,42.306539,-71.107669,member
+docked_bike,2023-11-09 17:41:17,2023-11-09 17:59:03,Galileo Galilei Way at Main Street,Valenti Way at Haverhill St,42.363004,-71.08974,42.364739,-71.059349,member
+docked_bike,2023-11-28 09:56:43,2023-11-28 10:06:59,Watertown Sq,Arsenal Yards,42.36526,-71.185733,42.36277388549605,-71.15764854490408,member
+docked_bike,2023-11-10 07:07:00,2023-11-10 07:19:15,Williams St at Washington St,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.306539,-71.107669,42.33624444796878,-71.08798563480377,member
+docked_bike,2023-11-16 20:18:33,2023-11-16 20:38:52,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,42.351586,-71.045692,42.326599,-71.066498,casual
+docked_bike,2023-11-08 15:25:08,2023-11-08 15:45:46,Galileo Galilei Way at Main Street,Commonwealth Ave at Griggs St,42.363004,-71.08974,42.349225,-71.132753,casual
+docked_bike,2023-11-09 22:36:40,2023-11-09 22:45:18,Galileo Galilei Way at Main Street,One Kendall Square at Hampshire St / Portland St,42.363004,-71.08974,42.366277,-71.09169,casual
+docked_bike,2023-11-04 12:34:29,2023-11-04 12:59:47,Hyde Square - Barbara St at Centre St,S Huntington Ave at Heath St,42.321765,-71.109842,42.327604,-71.110892,casual
+docked_bike,2023-11-23 11:16:30,2023-11-23 11:46:47,Williams St at Washington St,Longwood Ave at Binney St,42.306539,-71.107669,42.338629,-71.1065,casual
+docked_bike,2023-11-25 13:18:12,2023-11-25 13:23:54,Hyde Square - Barbara St at Centre St,Jackson Square T Stop,42.321765,-71.109841,42.32293117195949,-71.10014140605927,member
+docked_bike,2023-11-03 17:04:42,2023-11-03 17:20:46,Tappan St at Brookline Hills MBTA,Jamaica St at South St,42.33137,-71.126884,42.306046,-71.115709,member
+docked_bike,2023-11-05 16:49:51,2023-11-05 18:08:17,Shawmut Ave at Oak St W,Shawmut Ave at Oak St W,42.348545,-71.065592,42.348545,-71.065592,casual
+docked_bike,2023-11-05 16:50:02,2023-11-05 18:08:55,Shawmut Ave at Oak St W,Shawmut Ave at Oak St W,42.348545,-71.065592,42.348545,-71.065592,casual
+docked_bike,2023-11-24 15:02:18,2023-11-24 15:04:41,Seaport Square - Seaport Blvd at Northern Ave,Seaport Square - Seaport Blvd at Northern Ave,42.351481,-71.04436,42.35148193460858,-71.04436084628105,casual
+docked_bike,2023-11-06 22:16:14,2023-11-06 22:16:33,Seaport Square - Seaport Blvd at Northern Ave,Seaport Square - Seaport Blvd at Northern Ave,42.351482,-71.044361,42.351482,-71.044361,member
+docked_bike,2023-11-11 11:04:17,2023-11-11 11:11:56,Seaport Square - Seaport Blvd at Northern Ave,Seaport Square - Seaport Blvd at Northern Ave,42.351481,-71.04436,42.35148193460858,-71.04436084628105,member
+docked_bike,2023-11-01 07:47:42,2023-11-01 08:07:39,Williams St at Washington St,Brookline Village - Station Street at MBTA,42.306539,-71.107669,42.332744,-71.116267,member
+docked_bike,2023-11-16 10:04:54,2023-11-16 10:10:54,Beacon St at Washington / Kirkland,Lesley University,42.378753,-71.107072,42.38674802045056,-71.11901879310608,member
+docked_bike,2023-11-17 17:16:26,2023-11-17 17:22:51,Williams St at Washington St,Centre St at Seaverns Ave,42.306539,-71.107669,42.3121203,-71.1142981,member
+docked_bike,2023-11-24 13:11:49,2023-11-24 13:20:29,Hyde Square - Barbara St at Centre St,Stony Brook T Stop,42.321765,-71.109841,42.316966,-71.104374,member
+docked_bike,2023-11-17 22:19:16,2023-11-17 22:25:09,Hyde Square - Barbara St at Centre St,Stony Brook T Stop,42.321765,-71.109841,42.316966,-71.104374,member
+docked_bike,2023-11-16 13:16:52,2023-11-16 13:26:21,Hyde Square - Barbara St at Centre St,Stony Brook T Stop,42.321765,-71.109841,42.316966,-71.104374,member
+docked_bike,2023-11-02 14:34:00,2023-11-02 14:41:04,Williams St at Washington St,Stony Brook T Stop,42.306539,-71.107669,42.316966,-71.104374,member
+docked_bike,2023-11-05 18:46:02,2023-11-05 19:19:00,Hyde Square - Barbara St at Centre St,Verizon Innovation Hub 10 Ware Street,42.321765,-71.109842,42.372509,-71.113054,member
+docked_bike,2023-11-29 09:24:25,2023-11-29 09:57:09,Tappan St at Brookline Hills MBTA,Tremont St at W. Dedham St,42.33137,-71.126883,42.34254913737952,-71.07421449387857,member
+docked_bike,2023-11-22 18:30:44,2023-11-22 18:36:18,Assembly Square T,Foss Park,42.392232,-71.077466,42.39108438146733,-71.09039425849915,member
+docked_bike,2023-11-13 08:30:18,2023-11-13 09:00:49,Hyde Square - Barbara St at Centre St,955 Mass Ave,42.321765,-71.109841,42.36895180540729,-71.10998779535294,member
+docked_bike,2023-11-10 13:29:50,2023-11-10 13:47:28,Beacon St at Massachusetts Ave,Soldiers Field Park - 111 Western Ave,42.350826,-71.08981,42.364263440638524,-71.1182756971175,member
+docked_bike,2023-11-16 14:49:53,2023-11-16 14:55:58,State Street at Channel Center,Seaport Blvd at Sleeper St,42.344137,-71.052608,42.35317809186252,-71.04817356923377,member
+docked_bike,2023-11-06 09:02:02,2023-11-06 09:39:51,Hyde Square - Barbara St at Centre St,Union Square - Somerville,42.321765,-71.109842,42.379648,-71.095405,casual
+docked_bike,2023-11-18 13:14:32,2023-11-18 13:43:57,Hyde Square - Barbara St at Centre St,Walnut Ave at School St,42.321765,-71.109841,42.31242399029812,-71.09616905450821,member
+docked_bike,2023-11-28 17:06:31,2023-11-28 17:12:08,Commonwealth Ave at Agganis Way,B.U. Central - 725 Comm. Ave.,42.351692,-71.119034,42.350406,-71.108279,member
+docked_bike,2023-11-29 19:22:46,2023-11-29 19:49:09,Packard's Corner - Commonwealth Ave at Brighton Ave,Sennott Park Broadway at Norfolk Street,42.352261,-71.123831,42.36860524248197,-71.09930185605663,casual
+docked_bike,2023-11-30 21:32:25,2023-11-30 21:47:21,Washington Sq,Boylston St at Massachusetts Ave,42.339858,-71.134212,42.347406,-71.086784,casual
+docked_bike,2023-11-07 18:52:00,2023-11-07 18:57:06,Washington St at Lenox St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.335099,-71.079038,42.343666,-71.085824,member
+docked_bike,2023-11-03 09:42:58,2023-11-03 09:56:49,Tremont St at West St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.354979,-71.063348,42.343666,-71.085824,member
+docked_bike,2023-11-30 17:58:01,2023-11-30 18:14:08,Tremont St at West St,Deerfield St at Commonwealth Ave,42.354979,-71.063348,42.34924376955301,-71.09728209692548,casual
+docked_bike,2023-11-10 10:09:47,2023-11-10 10:47:36,Tremont St at West St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.354979,-71.063348,42.3436658245146,-71.08582377433777,casual
+docked_bike,2023-11-02 15:30:33,2023-11-02 15:35:29,Washington St at Lenox St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.335099,-71.079038,42.343666,-71.085824,member
+docked_bike,2023-11-01 20:45:20,2023-11-01 21:06:13,Washington St at Lenox St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.335099,-71.079038,42.343666,-71.085824,member
+docked_bike,2023-11-29 16:16:00,2023-11-29 16:28:44,Williams St at Washington St,Roxbury Crossing T Stop - Columbus Ave at Tremont St,42.306539,-71.107669,42.331184,-71.095171,casual
+docked_bike,2023-11-03 13:46:04,2023-11-03 14:02:26,Clinton St at North St,W Broadway at Dorchester St,42.360703,-71.055249,42.335959,-71.046229,member
+docked_bike,2023-11-30 17:10:19,2023-11-30 17:26:07,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,W Broadway at Dorchester St,42.351586,-71.045692,42.335958979433094,-71.04622899561036,casual
+docked_bike,2023-11-25 09:39:36,2023-11-25 10:01:08,Hyde Square - Barbara St at Centre St,Commonwealth Ave At Babcock St,42.321765,-71.109841,42.35154734791375,-71.12126246094704,member
+docked_bike,2023-11-02 14:00:37,2023-11-02 14:23:38,Maverick St at Massport Path,Maverick Square - Lewis Mall,42.367741,-71.03336,42.368844,-71.039778,member
+docked_bike,2023-11-13 17:22:37,2023-11-13 17:41:25,Seaport Square - Seaport Blvd at Northern Ave,John Ahern Field at Kennedy-Longfellow School,42.351481,-71.04436,42.36903566594827,-71.08630959910442,member
+docked_bike,2023-11-28 18:04:14,2023-11-28 18:42:46,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,NCAAA - Walnut Ave at Crawford St,42.326599,-71.066498,42.316902,-71.091946,casual
+docked_bike,2023-11-10 17:05:50,2023-11-10 17:15:58,Beacon St at Washington / Kirkland,Mass Ave at Albany St,42.378753,-71.107072,42.36135837662249,-71.09670273977825,member
+docked_bike,2023-11-09 16:19:51,2023-11-09 16:35:34,Galileo Galilei Way at Main Street,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.363003,-71.08974,42.368019,-71.1242,member
+docked_bike,2023-11-30 17:34:55,2023-11-30 17:40:22,Galileo Galilei Way at Main Street,Central Square at Mass Ave / Essex St,42.363003,-71.08974,42.36507,-71.1031,member
+docked_bike,2023-11-14 17:10:39,2023-11-14 17:16:30,Galileo Galilei Way at Main Street,Central Square at Mass Ave / Essex St,42.363003,-71.08974,42.36507,-71.1031,member
+docked_bike,2023-11-01 20:13:15,2023-11-01 20:30:25,Galileo Galilei Way at Main Street,Central Square at Mass Ave / Essex St,42.363004,-71.08974,42.36507,-71.1031,member
+docked_bike,2023-11-07 12:00:17,2023-11-07 12:13:38,Government Center - Cambridge St at Court St,Harrison Ave at E. Dedham St,42.359825,-71.059796,42.339194,-71.06975,casual
+docked_bike,2023-11-26 19:08:38,2023-11-26 19:15:47,Union Square - Brighton Ave at Cambridge St,Union Square - Brighton Ave at Cambridge St,42.353334,-71.137313,42.353334,-71.137313,member
+docked_bike,2023-11-20 17:10:58,2023-11-20 17:19:48,Seaport Square - Seaport Blvd at Northern Ave,Government Center - Cambridge St at Court St,42.351481,-71.04436,42.3598253979878,-71.05979576244862,member
+docked_bike,2023-11-07 18:59:43,2023-11-07 19:17:06,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,Dartmouth St at Newbury St,42.351586,-71.045693,42.350961,-71.077828,member
+docked_bike,2023-11-08 16:21:42,2023-11-08 16:25:32,Binney St / Sixth St,Binney St / Sixth St,42.366088,-71.086336,42.366088,-71.086336,member
+docked_bike,2023-11-03 14:17:55,2023-11-03 14:18:27,Aquarium T Stop - 200 Atlantic Ave,Aquarium T Stop - 200 Atlantic Ave,42.360441,-71.050439,42.360441,-71.050439,casual
+docked_bike,2023-11-01 19:50:32,2023-11-01 20:15:04,Commonwealth Ave at Agganis Way,359 Broadway - Broadway at Fayette Street,42.351692,-71.119035,42.370803,-71.104412,member
+docked_bike,2023-11-15 15:29:28,2023-11-15 15:38:37,Perry Park,Kendall T,42.379273,-71.103419,42.362427842912396,-71.08495473861694,casual
+docked_bike,2023-11-30 08:26:32,2023-11-30 08:39:13,Main St at Austin St,One Broadway / Kendall Sq at Main St / 3rd St,42.375603,-71.064608,42.36224178650923,-71.0831107199192,member
+docked_bike,2023-11-12 14:17:58,2023-11-12 14:20:25,Ames St at Main St,One Broadway / Kendall Sq at Main St / 3rd St,42.3625,-71.08822,42.36224178650923,-71.0831107199192,member
+docked_bike,2023-11-03 15:27:37,2023-11-03 15:41:33,Beacon St at Washington / Kirkland,Kendall T,42.378754,-71.107072,42.362428,-71.084955,member
+docked_bike,2023-11-29 18:55:02,2023-11-29 19:03:58,MIT at Mass Ave / Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,42.3581,-71.093198,42.36224178650923,-71.0831107199192,member
+docked_bike,2023-11-16 17:53:53,2023-11-16 18:08:30,Valenti Way at Haverhill St,One Broadway / Kendall Sq at Main St / 3rd St,42.364739,-71.059349,42.362242,-71.083111,casual
+docked_bike,2023-11-13 15:37:08,2023-11-13 15:45:46,Third at Binney,Kendall T,42.365444,-71.082771,42.362427842912396,-71.08495473861694,member
+docked_bike,2023-11-06 17:44:42,2023-11-06 17:57:35,Williams St at Washington St,MLK Blvd at Washington St,42.306539,-71.107669,42.321438,-71.091261,member
+docked_bike,2023-11-28 08:45:49,2023-11-28 08:55:57,Kenmore Square,Kendall T,42.348706,-71.097009,42.362427842912396,-71.08495473861694,member
+docked_bike,2023-11-13 11:09:02,2023-11-13 11:13:28,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,One Broadway / Kendall Sq at Main St / 3rd St,42.367074,-71.076792,42.36224178650923,-71.0831107199192,member
+docked_bike,2023-11-11 14:21:21,2023-11-11 14:27:24,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,Kendall T,42.367074,-71.076793,42.362428,-71.084955,member
+docked_bike,2023-11-17 22:03:14,2023-11-17 22:16:38,Copley Square - Dartmouth St at Boylston St,One Broadway / Kendall Sq at Main St / 3rd St,42.349928,-71.077392,42.36224178650923,-71.0831107199192,member
+docked_bike,2023-11-25 10:59:32,2023-11-25 11:03:46,75 Binney St,Kendall T,42.365507,-71.080137,42.362427842912396,-71.08495473861694,member
+docked_bike,2023-11-11 15:44:26,2023-11-11 16:06:27,Seaport Square - Seaport Blvd at Northern Ave,One Broadway / Kendall Sq at Main St / 3rd St,42.351481,-71.04436,42.36224178650923,-71.0831107199192,casual
+docked_bike,2023-11-17 13:18:55,2023-11-17 13:47:31,699 Mt Auburn St,Kendall T,42.375002,-71.148716,42.362427842912396,-71.08495473861694,casual
+docked_bike,2023-11-20 17:26:55,2023-11-20 17:41:31,Longwood Ave at Binney St,MLK Blvd at Washington St,42.338629,-71.1065,42.32143814183195,-71.09126061201096,member
+docked_bike,2023-11-09 18:05:06,2023-11-09 18:11:00,Cambridge St at Joy St,One Broadway / Kendall Sq at Main St / 3rd St,42.361257,-71.065287,42.36224178650923,-71.0831107199192,member
+docked_bike,2023-11-18 14:12:27,2023-11-18 14:26:53,Union Square East,Kendall T,42.380078,-71.090098,42.362427842912396,-71.08495473861694,member
+docked_bike,2023-11-10 14:20:06,2023-11-10 14:35:47,Lewis Wharf at Atlantic Ave,One Broadway / Kendall Sq at Main St / 3rd St,42.363871,-71.050877,42.362242,-71.083111,member
+docked_bike,2023-11-10 15:28:04,2023-11-10 15:34:15,Mass Ave at Albany St,One Broadway / Kendall Sq at Main St / 3rd St,42.361358,-71.096702,42.36224178650923,-71.0831107199192,member
+docked_bike,2023-11-06 09:38:51,2023-11-06 09:45:40,Mass Ave at Albany St,Kendall T,42.361358,-71.096703,42.362428,-71.084955,member
+docked_bike,2023-11-07 14:20:15,2023-11-07 14:24:25,Mass Ave at Albany St,Kendall T,42.361358,-71.096703,42.362428,-71.084955,member
+docked_bike,2023-11-17 17:18:09,2023-11-17 17:25:41,Kennedy-Longfellow School 158 Spring St,Kendall T,42.369552,-71.08579,42.362427842912396,-71.08495473861694,member

@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2024-05-29 13:40:33,2024-05-29 13:59:41,Bowdoin St at Quincy St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.30785224238503,-71.06512248516083,42.3436658245146,-71.08582377433777,member
+classic_bike,2024-05-09 18:28:25,2024-05-09 18:36:00,Mugar Way at Beacon St,Blossom St at Charles St,42.355536284897084,-71.07286870479584,42.36435589027983,-71.0695936904267,member
+classic_bike,2024-05-02 14:57:16,2024-05-02 15:07:48,Brookline Village - Station Street at MBTA,Landmark Center - Brookline Ave at Park Dr,42.33274392304887,-71.11626680949485,42.343690557197476,-71.10235286881107,casual
+classic_bike,2024-05-02 17:28:58,2024-05-02 17:44:19,Mugar Way at Beacon St,Landmark Center - Brookline Ave at Park Dr,42.355536284897084,-71.07286870479584,42.343690557197476,-71.10235286881107,casual
+classic_bike,2024-05-15 17:37:02,2024-05-15 17:45:09,Brookline Village - Station Street at MBTA,Marion St at Harvard St,42.33274392304887,-71.11626680949485,42.340122426966424,-71.12070563810447,member
+classic_bike,2024-05-22 18:09:09,2024-05-22 18:16:59,Brookline Village - Station Street at MBTA,Landmark Center - Brookline Ave at Park Dr,42.33274392304887,-71.11626680949485,42.343690557197476,-71.10235286881107,member
+classic_bike,2024-05-10 01:11:08,2024-05-10 01:18:15,Tremont St at West St,Columbus Ave at W. Canton St,42.354979,-71.063348,42.34474224772802,-71.07648162175792,member
+classic_bike,2024-05-28 18:25:15,2024-05-28 18:34:50,Mugar Way at Beacon St,Columbus Ave at W. Canton St,42.355536284897084,-71.07286870479584,42.34474224772802,-71.07648162175792,member
+electric_bike,2024-05-07 19:16:44,2024-05-07 19:33:42,Assembly Square T,South Station - 700 Atlantic Ave,42.39238739,-71.077402472,42.352175,-71.055547,member
+classic_bike,2024-05-20 15:57:04,2024-05-20 16:21:12,Bowdoin St at Quincy St,Williams St at Washington St,42.30785224238503,-71.06512248516083,42.306539,-71.107669,member
+classic_bike,2024-05-25 14:00:52,2024-05-25 14:54:36,Congress St at Boston City Hall,Silber Way,42.36041774637169,-71.05752243543975,42.34949599514002,-71.10057592391968,casual
+electric_bike,2024-05-25 14:03:20,2024-05-25 14:53:33,Congress St at Boston City Hall,Silber Way,42.360659242,-71.057552218,42.34949599514002,-71.10057592391968,casual
+electric_bike,2024-05-26 02:49:33,2024-05-26 03:04:04,Broadway at Beacham St,The Eddy - New St at Sumner St,42.398514867,-71.063623071,42.370744,-71.044201,member
+electric_bike,2024-05-05 01:37:29,2024-05-05 01:42:14,Broadway at Beacham St,Swan St. Park,42.398465752999996,-71.06373179,42.412504507772105,-71.05842225271772,member
+classic_bike,2024-05-20 13:45:39,2024-05-20 13:58:15,Washington St at Melnea Cass Blvd,Wentworth Institute of Technology - Huntington Ave at Vancouver St,42.332817,-71.081198,42.33758601097239,-71.09627097845076,member
+classic_bike,2024-05-28 15:06:20,2024-05-28 15:14:57,MIT at Mass Ave / Amherst St,One Broadway / Kendall Sq at Main St / 3rd St,42.3581,-71.093198,42.36224178650923,-71.0831107199192,member
+classic_bike,2024-05-11 21:02:25,2024-05-11 21:07:46,Main Street/Albany Street/Technology Square,Kendall T,42.3629016,-71.0915669,42.362427842912396,-71.08495473861694,casual
+classic_bike,2024-05-27 18:58:10,2024-05-27 19:10:41,Valenti Way at Haverhill St,One Broadway / Kendall Sq at Main St / 3rd St,42.36473898691789,-71.05934903025626,42.36224178650923,-71.0831107199192,member
+electric_bike,2024-05-24 08:28:40,2024-05-24 08:43:21,Adams St at Lonsdale St,Mattapan T Stop,42.291700482,-71.057296753,42.267902,-71.093641,member
+classic_bike,2024-05-31 16:08:27,2024-05-31 16:41:10,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,casual
+classic_bike,2024-05-31 16:12:17,2024-05-31 16:12:50,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,casual
+classic_bike,2024-05-31 16:13:21,2024-05-31 16:37:03,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,casual
+classic_bike,2024-05-24 17:35:54,2024-05-24 17:51:14,Medford Sq - Riverside Ave at River St,Malden Center T Station,42.417724,-71.108102,42.426541,-71.073179,member
+electric_bike,2024-05-02 11:59:50,2024-05-02 12:21:14,Brookline Village - Station Street at MBTA,2 Hummingbird Lane at Olmsted Green,42.332834125,-71.116221189,42.28887,-71.095003,casual
+electric_bike,2024-05-20 12:10:41,2024-05-20 12:23:22,Brookline Village - Station Street at MBTA,Commonwealth Ave at Agganis Way,42.332775116,-71.116155624,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-05-13 18:00:47,2024-05-13 18:38:14,Mugar Way at Beacon St,Commonwealth Ave at Agganis Way,42.355536284897084,-71.07286870479584,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-05-02 07:04:58,2024-05-02 07:08:40,Maverick St at Massport Path,Bremen St at Marion St,42.36774122306014,-71.0333597474255,42.37410622047334,-71.03276252757496,casual
+classic_bike,2024-05-03 17:01:58,2024-05-03 17:05:47,Maverick St at Massport Path,Bremen St at Marion St,42.36774122306014,-71.0333597474255,42.37410622047334,-71.03276252757496,member
+classic_bike,2024-05-03 13:04:13,2024-05-03 13:09:00,Maverick St at Massport Path,Bremen St at Marion St,42.36774122306014,-71.0333597474255,42.37410622047334,-71.03276252757496,member
+classic_bike,2024-05-25 20:15:42,2024-05-25 20:27:03,Congress St at Boston City Hall,Beacon St at Charles St,42.36041774637169,-71.05752243543975,42.356052,-71.069849,casual
+electric_bike,2024-05-01 18:50:41,2024-05-01 19:21:42,Congress St at Boston City Hall,Forest Hills,42.360606551,-71.057438374,42.300923,-71.114249,member
+classic_bike,2024-05-18 15:07:29,2024-05-18 15:23:14,Medford Sq - Riverside Ave at River St,Elm St at White St,42.417724,-71.108102,42.38952436305763,-71.11694140364307,member
+classic_bike,2024-05-10 13:34:47,2024-05-10 13:38:55,Maverick St at Massport Path,Maverick Square - Lewis Mall,42.36774122306014,-71.0333597474255,42.368844082898356,-71.03977829217911,member
+classic_bike,2024-05-22 19:38:59,2024-05-22 19:55:39,Maverick St at Massport Path,Maverick Square - Lewis Mall,42.36774122306014,-71.0333597474255,42.368844082898356,-71.03977829217911,member
+classic_bike,2024-05-11 12:37:06,2024-05-11 12:55:11,Congress St at Boston City Hall,Newbury St at Hereford St,42.36041774637169,-71.05752243543975,42.348717,-71.085954,member
+classic_bike,2024-05-18 11:05:33,2024-05-18 11:19:01,NCAAA - Walnut Ave at Crawford St,Forsyth St at Huntington Ave,42.316902,-71.091946,42.339202,-71.090511,member
+classic_bike,2024-05-11 17:59:00,2024-05-11 18:10:11,Congress St at Boston City Hall,Tremont St at E Berkeley St,42.36041774637169,-71.05752243543975,42.345392,-71.069616,member
+electric_bike,2024-05-14 18:32:09,2024-05-14 18:38:00,Lesley University,Linear Park - Mass. Ave. at Cameron Ave. ,42.3865273,-71.119189382,42.397828,-71.130516,member
+classic_bike,2024-05-24 12:18:31,2024-05-24 12:40:26,Maverick St at Massport Path,Orient Heights T Stop - Bennington St at Saratoga St,42.36774122306014,-71.0333597474255,42.386781,-71.006098,casual
+classic_bike,2024-05-24 12:18:14,2024-05-24 12:40:33,Maverick St at Massport Path,Orient Heights T Stop - Bennington St at Saratoga St,42.36774122306014,-71.0333597474255,42.386781,-71.006098,casual
+classic_bike,2024-05-20 14:57:09,2024-05-20 15:11:53,Medford Sq - Riverside Ave at River St,Haines Square,42.417724,-71.108102,42.423331368452885,-71.09124541293568,casual
+electric_bike,2024-05-04 20:05:59,2024-05-04 20:37:11,NCAAA - Walnut Ave at Crawford St,Franklin Park - Seaver St at Humboldt Ave,42.316903114,-71.091911435,42.309796,-71.092225,member
+classic_bike,2024-05-04 10:49:38,2024-05-04 12:26:04,Mugar Way at Beacon St,Beacon St at Massachusetts Ave,42.355536284897084,-71.07286870479584,42.35082680669095,-71.0898108780384,casual
+classic_bike,2024-05-02 20:16:49,2024-05-02 20:43:59,Mugar Way at Beacon St,Beacon St at Massachusetts Ave,42.355536284897084,-71.07286870479584,42.35082680669095,-71.0898108780384,casual
+classic_bike,2024-05-02 20:16:32,2024-05-02 20:43:57,Mugar Way at Beacon St,Beacon St at Massachusetts Ave,42.355536284897084,-71.07286870479584,42.35082680669095,-71.0898108780384,casual
+electric_bike,2024-05-07 19:14:11,2024-05-07 19:21:05,Medford Sq - Riverside Ave at River St,Tufts Sq - Main St at Medford St,42.417745471,-71.107999563,42.401697,-71.106128,member
+electric_bike,2024-05-24 07:18:05,2024-05-24 07:38:00,NCAAA - Walnut Ave at Crawford St,Union Square - Brighton Ave at Cambridge St,42.316828251,-71.091897368,42.353334,-71.137313,member
+classic_bike,2024-05-18 20:32:58,2024-05-18 20:39:37,Brookline Village - Station Street at MBTA,St. Alphonsus St at Tremont St,42.33274392304887,-71.11626680949485,42.33329254719182,-71.10124647617339,member
+electric_bike,2024-05-16 21:43:12,2024-05-16 21:48:46,Medford Sq - Riverside Ave at River St,Auburn St. at Mystic River,42.417745471,-71.108088851,42.41759089672136,-71.12608127863496,member
+electric_bike,2024-05-02 06:38:50,2024-05-02 06:50:15,NCAAA - Walnut Ave at Crawford St,Boylston St at Massachusetts Ave,42.316892862,-71.091871619,42.34740620525209,-71.08678414955648,casual
+classic_bike,2024-05-20 11:23:47,2024-05-20 11:42:48,NCAAA - Walnut Ave at Crawford St,Back Bay T Stop - Dartmouth St at Stuart St,42.316902,-71.091946,42.34807412317439,-71.07657015323639,member
+classic_bike,2024-05-09 09:11:32,2024-05-09 09:35:54,Williams St at Washington St,Stuart St at Charles St,42.306539,-71.107669,42.351146,-71.066289,member
+classic_bike,2024-05-03 13:11:08,2024-05-03 13:26:14,Medford Sq - Riverside Ave at River St,Hickey Park,42.417724,-71.108102,42.424981,-71.098973,casual
+electric_bike,2024-05-03 22:38:14,2024-05-03 22:57:03,Medford Sq - Riverside Ave at River St,Broadway St at Mt Pleasant St,42.417657733,-71.108084679,42.386141411639564,-71.07828140258789,member
+classic_bike,2024-05-31 12:35:15,2024-05-31 12:53:46,Williams St at Washington St,Brookline Village - Station Street at MBTA,42.306539,-71.107669,42.33274392304887,-71.11626680949485,member
+classic_bike,2024-05-28 18:06:16,2024-05-28 20:15:02,Adams St at Lonsdale St,Adams St at Lonsdale St,42.291679428741226,-71.05726346409938,42.291679428741226,-71.05726346409938,casual
+classic_bike,2024-05-04 23:01:05,2024-05-04 23:32:17,Washington St at Melnea Cass Blvd,Washington St at Melnea Cass Blvd,42.332817,-71.081198,42.332817,-71.081198,member
+classic_bike,2024-05-09 21:40:59,2024-05-09 21:41:15,7 Acre Park,7 Acre Park,42.41143222973408,-71.06823265090497,42.41143222973408,-71.06823265090497,member
+classic_bike,2024-05-27 18:04:34,2024-05-27 18:11:23,Essex St at Dalton Parkway,Salem MBTA - Washington at Federal St,42.516223,-70.905535,42.52345239346618,-70.89611113071442,member
+electric_bike,2024-05-16 22:47:38,2024-05-16 23:06:46,Tappan St at Brookline Hills MBTA,Centre St at Washington St,42.33145833,-71.127170205,42.35574334805774,-71.18641942508475,member
+electric_bike,2024-05-29 19:33:23,2024-05-29 20:06:44,NCAAA - Walnut Ave at Crawford St,Boylston St at Berkeley St,42.316861391,-71.091861367,42.3511419825475,-71.07329249382019,member
+classic_bike,2024-05-02 17:01:34,2024-05-02 17:15:36,NCAAA - Walnut Ave at Crawford St,Jamaica St at South St,42.316902,-71.091946,42.3060456272408,-71.11570891001975,casual
+classic_bike,2024-05-28 18:51:48,2024-05-28 19:07:44,Maverick St at Massport Path,Bennington St at Constitution Beach,42.36774122306014,-71.0333597474255,42.385223935870535,-71.01063068965232,casual
+classic_bike,2024-05-30 18:10:09,2024-05-30 18:32:18,Mugar Way at Beacon St,Harvard Square at Mass Ave/ Dunster,42.355536284897084,-71.07286870479584,42.373268,-71.118579,member
+classic_bike,2024-05-17 19:59:54,2024-05-17 20:09:25,Tremont St at West St,Harrison Ave at Bennet St,42.354979,-71.063348,42.34942609892521,-71.06209959843909,member
+electric_bike,2024-05-12 20:13:02,2024-05-12 20:20:39,Mugar Way at Beacon St,Massachusetts Ave at Columbus Ave,42.355631113,-71.072937489,42.340835,-71.0816197,member
+classic_bike,2024-05-26 23:36:08,2024-05-26 23:50:16,Brookline Village - Station Street at MBTA,Massachusetts Ave at Columbus Ave,42.33274392304887,-71.11626680949485,42.340835,-71.0816197,member
+electric_bike,2024-05-01 20:30:30,2024-05-01 20:45:06,Church St,Prudential Center - 101 Huntington Ave,42.374361873,-71.11967814,42.34652003998412,-71.08065776545118,member
+electric_bike,2024-05-26 11:09:39,2024-05-26 12:00:19,Mugar Way at Beacon St,Cambridge Crossing at North First Street,42.355653286,-71.07294333,42.371141,-71.076198,member
+classic_bike,2024-05-21 12:47:13,2024-05-21 13:12:17,Assembly Square T,Cambridge Crossing at North First Street,42.392232840046276,-71.07746601104736,42.371141,-71.076198,member
+electric_bike,2024-05-24 13:21:46,2024-05-24 13:26:49,NCAAA - Walnut Ave at Crawford St,Bartlett St at John Elliot Sq,42.316862226,-71.09180522,42.3294633,-71.0901582,casual
+electric_bike,2024-05-31 19:44:55,2024-05-31 19:52:46,Hyde Square - Barbara St at Centre St,Walnut Ave at Warren St,42.321531057,-71.110049605,42.324081,-71.083235,member
+classic_bike,2024-05-06 19:20:03,2024-05-06 19:35:54,Washington St at Melnea Cass Blvd,MIT at Mass Ave / Amherst St,42.332817,-71.081198,42.3581,-71.093198,member
+classic_bike,2024-05-06 13:36:19,2024-05-06 13:48:30,Washington St at Melnea Cass Blvd,MIT at Mass Ave / Amherst St,42.332817,-71.081198,42.3581,-71.093198,member
+classic_bike,2024-05-13 09:04:47,2024-05-13 09:16:25,Washington St at Melnea Cass Blvd,MIT at Mass Ave / Amherst St,42.332817,-71.081198,42.3581,-71.093198,member
+electric_bike,2024-05-22 13:28:41,2024-05-22 13:31:36,Congress St at Boston City Hall,Valenti Way at Haverhill St,42.360688806,-71.057488918,42.36473898691789,-71.05934903025626,member
+classic_bike,2024-05-16 21:35:47,2024-05-16 21:39:40,Maverick St at Massport Path,Boston East - 126 Border St,42.36774122306014,-71.0333597474255,42.373312125824704,-71.0410200806291,member
+electric_bike,2024-05-27 04:55:24,2024-05-27 05:24:58,Valenti Way at Haverhill St,Blossom St at Charles St,42.364666939,-71.059103966,42.36435589027983,-71.0695936904267,member
+classic_bike,2024-05-31 21:00:00,2024-05-31 21:09:09,MIT at Mass Ave / Amherst St,Blossom St at Charles St,42.3581,-71.093198,42.36435589027983,-71.0695936904267,member
+electric_bike,2024-05-17 13:09:33,2024-05-17 13:34:24,7 Acre Park,Harvard Square at Brattle St / Eliot St,42.410872936,-71.067850947,42.373328798874056,-71.12098601080106,member
+classic_bike,2024-05-20 06:55:16,2024-05-20 07:19:31,Hyde Square - Barbara St at Centre St,Post Office Square,42.32176525723952,-71.10984160567114,42.35585435522005,-71.05459745998814,member
+classic_bike,2024-05-14 12:44:41,2024-05-14 12:53:49,Graham and Parks School – Linnaean St at Walker St,Harvard Square at Brattle St / Eliot St,42.38294430172271,-71.12449831038248,42.373328798874056,-71.12098601080106,member
+classic_bike,2024-05-10 18:22:14,2024-05-10 18:31:42,Maverick St at Massport Path,Boston East - 126 Border St,42.36774122306014,-71.0333597474255,42.373312125824704,-71.0410200806291,member
+classic_bike,2024-05-07 17:46:43,2024-05-07 17:57:50,Tappan St at Brookline Hills MBTA,Harvard St and Stedman St,42.331370168043215,-71.1268836054569,42.3443517550051,-71.12490355968475,member
+classic_bike,2024-05-13 07:24:23,2024-05-13 07:34:57,Hyde Square - Barbara St at Centre St,Riverway at Brookline Ave,42.32176525723952,-71.10984160567114,42.33661005730433,-71.11004680395126,member
+classic_bike,2024-05-31 07:20:16,2024-05-31 07:25:09,Washington St at Lenox St,Harrison Ave at E. Dedham St,42.3350989929096,-71.07903778553009,42.339194,-71.06975,member
+classic_bike,2024-05-21 21:08:40,2024-05-21 21:19:07,Mugar Way at Beacon St,Deerfield St at Commonwealth Ave,42.355536284897084,-71.07286870479584,42.34924376955301,-71.09728209692548,member
+electric_bike,2024-05-04 12:47:10,2024-05-04 12:52:58,Lenox St at Kendall St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.337392688,-71.082336903,42.3436658245146,-71.08582377433777,member
+electric_bike,2024-05-30 11:40:14,2024-05-30 11:45:27,MIT at Mass Ave / Amherst St,Deerfield St at Commonwealth Ave,42.358439207,-71.093138814,42.34924376955301,-71.09728209692548,member
+classic_bike,2024-05-13 12:34:00,2024-05-13 12:45:16,MIT at Mass Ave / Amherst St,Deerfield St at Commonwealth Ave,42.3581,-71.093198,42.34924376955301,-71.09728209692548,member
+electric_bike,2024-05-14 08:39:16,2024-05-14 09:00:20,NCAAA - Walnut Ave at Crawford St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.316869497,-71.091951251,42.3436658245146,-71.08582377433777,member
+electric_bike,2024-05-16 09:49:13,2024-05-16 10:11:07,Hyde Square - Barbara St at Centre St,Boston Convention and Exhibition Center - Summer St at West Side Dr,42.321689248,-71.110070944,42.347763454147454,-71.0453599691391,member
+classic_bike,2024-05-24 23:06:01,2024-05-24 23:11:19,MIT at Mass Ave / Amherst St,Galileo Galilei Way at Main Street,42.3581,-71.093198,42.363003781560096,-71.08974037706501,member
+classic_bike,2024-05-25 09:20:11,2024-05-25 09:38:47,Union Square - Brighton Ave at Cambridge St,Dartmouth St at Newbury St,42.353334,-71.137313,42.35096144421219,-71.07782810926437,member
+classic_bike,2024-05-01 08:17:40,2024-05-01 08:36:26,Union Square - Brighton Ave at Cambridge St,Dartmouth St at Newbury St,42.353334,-71.137313,42.35096144421219,-71.07782810926437,member
+electric_bike,2024-05-31 09:54:50,2024-05-31 10:25:07,Northbourne Rd at Hyde Park Ave,Government Center - Cambridge St at Court St,42.291180372,-71.117678165,42.3598253979878,-71.05979576244862,member
+electric_bike,2024-05-29 21:23:19,2024-05-29 21:43:44,Tappan St at Brookline Hills MBTA,John Ahern Field at Kennedy-Longfellow School,42.331442833,-71.12718153,42.36903566594827,-71.08630959910442,member
+classic_bike,2024-05-10 09:12:27,2024-05-10 09:27:21,Union Square - Brighton Ave at Cambridge St,MIT Stata Center at Vassar St / Main St,42.353334,-71.137313,42.3621312344991,-71.09115600585936,member
+classic_bike,2024-05-07 07:31:13,2024-05-07 07:45:21,Union Square - Brighton Ave at Cambridge St,MIT Stata Center at Vassar St / Main St,42.353334,-71.137313,42.3621312344991,-71.09115600585936,member

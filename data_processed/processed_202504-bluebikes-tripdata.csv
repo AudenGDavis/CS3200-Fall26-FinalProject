@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2025-04-13 21:06:54.496,2025-04-13 21:17:17.456,NCAAA - Walnut Ave at Crawford St,Hyde Square - Centre St at Perkins St,42.316902,-71.091946,42.32176525723952,-71.10984160567114,member
+classic_bike,2025-04-28 12:38:52.585,2025-04-28 12:41:22.185,Maverick St at Massport Path,Gove St at Orleans St,42.36774122306014,-71.0333597474255,42.37057753242139,-71.03558540113227,member
+classic_bike,2025-04-14 11:36:20.428,2025-04-14 11:58:38.629,Beacon St at Washington / Kirkland,Massachusetts Ave at Columbus Ave,42.37875351212593,-71.10707223415375,42.340835,-71.0816197,member
+classic_bike,2025-04-14 18:06:25.319,2025-04-14 18:21:04.129,One Memorial Drive,Lansdowne T Stop,42.36184554836038,-71.08200997856305,42.34734473177431,-71.1001680795016,member
+classic_bike,2025-04-24 18:32:17.408,2025-04-24 18:52:44.968,One Memorial Drive,Lansdowne T Stop,42.36184554836038,-71.08200997856305,42.34734473177431,-71.1001680795016,member
+electric_bike,2025-04-20 18:46:01.364,2025-04-20 18:56:08.973,Main Street/Albany Street/Technology Square,Perry Park,42.3629016,-71.0915669,42.37927324600841,-71.10341902831351,member
+electric_bike,2025-04-15 12:23:13.045,2025-04-15 12:28:28.916,Main Street/Albany Street/Technology Square,Beacon St at Massachusetts Ave,42.3629016,-71.0915669,42.35082680669095,-71.0898108780384,member
+electric_bike,2025-04-07 04:58:23.636,2025-04-07 05:11:49.991,Beacon St at Washington / Kirkland,Beacon St at Massachusetts Ave,42.378731728,-71.106952548,42.35082680669095,-71.0898108780384,member
+electric_bike,2025-04-17 18:18:58.710,2025-04-17 18:27:23.086,Cypress St at Clark Playground,Hyde Square - Centre St at Perkins St,42.327724934,-71.125241876,42.32176525723952,-71.10984160567114,member
+classic_bike,2025-04-30 17:02:27.643,2025-04-30 17:29:37.148,Main Street/Albany Street/Technology Square,MLK Blvd at Washington St,42.3629016,-71.0915669,42.32143814183195,-71.09126061201096,member
+classic_bike,2025-04-23 07:48:59.577,2025-04-23 08:12:50.306,Beacon St at Washington / Kirkland,Surface Rd at Summer St,42.37875351212593,-71.10707223415375,42.35294569782581,-71.05656400803126,member
+classic_bike,2025-04-01 18:53:28.350,2025-04-01 19:07:10.874,Main Street/Albany Street/Technology Square,Lansdowne T Stop,42.3629016,-71.0915669,42.34734473177431,-71.1001680795016,member
+classic_bike,2025-04-29 15:54:44.099,2025-04-29 16:08:59.944,Mass Ave at Albany St,Lansdowne T Stop,42.36135837662249,-71.09670273977825,42.34734473177431,-71.1001680795016,member
+classic_bike,2025-04-14 15:53:24.528,2025-04-14 16:03:41.247,Mass Ave at Albany St,Lansdowne T Stop,42.36135837662249,-71.09670273977825,42.34734473177431,-71.1001680795016,member
+electric_bike,2025-04-30 23:32:04.552,2025-04-30 23:43:03.099,Beacon St at Washington / Kirkland,Tufts Sq - Main St at Medford St,42.37875351212593,-71.10707223415375,42.401697,-71.106128,member
+electric_bike,2025-04-30 09:59:20.968,2025-04-30 10:04:45.374,NCAAA - Walnut Ave at Crawford St,Green Street T Stop - Green St at Amory St,42.316867232,-71.09188056,42.310579,-71.107341,member
+electric_bike,2025-04-24 12:03:30.501,2025-04-24 12:10:14.507,Broad Canal Way at Third Street,Central Square at Mass Ave / Essex St,42.36304549626695,-71.08287078916874,42.36507,-71.1031,member
+electric_bike,2025-04-11 11:31:03.315,2025-04-11 11:45:36.269,NCAAA - Walnut Ave at Crawford St,Massachusetts Ave at Columbus Ave,42.316902,-71.091946,42.340835,-71.0816197,member
+classic_bike,2025-04-18 19:46:45.358,2025-04-18 20:02:26.633,One Memorial Drive,Massachusetts Ave at Columbus Ave,42.36184554836038,-71.08200997856305,42.340835,-71.0816197,member
+electric_bike,2025-04-04 10:47:08.117,2025-04-04 10:50:21.062,Washington St at Rutland St,Massachusetts Ave at Columbus Ave,42.338514601785995,-71.07404083013535,42.340835,-71.0816197,member
+classic_bike,2025-04-02 18:36:24.164,2025-04-02 18:38:42.792,Washington St at Rutland St,Washington St at Waltham St,42.338514601785995,-71.07404083013535,42.341574718737476,-71.06890439987183,member
+electric_bike,2025-04-19 16:29:56.184,2025-04-19 16:37:29.994,Mass Ave at Albany St,Massachusetts Ave at Columbus Ave,42.36135837662249,-71.09670273977825,42.340835,-71.0816197,member
+electric_bike,2025-04-04 11:48:13.751,2025-04-04 11:59:15.774,NCAAA - Walnut Ave at Crawford St,Parker St at Huntington Ave,42.316817284,-71.09198761,42.3384884941905,-71.09261138044758,member
+electric_bike,2025-04-03 16:37:40.134,2025-04-03 16:51:58.179,NCAAA - Walnut Ave at Crawford St,Parker St at Huntington Ave,42.316902,-71.091946,42.3384884941905,-71.09261138044758,member
+classic_bike,2025-04-17 16:08:02.852,2025-04-17 16:16:15.145,One Memorial Drive,Elevate at One Leighton,42.36184554836038,-71.08200997856305,42.369931,-71.073526,member
+classic_bike,2025-04-23 17:18:53.224,2025-04-23 17:30:43.249,One Memorial Drive,Beacon St at Massachusetts Ave,42.36184554836038,-71.08200997856305,42.35082680669095,-71.0898108780384,member
+electric_bike,2025-04-10 17:53:40.632,2025-04-10 18:06:10.302,Washington St at Rutland St,Beacon St at Massachusetts Ave,42.338514601785995,-71.07404083013535,42.35082680669095,-71.0898108780384,member
+classic_bike,2025-04-10 08:46:49.580,2025-04-10 08:51:52.548,NCAAA - Walnut Ave at Crawford St,MLK Blvd at Washington St,42.316902,-71.091946,42.32143814183195,-71.09126061201096,casual
+classic_bike,2025-04-06 13:47:22.718,2025-04-06 13:48:53.358,One Memorial Drive,Kendall T,42.36184554836038,-71.08200997856305,42.362427842912396,-71.08495473861694,member
+classic_bike,2025-04-08 09:33:21.870,2025-04-08 09:36:32.281,NCAAA - Walnut Ave at Crawford St,MLK Blvd at Washington St,42.316902,-71.091946,42.32143814183195,-71.09126061201096,member
+electric_bike,2025-04-27 01:17:12.101,2025-04-27 01:24:26.713,Washington St at Rutland St,MLK Blvd at Washington St,42.338514601785995,-71.07404083013535,42.32143814183195,-71.09126061201096,member
+classic_bike,2025-04-06 08:48:11.374,2025-04-06 09:03:02.956,Hood Park,Kendall T,42.38004534693313,-71.0730457305908,42.362427842912396,-71.08495473861694,member
+classic_bike,2025-04-24 14:35:13.957,2025-04-24 14:39:26.988,Mass Ave at Albany St,Kendall T,42.36135837662249,-71.09670273977825,42.362427842912396,-71.08495473861694,member
+classic_bike,2025-04-03 13:21:12.083,2025-04-03 13:27:14.806,Mass Ave at Albany St,Kendall T,42.36135837662249,-71.09670273977825,42.362427842912396,-71.08495473861694,member
+classic_bike,2025-04-29 13:58:04.000,2025-04-29 14:07:21.704,Mass Ave at Albany St,Kendall T,42.36135837662249,-71.09670273977825,42.362427842912396,-71.08495473861694,member
+electric_bike,2025-04-03 08:46:11.486,2025-04-03 08:55:54.167,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,Kendall T,42.366560817,-71.114156365,42.362427842912396,-71.08495473861694,member
+electric_bike,2025-04-01 23:08:10.677,2025-04-01 23:11:33.129,Mass Ave at Albany St,Kendall T,42.36135837662249,-71.09670273977825,42.362427842912396,-71.08495473861694,member
+classic_bike,2025-04-19 16:00:34.496,2025-04-19 16:03:54.394,Main Street/Albany Street/Technology Square,MIT Carleton St at Amherst St,42.3629016,-71.0915669,42.36054174140606,-71.08669817447662,member
+electric_bike,2025-04-10 13:31:25.436,2025-04-10 13:34:41.727,Main Street/Albany Street/Technology Square,MIT Carleton St at Amherst St,42.3629016,-71.0915669,42.36054174140606,-71.08669817447662,member
+classic_bike,2025-04-30 07:27:44.651,2025-04-30 07:48:41.290,Beacon St at Washington / Kirkland,Landmark Center - Brookline Ave at Park Dr,42.37875351212593,-71.10707223415375,42.343690557197476,-71.10235286881107,member
+electric_bike,2025-04-30 20:11:42.001,2025-04-30 20:19:01.782,Beacon St at Washington / Kirkland,Gore Street at Lambert Street,42.378764868,-71.106981039,42.373079797934935,-71.08634233665725,member
+electric_bike,2025-04-03 18:52:13.764,2025-04-03 18:59:02.229,Beacon St at Washington / Kirkland,Gore Street at Lambert Street,42.378731847,-71.106939077,42.373079797934935,-71.08634233665725,member
+electric_bike,2025-04-04 13:36:32.534,2025-04-04 13:40:36.890,Main Street/Albany Street/Technology Square,MIT Carleton St at Amherst St,42.3629016,-71.0915669,42.36054174140606,-71.08669817447662,casual
+electric_bike,2025-04-16 18:51:12.279,2025-04-16 18:59:27.951,Cypress St at Clark Playground,Marion St at Harvard St,42.32784317478686,-71.1253622174263,42.340122426966424,-71.12070563810447,casual
+electric_bike,2025-04-01 08:42:32.479,2025-04-01 08:50:19.640,Cypress St at Clark Playground,Marion St at Harvard St,42.327733755,-71.125222206,42.340122426966424,-71.12070563810447,member
+classic_bike,2025-04-16 18:50:56.551,2025-04-16 18:55:58.205,Main Street/Albany Street/Technology Square,Gore Street at Lambert Street,42.3629016,-71.0915669,42.373079797934935,-71.08634233665725,member
+classic_bike,2025-04-22 17:59:17.242,2025-04-22 18:05:19.594,Main Street/Albany Street/Technology Square,Gore Street at Lambert Street,42.3629016,-71.0915669,42.373079797934935,-71.08634233665725,member
+classic_bike,2025-04-21 19:05:43.319,2025-04-21 19:11:41.635,Main Street/Albany Street/Technology Square,Gore Street at Lambert Street,42.3629016,-71.0915669,42.373079797934935,-71.08634233665725,member
+classic_bike,2025-04-20 19:36:04.282,2025-04-20 19:48:43.087,Cypress St at Clark Playground,JFK Crossing at Harvard St. / Thorndike St.,42.32784317478686,-71.1253622174263,42.346551241753566,-71.1283321143128,member
+electric_bike,2025-04-18 16:26:44.690,2025-04-18 16:37:54.399,Beacon St at Washington / Kirkland,MIT Carleton St at Amherst St,42.37875351212593,-71.10707223415375,42.36054174140606,-71.08669817447662,member
+electric_bike,2025-04-04 18:17:05.402,2025-04-04 18:40:25.597,Cypress St at Clark Playground,Landmark Center - Brookline Ave at Park Dr,42.327729106,-71.125190616,42.343690557197476,-71.10235286881107,member
+classic_bike,2025-04-27 16:58:27.414,2025-04-27 17:10:23.398,Main Street/Albany Street/Technology Square,Gore Street at Lambert Street,42.3629016,-71.0915669,42.373079797934935,-71.08634233665725,member
+electric_bike,2025-04-22 13:55:56.115,2025-04-22 14:05:59.927,Cypress St at Clark Playground,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,42.32784317478686,-71.1253622174263,42.3374174845973,-71.10286116600037,member
+electric_bike,2025-04-21 15:15:48.023,2025-04-21 15:31:56.945,Cypress St at Clark Playground,Green Street T Stop - Green St at Amory St,42.32784317478686,-71.1253622174263,42.310579,-71.107341,casual
+electric_bike,2025-04-28 10:00:33.838,2025-04-28 10:31:04.396,Mass Ave at Albany St,Swan St. Park,42.36135837662249,-71.09670273977825,42.412504507772105,-71.05842225271772,member
+electric_bike,2025-04-28 19:25:13.985,2025-04-28 19:40:08.422,Christian Science Plaza - Massachusetts Ave at Westland Ave,Green Street T Stop - Green St at Amory St,42.343892813,-71.085955024,42.310579,-71.107341,member
+electric_bike,2025-04-25 14:41:57.413,2025-04-25 15:04:31.505,Christian Science Plaza - Massachusetts Ave at Westland Ave,Green Street T Stop - Green St at Amory St,42.343909979,-71.085968375,42.310579,-71.107341,member
+classic_bike,2025-04-29 21:16:30.195,2025-04-29 21:36:20.480,Christian Science Plaza - Massachusetts Ave at Westland Ave,Green Street T Stop - Green St at Amory St,42.3436658245146,-71.08582377433777,42.310579,-71.107341,member
+electric_bike,2025-04-09 08:33:42.222,2025-04-09 08:59:02.166,Christian Science Plaza - Massachusetts Ave at Westland Ave,Arsenal Yards,42.343861461,-71.085917473,42.36277388549605,-71.15764854490408,member
+electric_bike,2025-04-10 08:34:22.404,2025-04-10 09:02:28.213,Christian Science Plaza - Massachusetts Ave at Westland Ave,Arsenal Yards,42.343901873,-71.085967898,42.36277388549605,-71.15764854490408,member
+electric_bike,2025-04-09 20:03:49.754,2025-04-09 20:07:08.428,Bunker Hill Community College,Main St at Baldwin St,42.37408991426522,-71.06905996799469,42.380857,-71.070629,member
+electric_bike,2025-04-13 18:27:26.202,2025-04-13 18:34:14.675,Christian Science Plaza - Massachusetts Ave at Westland Ave,Nubian Square - Bolling Building,42.3436658245146,-71.08582377433777,42.329842993518085,-71.08386572459494,member
+classic_bike,2025-04-02 14:39:27.278,2025-04-02 14:51:07.227,Whittier St Health Center,Nubian Square - Bolling Building,42.332862884862635,-71.09218861916816,42.329842993518085,-71.08386572459494,casual
+electric_bike,2025-04-13 22:58:37.753,2025-04-13 23:13:05.023,Post Office Square,Nubian Square - Bolling Building,42.35585435522005,-71.05459745998814,42.329842993518085,-71.08386572459494,member
+classic_bike,2025-04-23 22:59:48.579,2025-04-23 23:05:07.199,Thorndike Field at Minuteman Bikeway,Mass Ave at Grafton St,42.40016804853787,-71.14456963094199,42.40726052447951,-71.14382132425817,member
+classic_bike,2025-04-19 13:59:17.314,2025-04-19 14:01:43.892,Linwood St at Minuteman Bikeway,Mass Ave at Grafton St,42.40935395518158,-71.14906518727366,42.40726052447951,-71.14382132425817,member
+classic_bike,2025-04-22 22:26:45.021,2025-04-22 22:44:34.203,Christian Science Plaza - Massachusetts Ave at Westland Ave,Green Street T Stop - Green St at Amory St,42.3436658245146,-71.08582377433777,42.310579,-71.107341,member
+classic_bike,2025-04-16 15:46:39.324,2025-04-16 16:06:30.482,Whittier St Health Center,Nubian Square - Bolling Building,42.332862884862635,-71.09218861916816,42.329842993518085,-71.08386572459494,member
+electric_bike,2025-04-25 12:30:09.438,2025-04-25 12:35:55.698,Washington St at Rutland St,Nubian Square - Bolling Building,42.338359237,-71.074103475,42.329842993518085,-71.08386572459494,member
+classic_bike,2025-04-24 17:56:55.878,2025-04-24 18:12:55.281,Broad Canal Way at Third Street,Main St at Baldwin St,42.36304549626695,-71.08287078916874,42.380857,-71.070629,member
+electric_bike,2025-04-09 16:50:44.072,2025-04-09 17:10:28.427,Washington St at Rutland St,Green Street T Stop - Green St at Amory St,42.338514601785995,-71.07404083013535,42.310579,-71.107341,casual
+classic_bike,2025-04-09 22:22:17.563,2025-04-09 22:49:46.164,Broad Canal Way at Third Street,Green Street T Stop - Green St at Amory St,42.36304549626695,-71.08287078916874,42.310579,-71.107341,member
+classic_bike,2025-04-28 16:39:20.585,2025-04-28 17:21:41.657,Broad Canal Way at Third Street,Green Street T Stop - Green St at Amory St,42.36304549626695,-71.08287078916874,42.310579,-71.107341,member
+classic_bike,2025-04-28 13:10:34.438,2025-04-28 13:37:38.001,One Memorial Drive,Harvard Stadium: N. Harvard St at Soldiers Field Rd,42.36184554836038,-71.08200997856305,42.368019,-71.1242,member
+classic_bike,2025-04-20 13:32:15.705,2025-04-20 13:55:36.527,One Memorial Drive,Central Square at Mass Ave / Essex St,42.36184554836038,-71.08200997856305,42.36507,-71.1031,member
+classic_bike,2025-04-15 16:22:55.205,2025-04-15 16:34:15.764,One Memorial Drive,Central Square at Mass Ave / Essex St,42.36184554836038,-71.08200997856305,42.36507,-71.1031,member
+classic_bike,2025-04-28 17:30:59.895,2025-04-28 19:29:02.167,Northeastern University - North Parking Lot,Parker St at Huntington Ave,42.341814,-71.090179,42.3384884941905,-71.09261138044758,casual
+electric_bike,2025-04-14 08:52:42.278,2025-04-14 09:04:31.583,Washington St at Rutland St,South Station - 700 Atlantic Ave,42.338408947,-71.074090719,42.352175,-71.055547,member
+classic_bike,2025-04-24 09:04:32.539,2025-04-24 09:16:04.367,Washington St at Rutland St,South Station - 700 Atlantic Ave,42.338514601785995,-71.07404083013535,42.352175,-71.055547,member
+classic_bike,2025-04-22 19:56:15.186,2025-04-22 20:21:31.519,Broad Canal Way at Third Street,Cambridge Dept. of Public Works -147 Hampshire St.,42.36304549626695,-71.08287078916874,42.37119727759414,-71.09759867191315,member
+classic_bike,2025-04-02 13:21:44.707,2025-04-02 13:26:43.432,Main Street/Albany Street/Technology Square,359 Broadway - Broadway at Fayette Street,42.3629016,-71.0915669,42.370803,-71.104412,member
+classic_bike,2025-04-11 14:21:01.236,2025-04-11 14:27:01.751,Beacon St at Washington / Kirkland,359 Broadway - Broadway at Fayette Street,42.37875351212593,-71.10707223415375,42.370803,-71.104412,member
+classic_bike,2025-04-03 13:16:49.714,2025-04-03 13:26:35.489,Main Street/Albany Street/Technology Square,359 Broadway - Broadway at Fayette Street,42.3629016,-71.0915669,42.370803,-71.104412,member
+classic_bike,2025-04-23 13:39:27.520,2025-04-23 13:56:51.768,One Memorial Drive,Perry Park,42.36184554836038,-71.08200997856305,42.37927324600841,-71.10341902831351,member
+electric_bike,2025-04-03 16:48:08.623,2025-04-03 16:54:32.300,One Memorial Drive,Beacon St at Massachusetts Ave,42.361905932,-71.082070351,42.35082680669095,-71.0898108780384,member
+classic_bike,2025-04-24 21:03:50.884,2025-04-24 21:32:45.833,Northeastern University - North Parking Lot,Washington Sq,42.341814,-71.090179,42.33985827126298,-71.13421171095978,member
+classic_bike,2025-04-19 14:06:18.115,2025-04-19 14:15:44.329,Mass Ave at Albany St,Beacon St at Massachusetts Ave,42.36135837662249,-71.09670273977825,42.35082680669095,-71.0898108780384,member
+classic_bike,2025-04-27 07:01:30.400,2025-04-27 07:23:33.334,Boston East - 126 Border St,Addison St at Saratoga St,42.373312125824704,-71.0410200806291,42.38518146513944,-71.0151367,member
+classic_bike,2025-04-17 14:52:10.964,2025-04-17 15:06:12.805,Bunker Hill Community College,Beacon St at Massachusetts Ave,42.37408991426522,-71.06905996799469,42.35082680669095,-71.0898108780384,member
+classic_bike,2025-04-21 17:45:47.351,2025-04-21 17:53:35.193,Christian Science Plaza - Massachusetts Ave at Westland Ave,Beacon St at Massachusetts Ave,42.3436658245146,-71.08582377433777,42.35082680669095,-71.0898108780384,member
+electric_bike,2025-04-28 16:30:15.211,2025-04-28 16:36:01.362,Christian Science Plaza - Massachusetts Ave at Westland Ave,Beacon St at Massachusetts Ave,42.3436658245146,-71.08582377433777,42.35082680669095,-71.0898108780384,member
+classic_bike,2025-04-18 07:44:38.314,2025-04-18 07:55:54.889,Northeastern University - North Parking Lot,Mass Ave at Albany St,42.341814,-71.090179,42.36135837662249,-71.09670273977825,member
+electric_bike,2025-04-17 18:23:27.145,2025-04-17 18:34:07.359,NCAAA - Walnut Ave at Crawford St,Williams St at Washington St,42.316902,-71.091946,42.306539,-71.107669,member
+electric_bike,2025-04-28 14:53:32.318,2025-04-28 14:57:36.055,One Memorial Drive,Cambridge St at Joy St,42.36184554836038,-71.08200997856305,42.36125721646537,-71.06528744101524,member
+classic_bike,2025-04-04 14:18:23.518,2025-04-04 14:24:22.023,One Memorial Drive,Cambridge St at Joy St,42.36184554836038,-71.08200997856305,42.36125721646537,-71.06528744101524,casual
+electric_bike,2025-04-24 08:52:17.546,2025-04-24 08:58:36.367,One Memorial Drive,Cambridge St at Joy St,42.36184554836038,-71.08200997856305,42.36125721646537,-71.06528744101524,casual
+classic_bike,2025-04-29 12:53:25.817,2025-04-29 13:09:20.225,One Memorial Drive,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,42.36184554836038,-71.08200997856305,42.378338,-71.048927,member
+electric_bike,2025-04-10 13:34:28.350,2025-04-10 13:45:38.568,One Memorial Drive,Union Square East,42.36184554836038,-71.08200997856305,42.380078,-71.090098,member
+classic_bike,2025-04-01 18:51:03.640,2025-04-01 19:01:34.465,NCAAA - Walnut Ave at Crawford St,Martha Eliot Health Center,42.316902,-71.091946,42.324173,-71.10196,member

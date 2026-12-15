@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+docked_bike,2023-06-02 22:19:25,2023-06-02 22:22:01,Christian Science Plaza - Massachusetts Ave at Westland Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.343666,-71.085824,42.343666,-71.085824,casual
+docked_bike,2023-06-27 12:16:52,2023-06-27 12:38:28,South Station - 700 Atlantic Ave,South Station - 700 Atlantic Ave,42.352175,-71.055547,42.352175,-71.055547,casual
+docked_bike,2023-06-23 19:02:32,2023-06-23 19:18:11,One Broadway / Kendall Sq at Main St / 3rd St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.362242,-71.083111,42.366426,-71.105495,casual
+docked_bike,2023-06-07 18:15:48,2023-06-07 18:27:35,Nichols Ave. at Watertown Greenway,Nichols Ave. at Watertown Greenway,42.36762,-71.156566,42.36762,-71.156566,member
+docked_bike,2023-06-10 15:51:14,2023-06-10 16:45:30,Belgrade Ave at Walworth St,Columbia Rd at Tierney Community Center,42.286346,-71.136721,42.330231,-71.050601,casual
+docked_bike,2023-06-22 21:47:52,2023-06-22 21:55:36,Kendall T,Gore Street at Lambert Street,42.362428,-71.084955,42.37308,-71.086342,casual
+docked_bike,2023-06-13 20:21:14,2023-06-13 20:39:05,Kendall T,Columbus Ave at W. Canton St,42.362428,-71.084955,42.344742,-71.076482,casual
+docked_bike,2023-06-16 06:40:08,2023-06-16 06:42:20,Hyde Square - Barbara St at Centre St,Jackson Square T Stop,42.321765,-71.109842,42.322931,-71.100141,member
+docked_bike,2023-06-20 11:52:48,2023-06-20 12:04:40,Williams St at Washington St,Jackson Square T Stop,42.306539,-71.107669,42.322931,-71.100141,member
+docked_bike,2023-06-09 09:13:19,2023-06-09 09:31:46,Williams St at Washington St,Huntington Ave at Mass Art,42.306539,-71.107669,42.336586,-71.09887,member
+docked_bike,2023-06-07 16:20:33,2023-06-07 16:28:00,One Broadway / Kendall Sq at Main St / 3rd St,One Broadway / Kendall Sq at Main St / 3rd St,42.362242,-71.083111,42.362242,-71.083111,member
+docked_bike,2023-06-12 09:32:41,2023-06-12 10:02:31,Alewife MBTA at Steel Place,Ames St at Main St,42.395588,-71.142606,42.3625,-71.08822,member
+docked_bike,2023-06-20 07:49:05,2023-06-20 08:21:07,Alewife MBTA at Steel Place,Ames St at Main St,42.395588,-71.142606,42.3625,-71.08822,member
+docked_bike,2023-06-07 21:12:27,2023-06-07 21:26:28,Tappan St at Brookline Hills MBTA,St Mary's,42.33137,-71.126884,42.346197,-71.107287,member
+docked_bike,2023-06-01 16:28:14,2023-06-01 16:40:19,Alewife MBTA at Steel Place,Railroad Lot and Minuteman Bikeway,42.395588,-71.142606,42.416065,-71.153366,member
+docked_bike,2023-06-03 13:00:49,2023-06-03 15:30:08,Alewife MBTA at Steel Place,Davis Square,42.395588,-71.142606,42.396969,-71.123024,casual
+docked_bike,2023-06-27 16:44:34,2023-06-27 16:53:42,Alewife MBTA at Steel Place,Davis Square,42.395588,-71.142606,42.396969,-71.123024,member
+docked_bike,2023-06-20 17:08:04,2023-06-20 17:23:07,Alewife MBTA at Steel Place,Railroad Lot and Minuteman Bikeway,42.395588,-71.142606,42.416065,-71.153366,member
+docked_bike,2023-06-08 09:29:02,2023-06-08 09:48:55,Mass Ave at Hadley/Walden,Mass Ave at Albany St,42.39121,-71.122608,42.361358,-71.096703,member
+docked_bike,2023-06-24 14:33:27,2023-06-24 14:53:46,Mass Ave at Hadley/Walden,Danehy Park at New Street,42.39121,-71.122608,42.389456,-71.139019,casual
+docked_bike,2023-06-06 07:40:22,2023-06-06 07:40:41,Hyde Square - Barbara St at Centre St,Hyde Square - Barbara St at Centre St,42.321765,-71.109842,42.321765,-71.109842,member
+docked_bike,2023-06-09 23:54:32,2023-06-10 00:08:07,Williams St at Washington St,Hyde Square - Barbara St at Centre St,42.306539,-71.107669,42.321765,-71.109842,casual
+docked_bike,2023-06-20 10:42:59,2023-06-20 10:55:27,Hyde Square - Barbara St at Centre St,Williams St at Washington St,42.321765,-71.109842,42.306539,-71.107669,member
+docked_bike,2023-06-12 12:04:54,2023-06-12 12:28:35,Wellington MBTA,Malden Center T Station,42.402368,-71.075732,42.426541,-71.073179,member
+docked_bike,2023-06-07 11:13:23,2023-06-07 11:20:22,Blossom St at Charles St,Warren St at Chelsea St,42.364356,-71.069594,42.371848,-71.060292,member
+docked_bike,2023-06-21 21:21:59,2023-06-21 21:30:09,East Boston Neighborhood Health Center - 20 Maverick Square,Glendon St at Condor St,42.369536,-71.039431,42.382404,-71.030243,member
+docked_bike,2023-06-14 09:39:12,2023-06-14 09:44:54,South Station - 700 Atlantic Ave,Pier 4 Blvd at Autumn Ln,42.352175,-71.055547,42.35021,-71.044671,member
+docked_bike,2023-06-27 16:20:17,2023-06-27 16:24:30,Williams St at Washington St,Forest Hills,42.306539,-71.107669,42.300923,-71.114249,casual
+docked_bike,2023-06-25 14:22:41,2023-06-25 14:37:06,Hyde Square - Barbara St at Centre St,Forest Hills,42.321765,-71.109842,42.300923,-71.114249,casual
+docked_bike,2023-06-05 20:58:22,2023-06-05 21:06:40,Hyde Square - Barbara St at Centre St,Roxbury Crossing T Stop - Columbus Ave at Tremont St,42.321765,-71.109842,42.331184,-71.095171,member
+docked_bike,2023-06-25 12:40:31,2023-06-25 12:49:54,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Harrison Ave at E. Dedham St,42.326599,-71.066498,42.339194,-71.06975,member
+docked_bike,2023-06-04 22:04:58,2023-06-04 22:28:37,Hyde Square - Barbara St at Centre St,Boylston St at Jersey St,42.321765,-71.109842,42.344651,-71.097325,member
+docked_bike,2023-06-19 12:20:32,2023-06-19 12:45:44,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Seaport Blvd at Sleeper St,42.326599,-71.066498,42.353178,-71.048174,member
+docked_bike,2023-06-23 15:22:11,2023-06-23 15:30:34,Wellington MBTA,7 Acre Park,42.402368,-71.075732,42.411432,-71.068233,member
+docked_bike,2023-06-29 16:06:54,2023-06-29 16:17:52,Wellington MBTA,7 Acre Park,42.402368,-71.075732,42.411432,-71.068233,member
+docked_bike,2023-06-30 14:16:47,2023-06-30 14:26:15,Hyde Square - Barbara St at Centre St,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.321765,-71.109842,42.336244,-71.087986,member
+docked_bike,2023-06-21 08:33:02,2023-06-21 08:49:05,Cambridge Dept. of Public Works -147 Hampshire St.,Mass Ave at Hadley/Walden,42.371197,-71.097599,42.39121,-71.122608,member
+docked_bike,2023-06-21 14:03:10,2023-06-21 14:07:37,Maverick St at Massport Path,Piers Park,42.367741,-71.03336,42.365011,-71.035286,member
+docked_bike,2023-06-18 17:58:40,2023-06-18 19:46:55,New Balance - 20 Guest St,New Balance - 20 Guest St,42.357329,-71.146735,42.357329,-71.146735,casual
+docked_bike,2023-06-18 09:11:24,2023-06-18 09:44:47,Tremont St at Northampton St,160 Arsenal,42.338432,-71.08169,42.364664,-71.175694,casual
+docked_bike,2023-06-02 16:39:40,2023-06-02 16:48:16,Wellington MBTA,Encore,42.402368,-71.075732,42.393293,-71.072448,member
+docked_bike,2023-06-12 09:37:31,2023-06-12 10:02:31,Cambridge St at Joy St,75 Binney St,42.361257,-71.065287,42.365507,-71.080138,member
+docked_bike,2023-06-15 09:38:23,2023-06-15 10:19:09,Cambridge St at Joy St,Silber Way,42.361257,-71.065287,42.349496,-71.100576,casual
+docked_bike,2023-06-29 23:57:23,2023-06-30 00:23:23,Ashmont T Stop,Uphams Corner T Stop - Magnolia St at Dudley St,42.285694,-71.064139,42.318697,-71.069781,member
+docked_bike,2023-06-10 16:07:21,2023-06-10 16:23:50,Vassal Lane at Tobin/VLUS,Harvard Square at Brattle St / Eliot St,42.385368,-71.137757,42.373329,-71.120986,casual
+docked_bike,2023-06-10 16:07:57,2023-06-10 16:25:39,Vassal Lane at Tobin/VLUS,Harvard Square at Brattle St / Eliot St,42.385368,-71.137757,42.373329,-71.120986,casual
+docked_bike,2023-06-17 09:27:44,2023-06-17 09:40:28,Hyde Square - Barbara St at Centre St,Boston Medical Center - E Concord St at Harrison Ave,42.321765,-71.109842,42.336399,-71.073067,member
+docked_bike,2023-06-22 09:27:09,2023-06-22 09:43:31,Hyde Square - Barbara St at Centre St,Boston Medical Center - E Concord St at Harrison Ave,42.321765,-71.109842,42.336399,-71.073067,member
+docked_bike,2023-06-23 08:52:54,2023-06-23 09:16:39,Alewife MBTA at Steel Place,Beacon St at Washington / Kirkland,42.395588,-71.142606,42.378754,-71.107072,member
+docked_bike,2023-06-25 14:20:01,2023-06-25 14:34:02,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Tremont St at West St,42.326599,-71.066498,42.354979,-71.063348,member
+docked_bike,2023-06-19 15:51:59,2023-06-19 16:00:46,Wellington MBTA,Assembly Square T,42.402368,-71.075732,42.392233,-71.077466,member
+docked_bike,2023-06-02 14:00:43,2023-06-02 14:09:17,Williams St at Washington St,Egleston Square - Atherton St at Washington St,42.306539,-71.107669,42.315692,-71.098634,member
+docked_bike,2023-06-19 13:05:41,2023-06-19 13:33:58,Hyde Square - Barbara St at Centre St,MIT at Mass Ave / Amherst St,42.321765,-71.109842,42.3581,-71.093198,member
+docked_bike,2023-06-06 09:25:07,2023-06-06 09:44:08,Hyde Square - Barbara St at Centre St,Boylston St at Arlington St,42.321765,-71.109842,42.35206,-71.070464,member
+docked_bike,2023-06-07 19:51:42,2023-06-07 19:59:52,Wellington MBTA,Wasgott Playground,42.402368,-71.075732,42.40933,-71.063819,casual
+docked_bike,2023-06-04 14:18:13,2023-06-04 15:39:38,Glendon St at Condor St,Porzio Park,42.382404,-71.030243,42.364119,-71.028768,casual
+docked_bike,2023-06-17 00:00:25,2023-06-17 00:58:49,Medford Sq - Riverside Ave at River St,Cambridge St - at Columbia St / Webster Ave,42.417724,-71.108102,42.372969,-71.094445,casual
+docked_bike,2023-06-25 11:00:50,2023-06-25 11:18:38,Glendon St at Condor St,Bennington St at Constitution Beach,42.382404,-71.030243,42.385224,-71.010631,member
+docked_bike,2023-06-13 17:27:51,2023-06-13 17:40:09,Purchase St at Pearl St,South Boston Library - 646 E Broadway,42.354659,-71.053181,42.335741,-71.03877,member
+docked_bike,2023-06-08 20:46:09,2023-06-08 20:51:27,Cambridge Dept. of Public Works -147 Hampshire St.,Perry Park,42.371197,-71.097599,42.379273,-71.103419,member
+docked_bike,2023-06-02 15:44:32,2023-06-02 15:55:26,Williams St at Washington St,S Huntington Ave at Heath St,42.306539,-71.107669,42.327604,-71.110892,member
+docked_bike,2023-06-11 10:49:25,2023-06-11 10:55:01,Hyde Square - Barbara St at Centre St,S Huntington Ave at Heath St,42.321765,-71.109842,42.327604,-71.110892,casual
+docked_bike,2023-06-13 20:17:58,2023-06-13 20:25:29,Maverick St at Massport Path,Day Sq,42.367741,-71.03336,42.379295,-71.027733,member
+docked_bike,2023-06-24 22:54:30,2023-06-24 22:58:37,Cambridge Dept. of Public Works -147 Hampshire St.,One Kendall Square at Hampshire St / Portland St,42.371197,-71.097599,42.366277,-71.09169,member
+docked_bike,2023-06-15 08:23:33,2023-06-15 08:38:56,Boylston St at Exeter St,Verizon Innovation Hub 10 Ware Street,42.349589,-71.079468,42.372509,-71.113054,member
+docked_bike,2023-06-01 09:00:15,2023-06-01 09:13:05,Martha Eliot Health Center,Boylston St at Massachusetts Ave,42.324173,-71.10196,42.347406,-71.086784,casual
+docked_bike,2023-06-06 16:12:58,2023-06-06 16:40:00,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Central Square at Mass Ave / Essex St,42.326599,-71.066498,42.36507,-71.1031,member
+docked_bike,2023-06-20 10:23:15,2023-06-20 10:33:08,Boylston St at Massachusetts Ave,Washington St at Rutland St,42.347406,-71.086784,42.338515,-71.074041,member
+docked_bike,2023-06-13 17:44:41,2023-06-13 17:51:24,St Mary's,Coolidge Corner - Beacon St at Centre St,42.346197,-71.107287,42.341598,-71.123338,member
+docked_bike,2023-06-25 09:23:46,2023-06-25 09:48:54,Hyde Square - Barbara St at Centre St,555 Metropolitan Ave,42.321765,-71.109842,42.2681,-71.11924,casual
+docked_bike,2023-06-10 16:02:34,2023-06-10 16:18:12,Medford Sq - Riverside Ave at River St,Northern Strand at Main St,42.417724,-71.108102,42.42386,-71.067793,member
+docked_bike,2023-06-26 08:44:48,2023-06-26 09:06:06,Hyde Square - Barbara St at Centre St,Government Center - Cambridge St at Court St,42.321765,-71.109842,42.359825,-71.059796,member
+docked_bike,2023-06-10 18:29:05,2023-06-10 19:33:26,Somerville City Hall Annex,Somerville City Hall Annex,42.391898,-71.097454,42.391898,-71.097454,casual
+docked_bike,2023-06-10 18:29:05,2023-06-10 19:36:13,Somerville City Hall Annex,Somerville City Hall Annex,42.391898,-71.097454,42.391898,-71.097454,casual
+docked_bike,2023-06-12 18:46:09,2023-06-12 19:29:48,Clarendon Hill at Broadway,Clarendon Hill at Broadway,42.406302,-71.132446,42.406302,-71.132446,casual
+docked_bike,2023-06-07 12:08:08,2023-06-07 12:19:51,Main St at Thompson Sq,Charles Circle - Charles St at Cambridge St,42.374878,-71.063835,42.360793,-71.07119,member
+docked_bike,2023-06-15 08:02:50,2023-06-15 08:11:13,Union Square East,Bunker Hill Community College,42.380078,-71.090098,42.37409,-71.06906,member
+docked_bike,2023-06-19 09:14:16,2023-06-19 09:25:13,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,Bunker Hill Community College,42.378338,-71.048927,42.37409,-71.06906,member
+docked_bike,2023-06-25 19:39:57,2023-06-25 19:52:34,Tappan St at Brookline Hills MBTA,Cleveland Circle,42.33137,-71.126884,42.335543,-71.150615,casual
+docked_bike,2023-06-11 17:01:28,2023-06-11 17:16:32,NCAAA - Walnut Ave at Crawford St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.316902,-71.091946,42.343666,-71.085824,member
+docked_bike,2023-06-03 22:49:29,2023-06-03 23:10:13,Harvard Square at Brattle St / Eliot St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.373329,-71.120986,42.343666,-71.085824,member
+docked_bike,2023-06-20 08:12:23,2023-06-20 08:37:42,Cambridge Crossing at North First Street,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.371141,-71.076198,42.343666,-71.085824,member
+docked_bike,2023-06-19 17:05:24,2023-06-19 17:28:24,Massachusetts Ave at Columbus Ave,Cleveland Circle,42.340814,-71.08162,42.335543,-71.150615,member
+docked_bike,2023-06-29 17:16:59,2023-06-29 17:20:24,B.U. Central - 725 Comm. Ave.,Deerfield St at Commonwealth Ave,42.350406,-71.108279,42.349244,-71.097282,member
+docked_bike,2023-06-07 08:34:24,2023-06-07 09:00:05,Forest Hills,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.300923,-71.114249,42.343666,-71.085824,member
+docked_bike,2023-06-20 07:58:55,2023-06-20 08:09:34,Beacon St at Charles St,Deerfield St at Commonwealth Ave,42.356052,-71.069849,42.349244,-71.097282,casual
+docked_bike,2023-06-18 19:19:42,2023-06-18 19:38:26,B.U. Central - 725 Comm. Ave.,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.350406,-71.108279,42.343666,-71.085824,casual
+docked_bike,2023-06-06 20:26:33,2023-06-06 20:38:55,Mugar Way at Beacon St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.355536,-71.072869,42.343666,-71.085824,member
+docked_bike,2023-06-12 20:12:48,2023-06-12 20:27:53,Mugar Way at Beacon St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.355536,-71.072869,42.343666,-71.085824,member
+docked_bike,2023-06-19 07:39:52,2023-06-19 07:51:22,Tremont St at West St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.354979,-71.063348,42.343666,-71.085824,member
+docked_bike,2023-06-07 18:35:15,2023-06-07 18:44:50,Tremont St at West St,Deerfield St at Commonwealth Ave,42.354979,-71.063348,42.349244,-71.097282,member
+docked_bike,2023-06-06 17:21:25,2023-06-06 17:36:54,Cambridge Dept. of Public Works -147 Hampshire St.,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.371197,-71.097599,42.343666,-71.085824,member
+docked_bike,2023-06-22 08:07:34,2023-06-22 08:19:52,Teele Square,Broadway at Central St,42.40088,-71.125908,42.395172,-71.098506,member
+docked_bike,2023-06-04 11:32:22,2023-06-04 11:45:24,Shawmut Ave at Oak St W,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.348545,-71.065592,42.343666,-71.085824,member
+docked_bike,2023-06-20 17:39:16,2023-06-20 17:51:47,Third at Binney,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.365445,-71.082771,42.343666,-71.085824,casual
+docked_bike,2023-06-22 21:49:08,2023-06-22 22:18:12,Boylston St at Massachusetts Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.347406,-71.086784,42.343666,-71.085824,member
+docked_bike,2023-06-13 07:24:57,2023-06-13 07:59:30,Belgrade Ave at Walworth St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.286346,-71.136721,42.343666,-71.085824,member
+docked_bike,2023-06-02 13:46:22,2023-06-02 14:27:08,Alewife MBTA at Steel Place,Bunker Hill Community College,42.395588,-71.142606,42.37409,-71.06906,casual
+docked_bike,2023-06-16 17:06:41,2023-06-16 17:15:30,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.326599,-71.066498,42.343666,-71.085824,casual

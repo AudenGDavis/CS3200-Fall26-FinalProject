@@ -1,0 +1,100 @@
+start_time,end_time,start_station,start_latitude,start_longitude,end_station,end_latitude,end_longitude,bike_id,member_status,birth_year,gender
+2018-01-01 00:16:33,2018-01-01 00:23:01,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,Ames St at Main St,42.3625,-71.08822,643,Subscriber,1992,female
+2018-01-01 00:42:00,2018-01-01 00:46:25,Union Square - Somerville,42.37980717512428,-71.09387040138245,Cambridge Dept. of Public Works -147 Hampshire St.,42.37119727759414,-71.09759867191315,1581,Subscriber,1990,male
+2018-01-01 00:42:44,2018-01-01 01:02:11,Back Bay T Stop - Dartmouth St at Stuart St,42.34807412317439,-71.07657015323639,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,173,Subscriber,1990,male
+2018-01-01 00:56:50,2018-01-01 01:11:06,Coolidge Corner - Beacon St @ Centre St,42.341598,-71.123338,University Park,42.36264779118595,-71.10006093978882,1772,Subscriber,1992,male
+2018-01-01 01:07:54,2018-01-01 01:16:02,Tremont St at E Berkeley St,42.345392,-71.069616,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3436658245146,-71.08582377433777,1183,Subscriber,1993,male
+2018-01-01 01:15:59,2018-01-01 01:17:21,Seaport Hotel - Congress St at Seaport Ln,42.34881026188269,-71.04167744055303,Congress St at Northern Ave,42.3481,-71.03764,1793,Subscriber,1990,male
+2018-01-01 01:35:37,2018-01-01 01:42:35,Washington St at Lenox St,42.3350989929096,-71.07903778553009,Troy Boston,42.343749,-71.062256,60,Subscriber,1986,male
+2018-01-01 01:35:46,2018-01-01 01:45:11,Kendall T,42.362427842912396,-71.08495473861694,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,371,Subscriber,1980,male
+2018-01-01 01:45:04,2018-01-01 01:53:40,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,Lesley University,42.38674802045056,-71.11901879310608,961,Subscriber,1989,male
+2018-01-01 01:56:58,2018-01-01 02:06:13,Third at Binney,42.36544486137399,-71.08277142047882,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,1286,Subscriber,1989,male
+2018-01-01 02:01:28,2018-01-01 02:08:09,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,1142,Subscriber,1994,male
+2018-01-01 02:06:06,2018-01-01 02:10:59,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.351586001198456,-71.04569256305693,State Street at Channel Center,42.344137,-71.052608,34,Subscriber,1984,male
+2018-01-01 02:13:16,2018-01-01 02:22:41,Stuart St at Charles St,42.351146,-71.066289,South End Library - Tremont St at W Newton St,42.341332,-71.076847,1790,Subscriber,1957,male
+2018-01-01 02:13:20,2018-01-01 02:20:04,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,1243,Subscriber,1984,male
+2018-01-01 02:15:04,2018-01-01 02:26:25,State Street at Channel Center,42.344137,-71.052608,JFK/UMass T Stop,42.32033973515723,-71.05118036270142,284,Subscriber,1984,male
+2018-01-01 02:43:18,2018-01-01 02:52:10,Boston City Hall - 28 State St,42.35892,-71.057629,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,1901,Subscriber,1992,female
+2018-01-01 05:35:49,2018-01-01 05:43:37,Copley Square - Dartmouth St at Boylston St,42.34976701008725,-71.07732653617859,Tremont St at E Berkeley St,42.345392,-71.069616,1828,Subscriber,1991,female
+2018-01-01 06:12:34,2018-01-01 06:24:31,South Boston Library - 646 E Broadway,42.335741,-71.03877,Dorchester Ave at Gillette Park,42.344040510016356,-71.05737626552582,1950,Subscriber,1954,male
+2018-01-01 06:13:58,2018-01-01 06:19:46,Upham's Corner TEMPORARY WINTER LOCATION,42.31750891943043,-71.06416625906604,JFK/UMass T Stop,42.32033973515723,-71.05118036270142,1233,Subscriber,1996,female
+2018-01-01 06:57:34,2018-01-01 07:00:01,Kenmore Square,42.348706,-71.097009,Landmark Center - Brookline Ave at Park Dr,42.34519428944095,-71.1016970872879,819,Subscriber,1992,male
+2018-01-01 07:39:29,2018-01-01 07:43:34,Lewis Wharf at Atlantic Ave,42.363871,-71.050877,Rowes Wharf at Atlantic Ave,42.357143,-71.050699,1862,Subscriber,1991,male
+2018-01-01 07:52:45,2018-01-01 07:57:01,Curtis Hall - South St at Centre St,42.309054,-71.11543,Green Street T Stop - Green St at Amory St,42.310579,-71.107341,1053,Subscriber,1984,male
+2018-01-01 07:53:37,2018-01-01 07:58:31,South End Library - Tremont St at W Newton St,42.341332,-71.076847,Back Bay T Stop - Dartmouth St at Stuart St,42.34807412317439,-71.07657015323639,1790,Subscriber,1959,male
+2018-01-01 08:25:51,2018-01-01 08:45:39,W Broadway at Dorchester St,42.335693,-71.045859,Boylston St at Arlington St TEMPORARY WINTER LOCATION,42.352583438376996,-71.06766249993596,363,Subscriber,1969,female
+2018-01-01 08:55:33,2018-01-01 09:01:12,Verizon Innovation Hub 10 Ware Street,42.37250864997261,-71.11305356025696,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,131,Subscriber,1990,male
+2018-01-01 09:22:12,2018-01-01 09:36:53,South Boston Library - 646 E Broadway,42.335741,-71.03877,South Station - 700 Atlantic Ave,42.352175,-71.055547,453,Subscriber,1963,male
+2018-01-01 09:25:59,2018-01-01 09:31:32,Cambridge Dept. of Public Works -147 Hampshire St.,42.37119727759414,-71.09759867191315,Union Square - Somerville,42.37980717512428,-71.09387040138245,1222,Subscriber,1990,male
+2018-01-01 09:29:16,2018-01-01 09:40:53,Rindge Avenue - O'Neill Library,42.392766,-71.129042,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,1893,Subscriber,1975,female
+2018-01-01 09:38:02,2018-01-01 09:42:35,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,MIT at Mass Ave / Amherst St,42.3581,-71.093198,962,Subscriber,1997,male
+2018-01-01 09:44:56,2018-01-01 09:52:28,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3436658245146,-71.08582377433777,Tremont St at E Berkeley St,42.345392,-71.069616,1149,Subscriber,1993,male
+2018-01-01 09:50:35,2018-01-01 09:53:40,Warren St at Chelsea St,42.371848,-71.060292,Main St at Austin St,42.375603,-71.064608,1786,Subscriber,1983,male
+2018-01-01 09:51:39,2018-01-01 09:57:36,MIT Vassar St,42.355601213279265,-71.10394477844238,MIT Stata Center at Vassar St / Main St,42.3621312344991,-71.09115600585936,410,Subscriber,1992,male
+2018-01-01 09:54:50,2018-01-01 09:58:12,Dana Park,42.361780439606044,-71.10809952020645,Central Square at Mass Ave / Essex St,42.36507,-71.1031,321,Subscriber,1991,male
+2018-01-01 10:00:28,2018-01-01 10:09:41,Boylston St at Arlington St TEMPORARY WINTER LOCATION,42.352583438376996,-71.06766249993596,Boston City Hall - 28 State St,42.35892,-71.057629,976,Subscriber,1969,female
+2018-01-01 10:00:31,2018-01-01 10:18:07,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,1286,Subscriber,1989,male
+2018-01-01 10:10:23,2018-01-01 10:22:49,Warren St at Chelsea St,42.371848,-71.060292,Chinatown Gate Plaza,42.351356,-71.059367,882,Subscriber,1965,male
+2018-01-01 10:14:37,2018-01-01 10:37:57,Boston City Hall - 28 State St,42.35892,-71.057629,Edwards Playground - Main St at Eden St,42.378965,-71.068607,41,Subscriber,1969,female
+2018-01-01 10:36:30,2018-01-01 10:48:43,Warren St at Chelsea St,42.371848,-71.060292,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,1805,Subscriber,1970,male
+2018-01-01 10:39:01,2018-01-01 10:46:23,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,Central Square at Mass Ave / Essex St,42.36507,-71.1031,1738,Subscriber,1978,male
+2018-01-01 10:39:02,2018-01-01 10:55:09,Edwards Playground - Main St at Eden St,42.378965,-71.068607,Edwards Playground - Main St at Eden St,42.378965,-71.068607,41,Subscriber,1969,female
+2018-01-01 10:41:00,2018-01-01 10:52:31,Ames St at Main St,42.3625,-71.08822,Central Square at Mass Ave / Essex St,42.36507,-71.1031,1098,Subscriber,1989,male
+2018-01-01 10:50:26,2018-01-01 10:58:39,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,MIT Stata Center at Vassar St / Main St,42.3621312344991,-71.09115600585936,203,Subscriber,1990,male
+2018-01-01 10:51:13,2018-01-01 11:01:38,Charles Circle - Charles St at Cambridge St TEMPORARY WINTER LOCATION,42.36075761041193,-71.07132909824031,Copley Square - Dartmouth St at Boylston St,42.34976701008725,-71.07732653617859,230,Subscriber,1988,female
+2018-01-01 10:52:41,2018-01-01 11:02:11,MIT at Mass Ave / Amherst St,42.3581,-71.093198,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3436658245146,-71.08582377433777,577,Subscriber,1989,male
+2018-01-01 10:57:13,2018-01-01 11:07:33,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,42.378338,-71.048927,Edwards Playground - Main St at Eden St,42.378965,-71.068607,587,Subscriber,1989,male
+2018-01-01 11:02:35,2018-01-01 11:04:30,Seaport Square - Seaport Blvd at Northern Ave,42.35148193460858,-71.04436084628105,Seaport Blvd at Sleeper St,42.35317809186252,-71.04817356923377,582,Subscriber,1988,male
+2018-01-01 11:06:53,2018-01-01 11:09:49,Seaport Blvd at Sleeper St,42.35317809186252,-71.04817356923377,Rowes Wharf at Atlantic Ave,42.357143,-71.050699,1267,Subscriber,1991,male
+2018-01-01 11:10:29,2018-01-01 11:16:00,Purchase St at Pearl St,42.354659,-71.053181,Boylston St at Washington St,42.352409,-71.062679,1199,Subscriber,1988,male
+2018-01-01 11:12:27,2018-01-01 12:24:18,Magoun Square at Trum Field,42.398365,-71.107818,Rindge Avenue - O'Neill Library,42.392766,-71.129042,1133,Subscriber,1990,male
+2018-01-01 11:15:57,2018-01-01 11:21:12,Central Square at Mass Ave / Essex St,42.36507,-71.1031,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,46,Subscriber,1995,female
+2018-01-01 11:19:27,2018-01-01 11:26:16,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,1738,Subscriber,1978,male
+2018-01-01 11:20:47,2018-01-01 11:30:14,Boylston St at Washington St,42.352409,-71.062679,Copley Square - Dartmouth St at Boylston St,42.34976701008725,-71.07732653617859,81,Subscriber,1982,male
+2018-01-01 11:28:27,2018-01-01 11:32:46,Back Bay T Stop - Dartmouth St at Stuart St,42.34807412317439,-71.07657015323639,South End Library - Tremont St at W Newton St,42.341332,-71.076847,1678,Subscriber,1959,male
+2018-01-01 11:40:21,2018-01-01 11:55:07,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,42.366981,-71.076472,424,Subscriber,1956,female
+2018-01-01 11:42:05,2018-01-01 11:45:41,Soldiers Field Park - 111 Western Ave,42.36514362978903,-71.11987173557281,Soldiers Field Park - 111 Western Ave,42.36514362978903,-71.11987173557281,486,Subscriber,1983,male
+2018-01-01 11:42:11,2018-01-01 11:45:59,Soldiers Field Park - 111 Western Ave,42.36514362978903,-71.11987173557281,Soldiers Field Park - 111 Western Ave,42.36514362978903,-71.11987173557281,679,Subscriber,1990,female
+2018-01-01 11:51:33,2018-01-01 12:02:55,Ames St at Main St,42.3625,-71.08822,Park Dr at Buswell St,42.347241,-71.105301,1289,Subscriber,1986,male
+2018-01-01 11:51:47,2018-01-01 12:03:10,Ames St at Main St,42.3625,-71.08822,Park Dr at Buswell St,42.347241,-71.105301,1311,Subscriber,1988,female
+2018-01-01 11:53:27,2018-01-01 12:06:24,Brian P. Murphy Staircase at Child Street,42.3720597013741,-71.07202649116516,Cross St at Hanover St,42.362811,-71.056067,152,Subscriber,1972,female
+2018-01-01 11:57:35,2018-01-01 12:10:07,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,Warren St at Chelsea St,42.371848,-71.060292,1901,Subscriber,1970,male
+2018-01-01 11:58:02,2018-01-01 12:03:31,Troy Boston,42.343749,-71.062256,Boylston St at Washington St,42.352409,-71.062679,60,Subscriber,1986,male
+2018-01-01 12:11:54,2018-01-01 12:15:22,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,1960,Subscriber,1975,male
+2018-01-01 12:17:23,2018-01-01 12:21:29,Washington St at Rutland St,42.338514601785995,-71.07404083013535,Tremont St at E Berkeley St,42.345392,-71.069616,1654,Subscriber,1976,male
+2018-01-01 12:20:31,2018-01-01 12:33:46,Roxbury YMCA - Warren St at MLK Blvd,42.31787329345602,-71.08243077993393,Roxbury Crossing T Stop - Columbus Ave at Tremont St,42.331184,-71.095171,844,Subscriber,1996,male
+2018-01-01 12:23:37,2018-01-01 12:28:50,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1234,Subscriber,1993,female
+2018-01-01 12:24:37,2018-01-01 12:28:56,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,Third at Binney,42.36544486137399,-71.08277142047882,558,Subscriber,1982,male
+2018-01-01 12:25:15,2018-01-01 12:36:12,Harvard Kennedy School at Bennett St / Eliot St,42.3722168027866,-71.12188071012497,Porter Square Station,42.387995,-71.119084,1749,Subscriber,1954,male
+2018-01-01 12:31:30,2018-01-01 12:37:34,Third at Binney,42.36544486137399,-71.08277142047882,Charles Circle - Charles St at Cambridge St TEMPORARY WINTER LOCATION,42.36075761041193,-71.07132909824031,558,Subscriber,1982,male
+2018-01-01 12:46:11,2018-01-01 12:51:52,South Station - 700 Atlantic Ave,42.352175,-71.055547,Seaport Square - Seaport Blvd at Northern Ave,42.35148193460858,-71.04436084628105,803,Subscriber,1962,female
+2018-01-01 12:47:13,2018-01-01 12:52:47,Third at Binney,42.36544486137399,-71.08277142047882,MIT Stata Center at Vassar St / Main St,42.3621312344991,-71.09115600585936,1105,Subscriber,1990,male
+2018-01-01 12:51:51,2018-01-01 12:54:25,Central Square at Mass Ave / Essex St,42.36507,-71.1031,University Park,42.36264779118595,-71.10006093978882,789,Subscriber,1966,male
+2018-01-01 13:02:33,2018-01-01 13:06:24,Cross St at Hanover St,42.362811,-71.056067,Boston City Hall - 28 State St,42.35892,-71.057629,1854,Subscriber,1991,female
+2018-01-01 13:05:06,2018-01-01 13:15:10,Dana Park,42.361780439606044,-71.10809952020645,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,584,Subscriber,1992,male
+2018-01-01 13:22:12,2018-01-01 13:28:37,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,Ames St at Main St,42.3625,-71.08822,1889,Subscriber,1994,male
+2018-01-01 13:24:07,2018-01-01 13:47:03,Charles Circle - Charles St at Cambridge St TEMPORARY WINTER LOCATION,42.36075761041193,-71.07132909824031,Charles Circle - Charles St at Cambridge St TEMPORARY WINTER LOCATION,42.36075761041193,-71.07132909824031,1781,Customer,,
+2018-01-01 13:24:11,2018-01-01 13:46:57,Charles Circle - Charles St at Cambridge St TEMPORARY WINTER LOCATION,42.36075761041193,-71.07132909824031,Charles Circle - Charles St at Cambridge St TEMPORARY WINTER LOCATION,42.36075761041193,-71.07132909824031,5,Customer,,
+2018-01-01 13:28:26,2018-01-01 13:35:04,Linear Park - Mass. Ave. at Cameron Ave. ,42.397828,-71.130516,Davis Square,42.396969,-71.123024,330,Subscriber,1967,female
+2018-01-01 13:29:50,2018-01-01 13:34:45,Central Square at Mass Ave / Essex St,42.36507,-71.1031,MIT Stata Center at Vassar St / Main St,42.3621312344991,-71.09115600585936,1848,Subscriber,1992,male
+2018-01-01 13:29:57,2018-01-01 13:38:03,MIT Vassar St,42.355601213279265,-71.10394477844238,Central Square at Mass Ave / Essex St,42.36507,-71.1031,251,Subscriber,1988,male
+2018-01-01 13:33:55,2018-01-01 13:39:58,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,Porter Square Station,42.387995,-71.119084,727,Subscriber,1962,female
+2018-01-01 13:36:09,2018-01-01 13:48:25,Dana Park,42.361780439606044,-71.10809952020645,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,42.366981,-71.076472,3,Subscriber,1984,male
+2018-01-01 13:38:28,2018-01-01 13:43:12,Prudential Center - Belvedere St,42.34652003998412,-71.08065776545118,Washington St at Rutland St,42.338514601785995,-71.07404083013535,1181,Subscriber,1981,male
+2018-01-01 13:46:47,2018-01-01 14:05:15,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,42.366981,-71.076472,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,424,Subscriber,1956,female
+2018-01-01 13:50:30,2018-01-01 14:16:39,Conway Park - Somerville Avenue,42.383405,-71.107593,Alewife Station at Russell Field,42.396105,-71.139459,1837,Subscriber,1990,male
+2018-01-01 13:56:44,2018-01-01 14:06:20,South Station - 700 Atlantic Ave,42.352175,-71.055547,Lewis Wharf at Atlantic Ave,42.363871,-71.050877,1461,Subscriber,1994,male
+2018-01-01 13:59:15,2018-01-01 14:08:46,Brighton Center - Washington St at Cambridge St,42.34894857235593,-71.15027189254761,Washington Square at Washington St. / Beacon St. TEMPORARY WINTER LOCATION,42.338254270769454,-71.13905482012342,937,Subscriber,1983,male
+2018-01-01 13:59:48,2018-01-01 14:04:05,Lower Cambridgeport at Magazine St / Riverside Rd,42.357218503176526,-71.1138716340065,Dana Park,42.361780439606044,-71.10809952020645,1926,Subscriber,1993,male
+2018-01-01 14:03:45,2018-01-01 14:19:29,Brighton Mills - 370 Western Ave,42.3615457081725,-71.13776206970215,Coolidge Corner - Beacon St @ Centre St,42.341598,-71.123338,1867,Subscriber,1978,male
+2018-01-01 14:04:54,2018-01-01 14:21:09,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Columbus Ave at Massachusetts Ave,42.340542615516355,-71.08138847914233,131,Subscriber,1989,male
+2018-01-01 14:08:41,2018-01-01 14:18:38,Porter Square Station,42.387995,-71.119084,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,727,Subscriber,1962,female
+2018-01-01 14:18:00,2018-01-01 14:27:49,Back Bay T Stop - Dartmouth St at Stuart St,42.34807412317439,-71.07657015323639,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3436658245146,-71.08582377433777,1725,Subscriber,1978,female
+2018-01-01 14:18:27,2018-01-01 14:23:49,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,MIT Stata Center at Vassar St / Main St,42.3621312344991,-71.09115600585936,46,Subscriber,1996,male
+2018-01-01 14:35:32,2018-01-01 14:38:16,Lewis Wharf at Atlantic Ave,42.363871,-71.050877,Aquarium T Stop - 200 Atlantic Ave,42.35991176110118,-71.0514298081398,972,Subscriber,1966,male
+2018-01-01 14:36:02,2018-01-01 14:42:50,Washington St at Rutland St,42.338514601785995,-71.07404083013535,Ink Block - Harrison Ave at Herald St,42.345901,-71.063187,1747,Subscriber,1984,male
+2018-01-01 14:38:56,2018-01-01 14:52:05,Brighton Center - Washington St at Cambridge St,42.34894857235593,-71.15027189254761,Lower Cambridgeport at Magazine St / Riverside Rd,42.357218503176526,-71.1138716340065,1704,Subscriber,1997,male
+2018-01-01 14:39:31,2018-01-01 14:56:55,Aquarium T Stop - 200 Atlantic Ave,42.35991176110118,-71.0514298081398,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3436658245146,-71.08582377433777,1947,Subscriber,1966,male
+2018-01-01 14:45:49,2018-01-01 15:00:02,Landmark Center - Brookline Ave at Park Dr,42.34519428944095,-71.1016970872879,Ames St at Main St,42.3625,-71.08822,1779,Subscriber,1988,female
+2018-01-01 14:46:25,2018-01-01 15:00:01,Landmark Center - Brookline Ave at Park Dr,42.34519428944095,-71.1016970872879,Ames St at Main St,42.3625,-71.08822,819,Subscriber,1986,male
+2018-01-01 14:48:58,2018-01-01 14:52:36,Cross St at Hanover St,42.362811,-71.056067,Boston City Hall - 28 State St,42.35892,-71.057629,152,Subscriber,1972,female

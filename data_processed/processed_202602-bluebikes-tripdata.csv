@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2026-02-11 19:55:37.738,2026-02-11 20:08:25.719,Chelsea St at Medford St,East Somerville Library (Broadway and Illinois),42.37857,-71.05298,42.3876281075134,-71.08318716287613,member
+classic_bike,2026-02-11 19:55:56.842,2026-02-11 20:08:21.463,Chelsea St at Medford St,East Somerville Library (Broadway and Illinois),42.37857,-71.05298,42.3876281075134,-71.08318716287613,member
+classic_bike,2026-02-13 18:19:58.331,2026-02-13 18:39:47.132,Chelsea St at Medford St,East Somerville Library (Broadway and Illinois),42.37857,-71.05298,42.3876281075134,-71.08318716287613,member
+classic_bike,2026-02-05 21:21:03.392,2026-02-05 21:31:56.851,Boston Landing,Washington St at Brock St,42.356560923089404,-71.14167537549292,42.3489528466951,-71.16031676530838,member
+electric_bike,2026-02-24 15:52:53.116,2026-02-24 16:03:20.608,Boston Landing,Washington St at Brock St,42.356560923089404,-71.14167537549292,42.3489528466951,-71.16031676530838,member
+electric_bike,2026-02-11 18:34:20.303,2026-02-11 18:45:25.314,Commonwealth Ave at Granby St,Walbridge St at Commonwealth Ave,42.349824786,-71.103855848,42.34775567,-71.1356758,member
+electric_bike,2026-02-27 18:55:36.031,2026-02-27 19:01:58.504,Linear Park - Mass. Ave. at Cameron Ave. ,Wilson Square,42.397828,-71.130516,42.38567578752914,-71.11412136298895,member
+classic_bike,2026-02-07 16:35:47.899,2026-02-07 16:45:44.330,Linear Park - Mass. Ave. at Cameron Ave. ,Wilson Square,42.397828,-71.130516,42.38567578752914,-71.11412136298895,member
+classic_bike,2026-02-12 15:36:58.224,2026-02-12 16:03:21.854,Commonwealth Ave at Granby St,Washington St at Brock St,42.349856,-71.103825,42.3489528466951,-71.16031676530838,member
+classic_bike,2026-02-03 14:42:42.901,2026-02-03 14:56:53.429,Linear Park - Mass. Ave. at Cameron Ave. ,30 Dane St,42.397828,-71.130516,42.38100143038052,-71.10402522613185,member
+classic_bike,2026-02-14 12:11:06.191,2026-02-14 12:17:41.441,Linear Park - Mass. Ave. at Cameron Ave. ,Mass Ave at Hadley/Walden,42.397828,-71.130516,42.39120971915856,-71.12260755160605,member
+classic_bike,2026-02-13 21:13:26.029,2026-02-13 21:30:21.684,Commonwealth Ave at Granby St,Nashua Street at Red Auerbach Way,42.349856,-71.103825,42.365673,-71.064263,member
+electric_bike,2026-02-06 16:31:04.302,2026-02-06 16:48:23.013,Commonwealth Ave at Granby St,Nashua Street at Red Auerbach Way,42.349843979,-71.103885531,42.365673,-71.064263,member
+classic_bike,2026-02-27 14:58:07.098,2026-02-27 15:08:44.815,Boston Landing,Coolidge Sq.,42.356560923089404,-71.14167537549292,42.372076114722866,-71.15683130688922,member
+classic_bike,2026-02-06 21:40:55.561,2026-02-06 22:06:39.650,St Mary's,Stony Brook T Stop,42.346197076555455,-71.10728681087494,42.316966,-71.104374,casual
+classic_bike,2026-02-11 17:25:28.071,2026-02-11 17:41:59.630,St Mary's,Stony Brook T Stop,42.346197076555455,-71.10728681087494,42.316966,-71.104374,member
+classic_bike,2026-02-26 11:07:02.698,2026-02-26 11:21:03.764,St Mary's,Mass Ave T Stop,42.346197076555455,-71.10728681087494,42.34135615767354,-71.08336953450817,member
+electric_bike,2026-02-27 12:17:06.938,2026-02-27 12:33:37.915,Commonwealth Ave at Granby St,Beacon St at Charles St,42.349880099,-71.103875399,42.356052,-71.069849,member
+electric_bike,2026-02-25 12:43:27.409,2026-02-25 12:55:49.321,Chelsea St at Medford St,Cambridge St at Joy St,42.378655314,-71.052869439,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-13 23:18:50.904,2026-02-13 23:33:01.200,Chelsea St at Medford St,Cambridge St at Joy St,42.37857,-71.05298,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-15 22:06:30.431,2026-02-15 22:27:44.041,Boylston St at Exeter St,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,42.349589423682445,-71.0794677917329,42.378338,-71.048927,member
+classic_bike,2026-02-16 16:54:21.434,2026-02-16 17:10:29.366,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-17 17:15:42.370,2026-02-17 17:30:29.566,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-19 16:52:48.089,2026-02-19 17:08:42.824,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-10 17:02:08.323,2026-02-10 17:19:51.055,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-18 16:42:35.212,2026-02-18 16:57:51.388,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-11 17:34:00.408,2026-02-11 17:51:20.082,Commonwealth Ave at Granby St,Cambridge St at Joy St,42.349898219,-71.103790283,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-28 10:47:43.236,2026-02-28 10:58:00.370,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Mass Ave at Hadley/Walden,42.366426,-71.105495,42.39120971915856,-71.12260755160605,member
+electric_bike,2026-02-02 09:32:55.302,2026-02-02 09:40:56.144,Boston Landing,Soldiers Field Park - 111 Western Ave,42.356560923089404,-71.14167537549292,42.364263440638524,-71.1182756971175,member
+electric_bike,2026-02-12 15:14:24.499,2026-02-12 15:22:58.742,Boylston St at Exeter St,Nashua Street at Red Auerbach Way,42.349652648,-71.07921958,42.365673,-71.064263,member
+electric_bike,2026-02-10 08:55:10.952,2026-02-10 09:02:10.315,Harvard St at Greene-Rose Heritage Park,Soldiers Field Park - 111 Western Ave,42.366047263,-71.095265985,42.364263440638524,-71.1182756971175,member
+electric_bike,2026-02-18 08:53:24.283,2026-02-18 09:01:44.124,Harvard St at Greene-Rose Heritage Park,Soldiers Field Park - 111 Western Ave,42.366039991,-71.095265746,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-05 14:16:58.647,2026-02-05 14:40:53.239,Wentworth Institute of Technology - Huntington Ave at Vancouver St,Soldiers Field Park - 111 Western Ave,42.33758601097239,-71.09627097845076,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-14 21:31:34.118,2026-02-14 21:38:03.453,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-26 18:26:17.387,2026-02-26 18:39:55.451,Harvard St at Greene-Rose Heritage Park,Soldiers Field Park - 111 Western Ave,42.36599432867437,-71.09522221614498,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-17 08:53:00.915,2026-02-17 09:02:04.062,Harvard St at Greene-Rose Heritage Park,Soldiers Field Park - 111 Western Ave,42.36599432867437,-71.09522221614498,42.364263440638524,-71.1182756971175,member
+electric_bike,2026-02-14 21:35:17.705,2026-02-14 21:51:21.057,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,Uphams Corner T Stop - Magnolia St at Dudley St,42.325333,-71.075354,42.318697341722434,-71.0697814822197,casual
+classic_bike,2026-02-26 12:35:55.827,2026-02-26 13:03:37.095,30 Dane St,Soldiers Field Park - 111 Western Ave,42.38100143038052,-71.10402522613185,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-12 16:44:55.407,2026-02-12 17:07:24.058,30 Dane St,Soldiers Field Park - 111 Western Ave,42.38100143038052,-71.10402522613185,42.364263440638524,-71.1182756971175,member
+electric_bike,2026-02-16 16:31:37.700,2026-02-16 16:50:33.867,Craigie St at Brattle St/Sparks St,Nashua Street at Red Auerbach Way,42.377923377417865,-71.1300602747914,42.365673,-71.064263,member
+classic_bike,2026-02-24 15:37:04.582,2026-02-24 15:44:29.682,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-17 07:48:14.225,2026-02-17 08:08:24.750,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Nashua Street at Red Auerbach Way,42.366426,-71.105495,42.365673,-71.064263,member
+electric_bike,2026-02-12 16:50:43.933,2026-02-12 17:00:39.694,Pier 4 Blvd at Autumn Ln,Cross St at Stillman St,42.350057125,-71.044355035,42.36370786,-71.05749336,member
+electric_bike,2026-02-05 22:45:26.199,2026-02-05 22:49:39.426,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,member
+electric_bike,2026-02-12 17:31:12.047,2026-02-12 17:35:26.904,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-27 10:23:04.746,2026-02-27 10:42:19.871,Boston Public Market - Surface Rd at Sudbury St,Nashua Street at Red Auerbach Way,42.362561,-71.057489,42.365673,-71.064263,casual
+electric_bike,2026-02-07 09:50:20.271,2026-02-07 09:54:25.403,Boston Public Market - Surface Rd at Sudbury St,Nashua Street at Red Auerbach Way,42.362510443,-71.057367325,42.365673,-71.064263,member
+electric_bike,2026-02-12 15:29:04.945,2026-02-12 15:36:18.776,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366451144,-71.105647206,42.364263440638524,-71.1182756971175,member
+electric_bike,2026-02-21 23:29:40.691,2026-02-21 23:34:29.335,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.36637485,-71.105560184,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-02 15:36:22.237,2026-02-02 15:42:02.306,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-20 09:50:58.972,2026-02-20 09:57:14.422,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+electric_bike,2026-02-19 08:58:00.058,2026-02-19 09:02:01.708,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+classic_bike,2026-02-27 09:18:23.026,2026-02-27 09:22:47.475,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+classic_bike,2026-02-21 09:55:09.834,2026-02-21 09:59:35.608,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+electric_bike,2026-02-03 11:55:25.681,2026-02-03 11:59:47.993,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+classic_bike,2026-02-26 09:53:39.000,2026-02-26 10:01:14.365,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+classic_bike,2026-02-17 17:47:37.552,2026-02-17 17:51:51.868,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+classic_bike,2026-02-26 09:17:10.819,2026-02-26 09:22:33.143,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Soldiers Field Park - 111 Western Ave,42.366426,-71.105495,42.364263440638524,-71.1182756971175,casual
+classic_bike,2026-02-07 17:33:42.227,2026-02-07 17:39:43.538,Boston Public Market - Surface Rd at Sudbury St,Nashua Street at Red Auerbach Way,42.362561,-71.057489,42.365673,-71.064263,member
+classic_bike,2026-02-14 17:42:27.824,2026-02-14 17:47:53.867,Boston Public Market - Surface Rd at Sudbury St,Nashua Street at Red Auerbach Way,42.362561,-71.057489,42.365673,-71.064263,member
+electric_bike,2026-02-01 13:53:12.309,2026-02-01 14:05:14.703,Arsenal Yards,Soldiers Field Park - 111 Western Ave,42.36277388549605,-71.15764854490408,42.364263440638524,-71.1182756971175,member
+classic_bike,2026-02-09 17:09:11.066,2026-02-09 17:21:48.401,Graham and Parks School – Linnaean St at Walker St,30 Dane St,42.38294430172271,-71.12449831038248,42.38100143038052,-71.10402522613185,member
+classic_bike,2026-02-18 15:13:24.964,2026-02-18 15:21:38.234,Commonwealth Ave at Granby St,Boylston St at Fairfield St,42.349856,-71.103825,42.348803822833936,-71.08236908912659,member
+classic_bike,2026-02-06 19:26:18.838,2026-02-06 19:30:01.991,Boylston St at Exeter St,Boylston St at Fairfield St,42.349589423682445,-71.0794677917329,42.348803822833936,-71.08236908912659,member
+classic_bike,2026-02-05 19:14:24.609,2026-02-05 19:32:02.647,Broadway T Stop,Boylston St at Fairfield St,42.343048583900966,-71.05803430091328,42.348803822833936,-71.08236908912659,member
+classic_bike,2026-02-14 09:28:21.157,2026-02-14 09:33:21.485,Kenmore Square,Boylston St at Fairfield St,42.348706,-71.097009,42.348803822833936,-71.08236908912659,member
+classic_bike,2026-02-26 13:41:27.122,2026-02-26 13:52:43.212,Wentworth Institute of Technology - Huntington Ave at Vancouver St,Mass Ave T Stop,42.33758601097239,-71.09627097845076,42.34135615767354,-71.08336953450817,casual
+classic_bike,2026-02-12 17:23:06.396,2026-02-12 17:33:17.701,Commonwealth Ave at Granby St,Mass Ave T Stop,42.349856,-71.103825,42.34135615767354,-71.08336953450817,casual
+electric_bike,2026-02-18 20:05:04.880,2026-02-18 20:25:44.342,30 Dane St,Mass Ave T Stop,42.38100143038052,-71.10402522613185,42.34135615767354,-71.08336953450817,member
+classic_bike,2026-02-05 17:51:00.720,2026-02-05 18:11:40.428,St Mary's,Mass Ave T Stop,42.346197076555455,-71.10728681087494,42.34135615767354,-71.08336953450817,casual
+electric_bike,2026-02-26 17:45:26.347,2026-02-26 17:57:04.440,St Mary's,Mass Ave T Stop,42.346197076555455,-71.10728681087494,42.34135615767354,-71.08336953450817,member
+classic_bike,2026-02-08 22:00:43.831,2026-02-08 22:10:43.939,Kenmore Square,Boylston St at Fairfield St,42.348706,-71.097009,42.348803822833936,-71.08236908912659,member
+classic_bike,2026-02-19 17:49:51.046,2026-02-19 17:52:31.052,Arsenal Yards,Arsenal on the Charles,42.36277388549605,-71.15764854490408,42.36349850640871,-71.16421658177295,member
+electric_bike,2026-02-21 18:04:50.947,2026-02-21 18:15:27.028,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Boylston St at Fairfield St,42.366426,-71.105495,42.348803822833936,-71.08236908912659,member
+electric_bike,2026-02-22 12:34:18.233,2026-02-22 12:47:23.032,Commonwealth Ave at Granby St,Cambridge St at Joy St,42.349856,-71.103825,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-27 09:17:13.247,2026-02-27 09:29:48.133,Linear Park - Mass. Ave. at Cameron Ave. ,Harvard Square at Brattle St / Eliot St,42.397828,-71.130516,42.373328798874056,-71.12098601080106,member
+electric_bike,2026-02-02 15:17:02.388,2026-02-02 15:26:22.438,Linear Park - Mass. Ave. at Cameron Ave. ,Harvard Square at Brattle St / Eliot St,42.397830844,-71.129817724,42.373328798874056,-71.12098601080106,member
+classic_bike,2026-02-14 12:41:00.967,2026-02-14 13:03:42.002,Commonwealth Ave at Granby St,Harvard Square at Brattle St / Eliot St,42.349856,-71.103825,42.373328798874056,-71.12098601080106,casual
+classic_bike,2026-02-11 12:45:19.955,2026-02-11 13:00:28.880,Commonwealth Ave at Granby St,Cambridge St at Joy St,42.349856,-71.103825,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-14 11:50:00.721,2026-02-14 11:56:37.364,Graham and Parks School – Linnaean St at Walker St,Mass Ave at Hadley/Walden,42.38294430172271,-71.12449831038248,42.39120971915856,-71.12260755160605,casual
+classic_bike,2026-02-25 16:40:28.807,2026-02-25 16:56:48.298,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-12 17:10:41.974,2026-02-12 17:27:17.722,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-04 16:57:32.901,2026-02-04 17:14:59.341,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-11 17:16:57.175,2026-02-11 17:34:33.687,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-05 17:02:40.903,2026-02-05 17:21:27.091,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-03 17:11:38.355,2026-02-03 17:27:55.094,Kenmore Square,Cambridge St at Joy St,42.348706,-71.097009,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-05 18:12:56.081,2026-02-05 18:18:22.156,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,Mass Ave at Hadley/Walden,42.380287,-71.125107,42.39120971915856,-71.12260755160605,member
+classic_bike,2026-02-12 15:08:54.052,2026-02-12 15:24:47.112,Troy Boston,Cambridge St at Joy St,42.343749,-71.062256,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-16 19:16:11.521,2026-02-16 19:25:40.465,Troy Boston,Cambridge St at Joy St,42.343785644,-71.062215924,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-15 11:39:19.987,2026-02-15 11:58:54.561,East Somerville Library (Broadway and Illinois),Spaulding Rehabilitation Hospital - Charlestown Navy Yard,42.3876281075134,-71.08318716287613,42.378338,-71.048927,member
+electric_bike,2026-02-04 20:09:12.930,2026-02-04 20:24:45.724,East Somerville Library (Broadway and Illinois),Mass Ave at Hadley/Walden,42.3876281075134,-71.08318716287613,42.39120971915856,-71.12260755160605,member
+electric_bike,2026-02-18 19:47:52.922,2026-02-18 20:01:13.536,East Somerville Library (Broadway and Illinois),Mass Ave at Hadley/Walden,42.3876281075134,-71.08318716287613,42.39120971915856,-71.12260755160605,member
+electric_bike,2026-02-13 18:42:53.003,2026-02-13 19:02:42.330,Craigie St at Brattle St/Sparks St,Cambridge St at Joy St,42.377923377417865,-71.1300602747914,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-06 15:46:02.324,2026-02-06 15:57:30.758,30 Dane St,Mass Ave at Hadley/Walden,42.38100143038052,-71.10402522613185,42.39120971915856,-71.12260755160605,member
+classic_bike,2026-02-26 20:48:35.518,2026-02-26 21:08:04.333,30 Dane St,Cambridge St at Joy St,42.38100143038052,-71.10402522613185,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-22 00:35:30.013,2026-02-22 00:41:38.274,Pier 4 Blvd at Autumn Ln,Cambridge St at Joy St,42.350327969,-71.044672966,42.36125721646537,-71.06528744101524,member
+electric_bike,2026-02-25 19:20:42.121,2026-02-25 19:36:44.515,Foss Park,Mass Ave at Hadley/Walden,42.39108438146733,-71.09039425849915,42.39120971915856,-71.12260755160605,member
+classic_bike,2026-02-07 14:56:26.644,2026-02-07 15:00:54.992,Boston Public Market - Surface Rd at Sudbury St,Cambridge St at Joy St,42.362561,-71.057489,42.36125721646537,-71.06528744101524,member
+classic_bike,2026-02-27 17:24:20.504,2026-02-27 17:30:31.211,Boston Public Market - Surface Rd at Sudbury St,Cambridge St at Joy St,42.362561,-71.057489,42.36125721646537,-71.06528744101524,member

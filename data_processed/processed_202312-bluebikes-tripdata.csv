@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2023-12-25 15:58:43,2023-12-25 16:14:11,Essex St at Dalton Parkway,Hawthorne Boulevard,42.516223,-70.905535,42.5223714,-70.8903331,member
+classic_bike,2023-12-14 16:27:19,2023-12-14 16:35:21,MIT Carleton St at Amherst St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.36054174140606,-71.08669817447662,42.366426,-71.105495,member
+classic_bike,2023-12-05 08:48:06,2023-12-05 09:03:39,Landmark Center - Brookline Ave at Park Dr,Galileo Galilei Way at Fulkerson St/Binney St,42.34369,-71.102352,42.3664204,-71.0885418,member
+classic_bike,2023-12-08 10:02:46,2023-12-08 10:09:19,Gore Street at Lambert Street,Kendall T,42.373079797934935,-71.08634233665725,42.362427842912396,-71.08495473861694,member
+classic_bike,2023-12-12 09:10:52,2023-12-12 09:21:08,Gore Street at Lambert Street,Kendall T,42.373079797934935,-71.08634233665725,42.362427842912396,-71.08495473861694,member
+classic_bike,2023-12-19 12:45:48,2023-12-19 12:53:53,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3374174845973,-71.10286116600037,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-07 07:15:26,2023-12-07 07:16:22,Nashua Street at Red Auerbach Way,Nashua Street at Red Auerbach Way,42.365673,-71.064263,42.365673,-71.064263,member
+classic_bike,2023-12-31 10:25:08,2023-12-31 10:28:06,Hyde Square - Barbara St at Centre St,S Huntington Ave at Heath St,42.32176525723952,-71.10984160567114,42.32760387040573,-71.11089169979095,member
+classic_bike,2023-12-13 19:16:17,2023-12-13 19:29:35,Harvard Square at Mass Ave/ Dunster,MIT Pacific St at Purrington St,42.373268,-71.118579,42.35957320109044,-71.10129475593567,member
+classic_bike,2023-12-16 14:22:53,2023-12-16 15:04:44,Williams St at Washington St,Williams St at Washington St,42.306539,-71.107669,42.306539,-71.107669,member
+classic_bike,2023-12-10 11:34:35,2023-12-10 11:58:28,Williams St at Washington St,Hyde Square - Barbara St at Centre St,42.306539,-71.107669,42.32176525723952,-71.10984160567114,member
+classic_bike,2023-12-12 20:21:58,2023-12-12 20:30:11,Hyde Square - Barbara St at Centre St,Williams St at Washington St,42.32176525723952,-71.10984160567114,42.306539,-71.107669,member
+classic_bike,2023-12-12 21:42:06,2023-12-12 21:51:37,Williams St at Washington St,Hyde Square - Barbara St at Centre St,42.306539,-71.107669,42.32176525723952,-71.10984160567114,member
+classic_bike,2023-12-09 19:15:34,2023-12-09 19:29:15,Williams St at Washington St,Hyde Square - Barbara St at Centre St,42.306539,-71.107669,42.32176525723952,-71.10984160567114,casual
+classic_bike,2023-12-04 10:35:59,2023-12-04 10:47:45,Kendall T,Lower Cambridgeport at Magazine St / Riverside Rd,42.362427,-71.084954,42.357218503176526,-71.1138716340065,member
+classic_bike,2023-12-12 11:04:26,2023-12-12 11:08:41,Tappan St at Brookline Hills MBTA,Brookline Town Hall,42.331370168043215,-71.1268836054569,42.33376472623494,-71.12046446660315,member
+classic_bike,2023-12-26 07:50:17,2023-12-26 08:28:04,Williams St at Washington St,Cummins Highway at Blue Hill Ave T Stop,42.306539,-71.107669,42.269988465946064,-71.09746182817616,member
+classic_bike,2023-12-04 14:54:01,2023-12-04 15:09:46,Williams St at Washington St,Four Corners - 157 Washington St,42.306539,-71.107669,42.304127927390155,-71.07929527759552,member
+electric_bike,2023-12-21 20:59:53,2023-12-21 21:16:43,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,East Somerville Library (Broadway and Illinois),42.366434574,-71.105578303,42.3876281075134,-71.08318716287613,member
+classic_bike,2023-12-06 14:13:19,2023-12-06 14:22:22,Commonwealth Ave at Agganis Way,Marion St at Harvard St,42.351692,-71.119034,42.340122426966424,-71.12070563810447,member
+classic_bike,2023-12-08 16:42:42,2023-12-08 17:00:10,Essex St at Dalton Parkway,Bridge Street Neck,42.516223,-70.905535,42.52810051875824,-70.88971138000488,member
+classic_bike,2023-12-31 16:41:07,2023-12-31 16:48:20,Hyde Square - Barbara St at Centre St,Jackson Square T Stop,42.32176525723952,-71.10984160567114,42.32293117195949,-71.10014140605927,member
+classic_bike,2023-12-27 17:54:20,2023-12-27 17:57:29,One Broadway / Kendall Sq at Main St / 3rd St,Ames St at Broadway,42.36224178650923,-71.0831107199192,42.3636929,-71.0875672,member
+classic_bike,2023-12-12 20:16:02,2023-12-12 20:36:04,Hyde Square - Barbara St at Centre St,Harvard Ave at Brainerd Rd,42.32176525723952,-71.10984160567114,42.34953016890375,-71.13022770741735,member
+classic_bike,2023-12-16 18:29:37,2023-12-16 18:48:18,Hyde Square - Barbara St at Centre St,Washington Sq,42.32176525723952,-71.10984160567114,42.33985827126298,-71.13421171095978,casual
+classic_bike,2023-12-04 12:28:38,2023-12-04 12:33:48,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Harvard Square at Mass Ave/ Dunster,42.366426,-71.105495,42.373268,-71.118579,member
+classic_bike,2023-12-20 15:58:55,2023-12-20 16:02:05,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,Purchase St at Pearl St,42.351586001198456,-71.04569256305693,42.354659,-71.053181,member
+classic_bike,2023-12-20 17:09:23,2023-12-20 17:14:47,Seaport Square - Seaport Blvd at Northern Ave,645 Summer St,42.35148193460858,-71.04436084628105,42.341780891371904,-71.03987016504107,member
+classic_bike,2023-12-06 16:30:33,2023-12-06 17:07:04,Williams St at Washington St,Franklin Park Zoo - Franklin Park Rd at Blue Hill Ave,42.306539,-71.107669,42.303469,-71.085347,member
+classic_bike,2023-12-07 16:43:59,2023-12-07 16:50:48,Williams St at Washington St,Curtis Hall - South St at Centre St,42.306539,-71.107669,42.309054,-71.11543,member
+classic_bike,2023-12-11 10:50:48,2023-12-11 11:00:00,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.32176525723952,-71.10984160567114,42.33274392304887,-71.11626680949485,member
+classic_bike,2023-12-19 12:34:24,2023-12-19 12:49:32,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,Cambridge St at Joy St,42.378338,-71.048927,42.36125721646537,-71.06528744101524,member
+classic_bike,2023-12-13 23:30:46,2023-12-13 23:55:16,Hyde Square - Barbara St at Centre St,Mass Ave/Lafayette Square,42.32176525723952,-71.10984160567114,42.36356498989399,-71.10044184048091,member
+classic_bike,2023-12-02 23:52:47,2023-12-03 00:03:06,Hyde Square - Barbara St at Centre St,Brigham Circle - Francis St at Huntington Ave,42.321765,-71.109842,42.334629,-71.104079,casual
+classic_bike,2023-12-03 16:34:18,2023-12-03 16:40:16,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Forsyth St at Huntington Ave,42.331184,-71.095171,42.339202,-71.090511,member
+classic_bike,2023-12-11 22:06:44,2023-12-11 22:14:38,Soldiers Field Park - 111 Western Ave,Dana Park,42.364263440638524,-71.1182756971175,42.361780439606044,-71.10809952020645,member
+classic_bike,2023-12-13 07:42:37,2023-12-13 07:46:56,Cambridge St at Joy St,Clinton St at North St,42.36125721646537,-71.06528744101524,42.3607028354884,-71.05524927377701,member
+classic_bike,2023-12-04 18:32:39,2023-12-04 18:40:01,Harvard Square at Mass Ave/ Dunster,Graham and Parks School – Linnaean St at Walker St,42.373268,-71.118579,42.38294430172271,-71.12449831038248,member
+classic_bike,2023-12-01 12:24:54,2023-12-01 12:28:53,Hyde Square - Barbara St at Centre St,Stony Brook T Stop,42.321765,-71.109841,42.316966,-71.104374,casual
+classic_bike,2023-12-20 11:33:55,2023-12-20 11:44:54,Columbus Ave at W. Canton St,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,42.34474224772802,-71.07648162175792,42.326599,-71.066498,member
+classic_bike,2023-12-04 10:03:36,2023-12-04 10:16:13,Four Corners/Geneva T Stop,Ashmont T Stop,42.303215,-71.078209,42.2856944,-71.0641389,casual
+classic_bike,2023-12-16 12:50:59,2023-12-16 12:51:37,Main St at Thompson Sq,Main St at Thompson Sq,42.374878467440965,-71.06383498767171,42.374878467440965,-71.06383498767171,member
+classic_bike,2023-12-09 19:40:38,2023-12-09 19:41:48,Chelsea Square,Chelsea Square,42.390226711033826,-71.03857017704286,42.390226711033826,-71.03857017704286,member
+classic_bike,2023-12-15 17:36:17,2023-12-15 18:03:35,Soldiers Field Park - 111 Western Ave,Cleveland Circle,42.364263440638524,-71.1182756971175,42.335543083570826,-71.15061519672052,member
+classic_bike,2023-12-16 12:44:17,2023-12-16 13:57:00,Bunker Hill Community College,Bunker Hill Community College,42.37409,-71.06906,42.37409,-71.06906,casual
+classic_bike,2023-12-02 12:25:22,2023-12-02 12:59:49,Deerfield St at Commonwealth Ave,Deerfield St at Commonwealth Ave,42.349243,-71.097282,42.34924376955301,-71.09728209692548,casual
+classic_bike,2023-12-22 08:27:59,2023-12-22 08:49:36,Cambridge St at Joy St,Deerfield St at Commonwealth Ave,42.36125721646537,-71.06528744101524,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-21 08:08:03,2023-12-21 08:30:10,Cambridge St at Joy St,Deerfield St at Commonwealth Ave,42.36125721646537,-71.06528744101524,42.34924376955301,-71.09728209692548,member
+electric_bike,2023-12-23 11:20:01,2023-12-23 11:37:07,Williams St at Washington St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.306592464,-71.1078403,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-09 12:15:19,2023-12-09 13:04:29,New Balance - 20 Guest St,Deerfield St at Commonwealth Ave,42.35732921867706,-71.14673539996147,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-12 15:35:15,2023-12-12 15:53:27,Wellington MBTA,Broadway at Central St,42.4023682,-71.07573182424781,42.39517150121575,-71.09850591982195,casual
+classic_bike,2023-12-14 16:40:49,2023-12-14 16:47:35,MIT at Mass Ave / Amherst St,Deerfield St at Commonwealth Ave,42.3581,-71.093198,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-27 09:37:59,2023-12-27 09:56:11,Old Morse Park at Putnam Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.35766247889882,-71.1084133386612,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-07 14:42:19,2023-12-07 15:08:42,Wilson Square,Deerfield St at Commonwealth Ave,42.38567578752914,-71.11412136298895,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-06 07:03:55,2023-12-06 07:21:26,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Deerfield St at Commonwealth Ave,42.366426,-71.105495,42.349244,-71.097282,member
+classic_bike,2023-12-22 14:21:29,2023-12-22 18:17:42,Park Plaza at Charles St S.,Deerfield St at Commonwealth Ave,42.351828068920675,-71.06781138111728,42.34924376955301,-71.09728209692548,casual
+classic_bike,2023-12-04 15:10:57,2023-12-04 15:29:52,Cambridge Dept. of Public Works -147 Hampshire St.,Deerfield St at Commonwealth Ave,42.371197,-71.097599,42.349244,-71.097282,casual
+classic_bike,2023-12-21 17:18:56,2023-12-21 17:35:30,Harvard Square at Brattle St / Eliot St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.373328798874056,-71.12098601080106,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-10 09:18:40,2023-12-10 09:25:53,Washington St at Lenox St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.3350989929096,-71.07903778553009,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-16 09:54:35,2023-12-16 10:06:20,Harrison Ave at E. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.339194,-71.06975,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-10 00:36:39,2023-12-10 00:59:25,Packard's Corner - Commonwealth Ave at Brighton Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.352261,-71.123831,42.3436658245146,-71.08582377433777,casual
+classic_bike,2023-12-13 09:00:25,2023-12-13 09:14:22,Third at Binney,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.36544486137399,-71.08277142047882,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-19 10:39:30,2023-12-19 11:00:14,Commonwealth Ave At Babcock St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.35154734791375,-71.12126246094704,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-04 19:16:24,2023-12-04 19:33:39,Main St at Thompson Sq,Broadway at Central St,42.374878,-71.063834,42.39517150121575,-71.09850591982195,member
+classic_bike,2023-12-12 10:36:17,2023-12-12 10:54:13,NCAAA - Walnut Ave at Crawford St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.316902,-71.091946,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-19 18:54:08,2023-12-19 19:07:48,Surface Rd at Summer St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.35294569782581,-71.05656400803126,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-22 19:55:17,2023-12-22 20:02:16,Lansdowne T Stop,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.34734473177431,-71.1001680795016,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-15 19:08:02,2023-12-15 19:15:57,Lansdowne T Stop,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.34734473177431,-71.1001680795016,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-09 19:31:14,2023-12-09 19:37:48,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.331184,-71.095171,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-16 17:38:50,2023-12-16 18:07:46,Porter Square Station,Deerfield St at Commonwealth Ave,42.387995,-71.119084,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-29 15:33:39,2023-12-29 15:37:24,Silber Way,Deerfield St at Commonwealth Ave,42.34949599514002,-71.10057592391968,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-09 21:02:41,2023-12-09 21:05:15,Silber Way,Deerfield St at Commonwealth Ave,42.34949599514002,-71.10057592391968,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-09 21:27:36,2023-12-09 21:29:42,Silber Way,Deerfield St at Commonwealth Ave,42.34949599514002,-71.10057592391968,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-09 21:09:56,2023-12-09 21:12:19,Silber Way,Deerfield St at Commonwealth Ave,42.34949599514002,-71.10057592391968,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-19 18:00:37,2023-12-19 18:19:05,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,Deerfield St at Commonwealth Ave,42.367074071490926,-71.07679277658461,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-05 22:56:59,2023-12-05 23:04:59,Copley Square - Dartmouth St at Boylston St,Deerfield St at Commonwealth Ave,42.349928,-71.077392,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-12 13:47:48,2023-12-12 13:50:50,700 Commonwealth Ave.,Deerfield St at Commonwealth Ave,42.34960945333059,-71.10391523698127,42.34924376955301,-71.09728209692548,member
+classic_bike,2023-12-22 13:12:12,2023-12-22 13:27:27,MIT Pacific St at Purrington St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.35957320109044,-71.10129475593567,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-04 09:22:10,2023-12-04 09:35:08,MIT Pacific St at Purrington St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.359573,-71.101294,42.3436658245146,-71.08582377433777,member
+classic_bike,2023-12-01 17:29:41,2023-12-01 17:33:53,Landmark Center - Brookline Ave at Park Dr,Kenmore Square,42.34369,-71.102352,42.348706,-71.097009,member
+classic_bike,2023-12-24 13:11:52,2023-12-24 13:15:45,Landmark Center - Brookline Ave at Park Dr,St Mary's,42.343690557197476,-71.10235286881107,42.346197076555455,-71.10728681087494,member
+classic_bike,2023-12-13 19:03:30,2023-12-13 19:07:18,Landmark Center - Brookline Ave at Park Dr,Kenmore Square,42.343690557197476,-71.10235286881107,42.348706,-71.097009,member
+classic_bike,2023-12-13 08:54:55,2023-12-13 09:02:38,Marion St at Harvard St,St Mary's,42.340122426966424,-71.12070563810447,42.346197076555455,-71.10728681087494,member
+classic_bike,2023-12-02 14:22:17,2023-12-02 14:43:01,Mugar Way at Beacon St,St Mary's,42.355536,-71.072868,42.346197076555455,-71.10728681087494,casual
+classic_bike,2023-12-14 11:30:56,2023-12-14 11:39:39,Commonwealth Ave at Agganis Way,St Mary's,42.35169201885973,-71.11903488636017,42.346197076555455,-71.10728681087494,member
+classic_bike,2023-12-05 19:51:46,2023-12-05 20:02:44,Wilson Square,515 Somerville Ave (Temp. Winter Location),42.385675,-71.114121,42.38322726839113,-71.10606908798218,casual
+classic_bike,2023-12-20 16:19:25,2023-12-20 16:31:52,MIT at Mass Ave / Amherst St,Boylston St at Exeter St,42.3581,-71.093198,42.349589423682445,-71.0794677917329,member
+classic_bike,2023-12-11 09:42:12,2023-12-11 09:51:50,St. Alphonsus St at Tremont St,Wentworth Institute of Technology - Huntington Ave at Vancouver St,42.33329254719182,-71.10124647617339,42.33758601097239,-71.09627097845076,member
+classic_bike,2023-12-25 19:38:12,2023-12-25 20:04:05,One Memorial Drive,Boylston St at Exeter St,42.361619320766856,-71.0804355052096,42.349589423682445,-71.0794677917329,member
+classic_bike,2023-12-09 19:18:29,2023-12-09 19:42:00,Christian Science Plaza - Massachusetts Ave at Westland Ave,515 Somerville Ave (Temp. Winter Location),42.3436658245146,-71.08582377433777,42.38322726839113,-71.10606908798218,member
+classic_bike,2023-12-13 10:07:18,2023-12-13 10:23:17,Cambridge Dept. of Public Works -147 Hampshire St.,Boylston St at Exeter St,42.37119727759414,-71.09759867191315,42.349589423682445,-71.0794677917329,member
+classic_bike,2023-12-26 14:31:17,2023-12-26 16:21:42,Mass Ave at Hadley/Walden,Boylston St at Exeter St,42.39120971915856,-71.12260755160605,42.349589423682445,-71.0794677917329,casual
+classic_bike,2023-12-15 23:57:08,2023-12-16 00:11:40,Harvard Square at Brattle St / Eliot St,St Mary's,42.373328798874056,-71.12098601080106,42.346197076555455,-71.10728681087494,member
+classic_bike,2023-12-16 09:07:06,2023-12-16 09:27:09,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,St Mary's,42.326599,-71.066498,42.346197076555455,-71.10728681087494,member
+classic_bike,2023-12-06 21:20:10,2023-12-06 21:47:24,Union Square - Brighton Ave at Cambridge St,515 Somerville Ave (Temp. Winter Location),42.353334,-71.137313,42.38322726839113,-71.10606908798218,member
+classic_bike,2023-12-12 08:30:18,2023-12-12 08:46:50,Lower Cambridgeport at Magazine St / Riverside Rd,Boylston St at Exeter St,42.357218503176526,-71.1138716340065,42.349589423682445,-71.0794677917329,member
+classic_bike,2023-12-01 17:24:17,2023-12-01 17:56:57,Cambridge Main Library at Broadway / Trowbridge St,St Mary's,42.373379,-71.111075,42.346197076555455,-71.10728681087494,member
+classic_bike,2023-12-04 12:18:32,2023-12-04 12:41:59,Cambridge Main Library at Broadway / Trowbridge St,Kenmore Square,42.373379,-71.111075,42.348706,-71.097009,member
+classic_bike,2023-12-12 13:48:34,2023-12-12 14:40:13,Conway Park - Somerville Avenue,Boylston St at Exeter St,42.383638948222654,-71.10853672027588,42.349589423682445,-71.0794677917329,member

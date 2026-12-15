@@ -1,0 +1,100 @@
+start_time,end_time,start_station,end_station,bike_id,member_status,zip_code,gender
+11/28/2012 23:58,11/29/2012 0:25,Christian Science Plaza,Stuart St. at Charles St.,T01350,Member,2116,male
+11/28/2012 23:55,11/29/2012 0:00,Congress / Sleeper,Congress / Sleeper,T01281,Member,2210,male
+11/28/2012 23:55,11/29/2012 0:05,MIT at Mass Ave / Amherst St,Boston Public Library - 700 Boylston St.,T01056,Member,2115,male
+11/28/2012 23:53,11/29/2012 0:08,Ruggles Station / Columbus Ave.,Tremont St. at Berkeley St.,T01101,Member,2118,male
+11/28/2012 23:41,11/28/2012 23:52,Packard's Corner - Comm. Ave. at Brighton Ave.,Landmark Centre,B00163,Member,2215,female
+11/28/2012 23:38,11/28/2012 23:43,Ames St at Main St,Cambridge St. at Joy St.,B00041,Member,2114,male
+11/28/2012 23:34,11/28/2012 23:41,Prudential Center / Belvidere,Tremont St. at Berkeley St.,B00459,Member,2215,male
+11/28/2012 23:25,11/28/2012 23:29,One Kendall Square at Hampshire St / Portland St,Inman Square at Vellucci Plaza / Hampshire St,T01414,Member,2116,male
+11/28/2012 23:24,11/29/2012 0:02,Harvard Law School at Mass Ave / Jarvis St,Coolidge Corner - Beacon St @ Centre St,B00337,Member,2446,male
+11/28/2012 23:23,11/28/2012 23:52,Packard's Corner - Comm. Ave. at Brighton Ave.,Christian Science Plaza,T01082,Member,2116,male
+11/28/2012 23:22,11/28/2012 23:26,Harvard Law School at Mass Ave / Jarvis St,Harvard University River Houses - DeWolfe St at Grant St,T01084,Member,2138,male
+11/28/2012 23:19,11/28/2012 23:20,One Kendall Square at Hampshire St / Portland St,One Kendall Square at Hampshire St / Portland St,T01414,Member,2116,male
+11/28/2012 23:10,11/28/2012 23:15,Harvard Square at Brattle St / Eliot St,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,B00279,Member,2115,male
+11/28/2012 22:56,11/28/2012 23:02,Boston Public Library - 700 Boylston St.,Tremont St. at Berkeley St.,B00249,Member,2118,male
+11/28/2012 22:53,11/28/2012 23:09,Harvard Kennedy School at Bennett St / Eliot St,Inman Square at Vellucci Plaza / Hampshire St,T01382,Member,2139,male
+11/28/2012 22:53,11/28/2012 23:12,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,Central Square at Mass Ave / Essex St,T01173,Casual,,
+11/28/2012 22:45,11/28/2012 22:49,Harvard Kennedy School at Bennett St / Eliot St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,T01077,Member,2138,male
+11/28/2012 22:40,11/28/2012 22:42,Prudential Center / Belvidere,Christian Science Plaza,B00433,Member,2134,male
+11/28/2012 22:40,11/28/2012 22:47,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01217,Casual,,
+11/28/2012 22:31,11/28/2012 22:53,Seaport Hotel,Cambridge Main Library at Broadway / Trowbridge St,B00002,Member,2478,male
+11/28/2012 22:26,11/28/2012 22:30,Landmark Centre,Longwood Ave / Binney St,T01108,Member,2120,male
+11/28/2012 22:25,11/28/2012 22:52,Harvard Kennedy School at Bennett St / Eliot St,Harvard Kennedy School at Bennett St / Eliot St,T01382,Member,2139,male
+11/28/2012 22:09,11/28/2012 22:15,MIT at Mass Ave / Amherst St,One Kendall Square at Hampshire St / Portland St,B00602,Member,2141,female
+11/28/2012 22:05,11/28/2012 22:19,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,Union Square - Somerville,T01039,Casual,,
+11/28/2012 22:01,11/28/2012 22:03,Christian Science Plaza,Prudential Center / Belvidere,B00433,Member,2134,male
+11/28/2012 21:55,11/28/2012 22:22,Inman Square at Vellucci Plaza / Hampshire St,Harvard Kennedy School at Bennett St / Eliot St,T01382,Member,2139,male
+11/28/2012 21:51,11/28/2012 22:00,Innovation Lab - 125 Western Ave. at Batten Way,Harvard Law School at Mass Ave / Jarvis St,T01030,Casual,,
+11/28/2012 21:49,11/28/2012 21:56,MIT at Mass Ave / Amherst St,Cambridge St - at Columbia St / Webster Ave,B01112,Member,2143,male
+11/28/2012 21:44,11/28/2012 22:05,Boylston St / Washington St,Union Square - Somerville,B00033,Member,2143,male
+11/28/2012 21:42,11/28/2012 21:55,Central Square at Mass Ave / Essex St,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,T01230,Member,2141,male
+11/28/2012 21:40,11/28/2012 21:44,Cambridge Main Library at Broadway / Trowbridge St,Harvard Square at Brattle St / Eliot St,T01374,Member,2138,male
+11/28/2012 21:39,11/28/2012 21:49,Boylston St / Washington St,Dorchester Ave. at Gillette Park,B00258,Member,2127,male
+11/28/2012 21:33,11/28/2012 21:44,Landmark Centre,Roxbury Crossing Station,B00208,Member,2120,male
+11/28/2012 21:29,11/28/2012 21:44,Coolidge Corner - Beacon St @ Centre St,MIT at Mass Ave / Amherst St,T01041,Member,2139,male
+11/28/2012 21:29,11/28/2012 21:45,Coolidge Corner - Beacon St @ Centre St,MIT at Mass Ave / Amherst St,T01056,Member,2139,male
+11/28/2012 21:24,11/28/2012 21:29,MIT at Mass Ave / Amherst St,Central Square at Mass Ave / Essex St,B00425,Member,2140,male
+11/28/2012 21:18,11/28/2012 21:29,Boston Public Library - 700 Boylston St.,Colleges of the Fenway,B00552,Member,2116,male
+11/28/2012 21:16,11/28/2012 21:31,One Broadway / Kendall Sq at Main St / 3rd St,Harvard Real Estate - North Harvard St at Western Ave,B00598,Member,2143,male
+11/28/2012 21:11,11/28/2012 21:21,One Kendall Square at Hampshire St / Portland St,Union Square - Somerville,B00054,Member,2143,female
+11/28/2012 21:11,11/28/2012 21:18,Ames St at Main St,Central Square at Mass Ave / Essex St,T01024,Member,2139,male
+11/28/2012 21:03,11/28/2012 21:34,Prudential Center / Belvidere,Union Square - Brighton Ave. at Cambridge St.,B00367,Casual,,
+11/28/2012 21:01,11/28/2012 21:08,One Broadway / Kendall Sq at Main St / 3rd St,Mayor Martin J. Walsh - 28 State St.,B00390,Member,2108,male
+11/28/2012 21:00,11/28/2012 21:10,MIT at Mass Ave / Amherst St,Back Bay / South End Station,B00618,Member,2492,male
+11/28/2012 20:59,11/28/2012 21:09,Charles Circle - Charles St. at Cambridge St.,Boston Public Library - 700 Boylston St.,B00249,Member,2115,female
+11/28/2012 20:56,11/28/2012 21:05,Harvard Square at Mass Ave/ Dunster,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,T01431,Member,2163,male
+11/28/2012 20:55,11/28/2012 21:06,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Boston Public Library - 700 Boylston St.,T01362,Casual,,
+11/28/2012 20:45,11/28/2012 20:55,Franklin St. / Arch St.,Charlestown - Warren St at Chelsea St,B00138,Member,2129,female
+11/28/2012 20:41,11/28/2012 20:46,Harvard Kennedy School at Bennett St / Eliot St,Harvard Real Estate - North Harvard St at Western Ave,B00551,Member,2134,male
+11/28/2012 20:36,11/28/2012 20:46,Prudential Center / Belvidere,Central Square at Mass Ave / Essex St,T01126,Member,2144,male
+11/28/2012 20:35,11/28/2012 20:40,Harvard Square at Mass Ave/ Dunster,Harvard Law School at Mass Ave / Jarvis St,T01046,Member,2138,male
+11/28/2012 20:31,11/28/2012 20:56,Stuart St. at Charles St.,Stuart St. at Charles St.,T01203,Member,2116,male
+11/28/2012 20:25,11/28/2012 20:32,One Broadway / Kendall Sq at Main St / 3rd St,Inman Square at Vellucci Plaza / Hampshire St,B00051,Member,2139,male
+11/28/2012 20:19,11/28/2012 20:24,Boston Public Library - 700 Boylston St.,Tremont St / West St,B00266,Member,2118,male
+11/28/2012 20:13,11/28/2012 20:17,Boston Convention & Exhibition Center,South Station - 700 Atlantic Ave.,T01368,Member,2124,male
+11/28/2012 20:12,11/28/2012 20:22,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,Central Square at Mass Ave / Essex St,B00176,Member,2141,male
+11/28/2012 20:01,11/28/2012 20:19,Stuart St. at Charles St.,JFK / UMASS Station,B00482,Member,2171,male
+11/28/2012 19:57,11/28/2012 20:06,Lewis Wharf - Atlantic Ave.,Charlestown - Warren St at Chelsea St,T01238,Member,2129,female
+11/28/2012 19:53,11/28/2012 20:04,Mayor Martin J. Walsh - 28 State St.,Boston Public Library - 700 Boylston St.,T01309,Casual,,
+11/28/2012 19:53,11/28/2012 20:09,Longwood Ave/Riverway,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,T01255,Member,2445,female
+11/28/2012 19:52,11/28/2012 19:55,Back Bay / South End Station,Columbus Ave. at Mass. Ave.,T01119,Member,2118,male
+11/28/2012 19:49,11/28/2012 19:59,Charles Circle - Charles St. at Cambridge St.,Boston Public Library - 700 Boylston St.,B00136,Member,2446,male
+11/28/2012 19:49,11/28/2012 19:53,Boylston St / Washington St,The Esplanade - Beacon St. at Arlington St.,B00499,Casual,,
+11/28/2012 19:47,11/28/2012 19:54,Cambridge St - at Columbia St / Webster Ave,MIT at Mass Ave / Amherst St,B00618,Member,2143,male
+11/28/2012 19:46,11/28/2012 20:03,HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.,One Kendall Square at Hampshire St / Portland St,B00054,Member,2114,female
+11/28/2012 19:43,11/28/2012 19:48,The Esplanade - Beacon St. at Arlington St.,Cambridge St. at Joy St.,T01147,Member,2114,male
+11/28/2012 19:42,11/28/2012 19:56,Dorchester Ave. at Gillette Park,Columbus Ave. at Mass. Ave.,T01278,Member,2118,male
+11/28/2012 19:34,11/28/2012 19:54,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,Colleges of the Fenway,B00492,Member,2163,male
+11/28/2012 19:28,11/28/2012 19:31,Prudential Center / Belvidere,Back Bay / South End Station,T01373,Member,2176,male
+11/28/2012 19:27,11/28/2012 19:32,MIT at Mass Ave / Amherst St,One Kendall Square at Hampshire St / Portland St,T01414,Member,2141,male
+11/28/2012 19:26,11/28/2012 19:35,MIT Stata Center at Vassar St / Main St,Cambridge Main Library at Broadway / Trowbridge St,T01298,Member,2138,male
+11/28/2012 19:24,11/28/2012 19:48,One Kendall Square at Hampshire St / Portland St,Harvard Real Estate - North Harvard St at Western Ave,B00086,Member,2445,female
+11/28/2012 19:23,11/28/2012 19:35,Boylston St / Washington St,One Broadway / Kendall Sq at Main St / 3rd St,B00390,Member,2141,male
+11/28/2012 19:20,11/28/2012 19:35,Mayor Martin J. Walsh - 28 State St.,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,B00428,Member,2141,female
+11/28/2012 19:18,11/28/2012 19:25,MIT Stata Center at Vassar St / Main St,Central Square at Mass Ave / Essex St,B00047,Member,2215,female
+11/28/2012 19:17,11/28/2012 19:27,One Kendall Square at Hampshire St / Portland St,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,B00526,Member,2141,female
+11/28/2012 19:17,11/28/2012 19:26,Seaport Hotel,Lewis Wharf - Atlantic Ave.,B00112,Member,2215,female
+11/28/2012 19:16,11/28/2012 19:31,HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.,Colleges of the Fenway,B00456,Member,2115,male
+11/28/2012 19:16,11/28/2012 19:19,MIT at Mass Ave / Amherst St,MIT Stata Center at Vassar St / Main St,T01298,Member,2139,male
+11/28/2012 19:15,11/28/2012 19:26,MIT Stata Center at Vassar St / Main St,Christian Science Plaza,B00400,Member,2115,male
+11/28/2012 19:15,11/28/2012 19:26,Central Square at Mass Ave / Essex St,Prudential Center / Belvidere,B00111,Member,2116,male
+11/28/2012 19:12,11/28/2012 19:24,Packard's Corner - Comm. Ave. at Brighton Ave.,Longwood Ave / Binney St,T01022,Member,2115,male
+11/28/2012 19:09,11/28/2012 19:13,Mayor Martin J. Walsh - 28 State St.,Cross St. at Hanover St.,T01408,Member,2109,male
+11/28/2012 19:09,11/28/2012 19:39,South Station - 700 Atlantic Ave.,Union Square - Brighton Ave. at Cambridge St.,B00369,Member,2135,female
+11/28/2012 19:09,11/28/2012 19:23,Coolidge Corner - Beacon St @ Centre St,Columbus Ave. at Mass. Ave.,B00597,Member,2118,male
+11/28/2012 19:07,11/28/2012 19:20,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,Rowes Wharf - Atlantic Ave,B00274,Casual,,
+11/28/2012 19:05,11/28/2012 19:10,Christian Science Plaza,Back Bay / South End Station,B00349,Member,2116,female
+11/28/2012 19:05,11/28/2012 19:10,Christian Science Plaza,Back Bay / South End Station,T01263,Member,2116,male
+11/28/2012 19:05,11/28/2012 19:11,Cambridge St - at Columbia St / Webster Ave,MIT Stata Center at Vassar St / Main St,B00400,Casual,,
+11/28/2012 19:04,11/28/2012 19:22,Harvard Square at Mass Ave/ Dunster,Prudential Center / Belvidere,B00459,Member,2116,male
+11/28/2012 19:04,11/28/2012 19:27,Union Square - Somerville,Boylston St / Washington St,B00258,Member,2143,male
+11/28/2012 19:02,11/28/2012 19:08,Lower Cambridgeport at Magazine St/Riverside Rd,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,T01362,Member,2139,male
+11/28/2012 19:02,11/28/2012 19:11,Lower Cambridgeport at Magazine St/Riverside Rd,Inman Square at Vellucci Plaza / Hampshire St,B00358,Member,2139,male
+11/28/2012 19:00,11/28/2012 19:04,One Broadway / Kendall Sq at Main St / 3rd St,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,B00595,Member,2144,male
+11/28/2012 18:59,11/28/2012 19:16,Congress / Sleeper,Tremont St. at Berkeley St.,T01332,Member,2118,male
+11/28/2012 18:58,11/28/2012 19:04,Congress / Sleeper,Franklin St. / Arch St.,B00138,Member,3062,male
+11/28/2012 18:58,11/28/2012 19:07,Tremont St. at Berkeley St.,Prudential Center / Belvidere,B00367,Member,2118,male
+11/28/2012 18:57,11/28/2012 19:03,HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.,Roxbury Crossing Station,B00583,Member,2148,male
+11/28/2012 18:57,11/28/2012 19:00,Cross St. at Hanover St.,Lewis Wharf - Atlantic Ave.,T01139,Member,2109,male
+11/28/2012 18:56,11/28/2012 19:16,Longwood Ave/Riverway,Dudley Square,B00610,Member,2119,male

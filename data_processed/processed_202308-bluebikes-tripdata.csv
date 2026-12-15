@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+docked_bike,2023-08-23 08:02:02,2023-08-23 08:05:44,Surface Rd at Summer St,Harrison Ave at Bennet St,42.352946,-71.056564,42.349426,-71.0621,member
+docked_bike,2023-08-09 10:53:11,2023-08-09 11:28:04,Sullivan Square,Deerfield St at Commonwealth Ave,42.384452,-71.075149,42.349244,-71.097282,member
+docked_bike,2023-08-03 17:42:44,2023-08-03 17:49:19,Sullivan Square,Bunker Hill Community College,42.384452,-71.075149,42.37409,-71.06906,casual
+docked_bike,2023-08-29 06:39:42,2023-08-29 06:52:48,Main St at Austin St,South Station - 700 Atlantic Ave,42.375603,-71.064608,42.352175,-71.055547,member
+docked_bike,2023-08-31 22:32:23,2023-08-31 22:47:15,645 Summer St,South Station - 700 Atlantic Ave,42.341781,-71.03987,42.352175,-71.055547,member
+docked_bike,2023-08-23 13:29:29,2023-08-23 14:02:42,Encore,Encore,42.393293,-71.072448,42.393293,-71.072448,casual
+docked_bike,2023-08-06 09:12:31,2023-08-06 09:25:04,Surface Rd at Summer St,Surface Rd at Summer St,42.352946,-71.056564,42.352946,-71.056564,casual
+docked_bike,2023-08-09 17:14:17,2023-08-09 17:23:11,Surface Rd at Summer St,Columbus Ave at W. Canton St,42.352946,-71.056564,42.344742,-71.076482,casual
+docked_bike,2023-08-09 19:07:14,2023-08-09 19:18:55,Lansdowne T Stop,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,42.347345,-71.100168,42.337417,-71.102861,member
+docked_bike,2023-08-26 13:34:47,2023-08-26 14:01:38,Maverick St at Massport Path,Maverick St at Massport Path,42.367741,-71.03336,42.367741,-71.03336,casual
+docked_bike,2023-08-24 10:34:36,2023-08-24 13:06:13,NCAAA - Walnut Ave at Crawford St,NCAAA - Walnut Ave at Crawford St,42.316902,-71.091946,42.316902,-71.091946,casual
+docked_bike,2023-08-14 18:39:08,2023-08-14 19:26:27,Medford Sq - Riverside Ave at River St,Medford Sq - Riverside Ave at River St,42.417724,-71.108102,42.417724,-71.108102,casual
+docked_bike,2023-08-30 16:27:50,2023-08-30 16:50:01,Main St at Austin St,Fan Pier,42.375603,-71.064608,42.353391,-71.044571,member
+docked_bike,2023-08-11 18:18:33,2023-08-11 18:27:23,Alewife MBTA at Steel Place,Vassal Lane at Tobin/VLUS,42.395588,-71.142606,42.385368,-71.137757,member
+docked_bike,2023-08-16 22:46:26,2023-08-16 23:14:51,645 Summer St,Dudley Square - Bolling Building,42.341781,-71.03987,42.329843,-71.083866,member
+docked_bike,2023-08-02 23:09:58,2023-08-02 23:30:12,645 Summer St,Dudley Square - Bolling Building,42.341781,-71.03987,42.329843,-71.083866,member
+docked_bike,2023-08-13 12:57:31,2023-08-13 13:09:06,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Harrison Ave at E. Dedham St,42.326599,-71.066498,42.339194,-71.06975,member
+docked_bike,2023-08-13 21:14:05,2023-08-13 23:05:13,Medford Sq - Riverside Ave at River St,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,42.417724,-71.108102,42.378338,-71.048927,casual
+docked_bike,2023-08-02 13:40:25,2023-08-02 13:50:36,Hyde Square - Barbara St at Centre St,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.321765,-71.109842,42.336244,-71.087986,member
+docked_bike,2023-08-21 15:18:35,2023-08-21 15:48:19,South Station - 700 Atlantic Ave,Hyde Square - Barbara St at Centre St,42.352175,-71.055547,42.321765,-71.109842,member
+docked_bike,2023-08-30 16:30:51,2023-08-30 16:37:52,Alewife MBTA at Steel Place,Linwood St at Minuteman Bikeway,42.395588,-71.142606,42.409354,-71.149065,member
+docked_bike,2023-08-31 01:36:14,2023-08-31 01:46:45,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Columbia Rd at Ceylon St,42.326599,-71.066498,42.309572,-71.0729,casual
+docked_bike,2023-08-07 17:30:13,2023-08-07 17:38:32,Alewife MBTA at Steel Place,Linwood St at Minuteman Bikeway,42.395588,-71.142606,42.409354,-71.149065,member
+docked_bike,2023-08-09 17:35:27,2023-08-09 17:43:29,Alewife MBTA at Steel Place,Linwood St at Minuteman Bikeway,42.395588,-71.142606,42.409354,-71.149065,member
+docked_bike,2023-08-11 18:44:02,2023-08-11 19:42:28,Nichols Ave. at Watertown Greenway,Beacon St at Massachusetts Ave,42.36762,-71.156566,42.350827,-71.089811,member
+docked_bike,2023-08-20 18:12:16,2023-08-20 18:55:18,Seaport Square - Seaport Blvd at Northern Ave,Silber Way,42.351482,-71.044361,42.349496,-71.100576,casual
+docked_bike,2023-08-02 16:46:37,2023-08-02 16:49:27,Alewife MBTA at Steel Place,84 Cambridgepark Dr,42.395588,-71.142606,42.3936,-71.143941,member
+docked_bike,2023-08-21 10:29:17,2023-08-21 10:50:21,Hyde Square - Barbara St at Centre St,One Brigham Circle,42.321765,-71.109842,42.333923,-71.104465,member
+docked_bike,2023-08-30 13:47:43,2023-08-30 13:56:40,Nichols Ave. at Watertown Greenway,Fresh Pond Reservation,42.36762,-71.156566,42.382678,-71.143479,member
+docked_bike,2023-08-04 18:38:45,2023-08-04 18:49:25,Alewife MBTA at Steel Place,Mass Ave at Broadway,42.395588,-71.142606,42.414202,-71.150519,member
+docked_bike,2023-08-23 18:22:54,2023-08-23 18:36:44,Alewife MBTA at Steel Place,Mass Ave at Broadway,42.395588,-71.142606,42.414202,-71.150519,member
+docked_bike,2023-08-05 12:33:46,2023-08-05 12:37:44,One Broadway / Kendall Sq at Main St / 3rd St,Ames St at Main St,42.362242,-71.083111,42.3625,-71.08822,member
+docked_bike,2023-08-12 08:34:20,2023-08-12 08:47:47,Lewis Mall Wharf,Maverick Square - Lewis Mall,42.365679,-71.040301,42.368844,-71.039778,member
+docked_bike,2023-08-25 13:00:11,2023-08-25 13:25:20,Innovation Lab - 125 Western Ave at Batten Way,Davis Square,42.363713,-71.124598,42.396969,-71.123024,member
+docked_bike,2023-08-06 10:22:17,2023-08-06 10:31:29,New Balance - 20 Guest St,Oak Square - 615 Washington St,42.357329,-71.146735,42.35057,-71.166491,member
+docked_bike,2023-08-30 11:19:54,2023-08-30 11:27:38,New Balance - 20 Guest St,Oak Square - 615 Washington St,42.357329,-71.146735,42.35057,-71.166491,member
+docked_bike,2023-08-21 17:28:19,2023-08-21 17:36:46,New Balance - 20 Guest St,Oak Square - 615 Washington St,42.357329,-71.146735,42.35057,-71.166491,member
+docked_bike,2023-08-31 17:19:38,2023-08-31 17:30:38,Ames St at Main St,Boylston St at Exeter St,42.3625,-71.08822,42.349589,-71.079468,member
+docked_bike,2023-08-06 14:07:21,2023-08-06 15:38:58,Clinton St at North St,University Park,42.360703,-71.055249,42.362648,-71.100061,casual
+docked_bike,2023-08-26 10:55:54,2023-08-26 11:05:38,NCAAA - Walnut Ave at Crawford St,Roxbury Crossing T Stop - Columbus Ave at Tremont St,42.316902,-71.091946,42.331184,-71.095171,casual
+docked_bike,2023-08-11 19:45:52,2023-08-11 20:24:41,Lewis Mall Wharf,Lewis Mall Wharf,42.365679,-71.040301,42.365679,-71.040301,casual
+docked_bike,2023-08-25 02:24:04,2023-08-25 02:43:17,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,2 Hummingbird Lane at Olmsted Green,42.326599,-71.066498,42.28887,-71.095003,casual
+docked_bike,2023-08-28 10:33:16,2023-08-28 12:07:01,Nichols Ave. at Watertown Greenway,Nichols Ave. at Watertown Greenway,42.36762,-71.156566,42.36762,-71.156566,casual
+docked_bike,2023-08-16 18:51:31,2023-08-16 19:16:18,Glendon St at Condor St,Orr Sq (Shirley Ave),42.382404,-71.030243,42.407157,-70.992724,member
+docked_bike,2023-08-28 16:33:35,2023-08-28 16:46:12,Medford Sq - Riverside Ave at River St,Linear Park - Mass. Ave. at Cameron Ave. ,42.417724,-71.108102,42.397828,-71.130516,member
+docked_bike,2023-08-08 21:19:23,2023-08-08 21:22:19,Nichols Ave. at Watertown Greenway,Coolidge Sq.,42.36762,-71.156566,42.372076,-71.156831,member
+docked_bike,2023-08-18 18:44:05,2023-08-18 18:49:32,Williams St at Washington St,Stony Brook T Stop,42.306539,-71.107669,42.316966,-71.104374,member
+docked_bike,2023-08-31 18:02:41,2023-08-31 18:32:59,Washington St at Myrtle St,Morgan Ave at North First St,42.381751,-71.083952,42.371977,-71.075858,casual
+docked_bike,2023-08-19 23:08:00,2023-08-20 00:12:56,Lewis Mall Wharf,Broadway at Beacham St,42.365679,-71.040301,42.398361,-71.063738,casual
+docked_bike,2023-08-31 18:48:09,2023-08-31 18:55:22,NCAAA - Walnut Ave at Crawford St,Jackson Square T Stop,42.316902,-71.091946,42.322931,-71.100141,member
+docked_bike,2023-08-03 19:56:04,2023-08-03 20:44:10,Harvard Square at Brattle St / Eliot St,MIT at Mass Ave / Amherst St,42.373329,-71.120986,42.3581,-71.093198,member
+docked_bike,2023-08-04 13:59:09,2023-08-04 14:41:15,160 Arsenal,160 Arsenal,42.364664,-71.175694,42.364664,-71.175694,casual
+docked_bike,2023-08-31 13:05:40,2023-08-31 13:08:28,Innovation Lab - 125 Western Ave at Batten Way,Innovation Lab - 125 Western Ave at Batten Way,42.363713,-71.124598,42.363713,-71.124598,casual
+docked_bike,2023-08-06 12:46:17,2023-08-06 14:58:00,160 Arsenal,160 Arsenal,42.364664,-71.175694,42.364664,-71.175694,casual
+docked_bike,2023-08-08 16:03:08,2023-08-08 18:58:46,New Balance - 20 Guest St,New Balance - 20 Guest St,42.357329,-71.146735,42.357329,-71.146735,casual
+docked_bike,2023-08-28 14:43:06,2023-08-28 15:03:59,Foley St at Grand Union Blvd,Foley St at Grand Union Blvd,42.393018,-71.080717,42.393018,-71.080717,casual
+docked_bike,2023-08-28 17:46:12,2023-08-28 18:41:35,Nichols Ave. at Watertown Greenway,South Boston Library - 646 E Broadway,42.36762,-71.156566,42.335741,-71.03877,casual
+docked_bike,2023-08-06 01:02:04,2023-08-14 20:12:51,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Adams St at Lonsdale St,42.326599,-71.066498,42.291679,-71.057263,casual
+docked_bike,2023-08-09 08:40:01,2023-08-09 08:54:44,NCAAA - Walnut Ave at Crawford St,Washington St at Rutland St,42.316902,-71.091946,42.338515,-71.074041,member
+docked_bike,2023-08-14 18:47:46,2023-08-14 18:58:26,Maverick St at Massport Path,Day Sq,42.367741,-71.03336,42.379295,-71.027733,casual
+docked_bike,2023-08-03 08:51:54,2023-08-03 08:59:47,Maverick St at Massport Path,Day Sq,42.367741,-71.03336,42.379295,-71.027733,casual
+docked_bike,2023-08-01 08:41:52,2023-08-01 09:18:54,Maverick St at Massport Path,30 Dane St,42.367741,-71.03336,42.381001,-71.104025,member
+docked_bike,2023-08-16 08:55:06,2023-08-16 09:31:51,Maverick St at Massport Path,30 Dane St,42.367741,-71.03336,42.381001,-71.104025,member
+docked_bike,2023-08-27 13:10:36,2023-08-27 13:28:32,Maverick St at Massport Path,Bennington St at Constitution Beach,42.367741,-71.03336,42.385224,-71.010631,casual
+docked_bike,2023-08-10 15:35:05,2023-08-10 15:52:27,Maverick St at Massport Path,Bennington St at Constitution Beach,42.367741,-71.03336,42.385224,-71.010631,member
+docked_bike,2023-08-12 12:11:49,2023-08-12 12:51:44,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Somerville City Hall Annex,42.326599,-71.066498,42.391898,-71.097454,member
+docked_bike,2023-08-13 17:52:33,2023-08-13 18:00:07,645 Summer St,Seaport Square - Seaport Blvd at Northern Ave,42.341781,-71.03987,42.351482,-71.044361,casual
+docked_bike,2023-08-29 08:56:38,2023-08-29 09:21:56,Alewife MBTA at Steel Place,Harvard Kennedy School at Bennett St / Eliot St,42.395588,-71.142606,42.372217,-71.121881,member
+docked_bike,2023-08-29 19:07:14,2023-08-29 19:16:07,Purchase St at Pearl St,Nashua Street at Red Auerbach Way,42.354659,-71.053181,42.365673,-71.064263,member
+docked_bike,2023-08-22 16:53:29,2023-08-22 17:36:28,Purchase St at Pearl St,Nashua Street at Red Auerbach Way,42.354659,-71.053181,42.365673,-71.064263,member
+docked_bike,2023-08-11 13:41:37,2023-08-11 14:21:51,Medford Sq - Riverside Ave at River St,Wasgott Playground,42.417724,-71.108102,42.40933,-71.063819,casual
+docked_bike,2023-08-22 07:39:47,2023-08-22 08:02:23,NCAAA - Walnut Ave at Crawford St,Back Bay T Stop - Dartmouth St at Stuart St,42.316902,-71.091946,42.348074,-71.07657,member
+docked_bike,2023-08-14 07:13:25,2023-08-14 07:37:22,NCAAA - Walnut Ave at Crawford St,Back Bay T Stop - Dartmouth St at Stuart St,42.316902,-71.091946,42.348074,-71.07657,member
+docked_bike,2023-08-05 14:54:39,2023-08-05 15:08:58,NCAAA - Walnut Ave at Crawford St,Forsyth St at Huntington Ave,42.316902,-71.091946,42.339202,-71.090511,member
+docked_bike,2023-08-28 16:30:16,2023-08-28 16:35:17,Purchase St at Pearl St,Congress St at Northern Ave,42.354659,-71.053181,42.3481,-71.03764,member
+docked_bike,2023-08-16 08:48:02,2023-08-16 09:11:41,NCAAA - Walnut Ave at Crawford St,Clarendon St at Newbury St,42.316902,-71.091946,42.351597,-71.075617,casual
+docked_bike,2023-08-09 19:59:44,2023-08-09 20:24:45,NCAAA - Walnut Ave at Crawford St,Chinatown T Stop,42.316902,-71.091946,42.352409,-71.062679,member
+docked_bike,2023-08-01 18:28:54,2023-08-01 18:54:34,Maverick St at Massport Path,Orient Heights T Stop - Bennington St at Saratoga St,42.367741,-71.03336,42.386781,-71.006098,casual
+docked_bike,2023-08-19 20:40:43,2023-08-19 21:10:45,Tappan St at Brookline Hills MBTA,359 Broadway - Broadway at Fayette Street,42.33137,-71.126884,42.370803,-71.104412,casual
+docked_bike,2023-08-12 18:23:43,2023-08-12 18:28:59,Ross Playground,555 Metropolitan Ave,42.264567,-71.114552,42.2681,-71.11924,casual
+docked_bike,2023-08-13 09:02:53,2023-08-13 09:50:04,Curtis Hall - South St at Centre St,Massachusetts Ave at Columbus Ave,42.309054,-71.11543,42.340814,-71.08162,casual
+docked_bike,2023-08-09 12:27:26,2023-08-09 12:31:44,Tremont St at West St,Harrison Ave at Bennet St,42.354979,-71.063348,42.349426,-71.0621,member
+docked_bike,2023-08-10 10:07:48,2023-08-10 10:21:20,Washington St at Lenox St,Harrison Ave at Bennet St,42.335099,-71.079038,42.349426,-71.0621,member
+docked_bike,2023-08-18 13:05:22,2023-08-18 13:25:36,Washington St at Lenox St,Cambridge Crossing at North First Street,42.335099,-71.079038,42.371141,-71.076198,member
+docked_bike,2023-08-17 08:46:47,2023-08-17 09:10:07,Washington St at Lenox St,Cambridge Crossing at North First Street,42.335099,-71.079038,42.371141,-71.076198,member
+docked_bike,2023-08-16 09:06:22,2023-08-16 09:27:13,Washington St at Lenox St,Cambridge Crossing at North First Street,42.335099,-71.079038,42.371141,-71.076198,member
+docked_bike,2023-08-22 09:04:10,2023-08-22 09:27:14,Washington St at Lenox St,Cambridge Crossing at North First Street,42.335099,-71.079038,42.371141,-71.076198,member
+docked_bike,2023-08-24 15:11:05,2023-08-24 15:42:00,Seaport Square - Seaport Blvd at Northern Ave,Columbia Rd at Tierney Community Center,42.351482,-71.044361,42.330231,-71.050601,member
+docked_bike,2023-08-05 13:18:55,2023-08-05 15:03:37,Seaport Square - Seaport Blvd at Northern Ave,Murphy Skating Rink - 1880 Day Blvd,42.351482,-71.044361,42.336448,-71.023739,casual
+docked_bike,2023-08-05 13:18:48,2023-08-05 15:03:40,Seaport Square - Seaport Blvd at Northern Ave,Murphy Skating Rink - 1880 Day Blvd,42.351482,-71.044361,42.336448,-71.023739,casual
+docked_bike,2023-08-17 11:46:53,2023-08-17 11:53:44,Shawmut Ave at Oak St W,Washington St at Waltham St,42.348545,-71.065592,42.341575,-71.068904,member
+docked_bike,2023-08-31 21:10:48,2023-08-31 21:44:56,Seaport Square - Seaport Blvd at Northern Ave,Columbia Rd at Tierney Community Center,42.351482,-71.044361,42.330231,-71.050601,member
+docked_bike,2023-08-10 11:32:38,2023-08-10 11:40:49,Ames St at Main St,Cambridge Crossing at North First Street,42.3625,-71.08822,42.371141,-71.076198,member
+docked_bike,2023-08-27 18:46:51,2023-08-27 19:13:39,Ames St at Main St,Cambridge Crossing at North First Street,42.3625,-71.08822,42.371141,-71.076198,casual
+docked_bike,2023-08-24 13:23:54,2023-08-24 13:49:28,Soldiers Field Park - 111 Western Ave,Prudential Center - 101 Huntington Ave,42.364263,-71.118276,42.34652,-71.080658,casual
+docked_bike,2023-08-09 23:10:16,2023-08-09 23:17:01,Nashua Street at Red Auerbach Way,Cambridge Crossing at North First Street,42.365673,-71.064263,42.371141,-71.076198,casual
+docked_bike,2023-08-11 13:35:15,2023-08-11 13:46:17,Nashua Street at Red Auerbach Way,Cambridge Crossing at North First Street,42.365673,-71.064263,42.371141,-71.076198,member
+docked_bike,2023-08-11 08:28:26,2023-08-11 08:48:14,Ryan Playground - Dorchester Ave at Harbor View St,Prudential Center - 101 Huntington Ave,42.317642,-71.056664,42.34652,-71.080658,casual
+docked_bike,2023-08-16 09:11:29,2023-08-16 09:32:32,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Harrison Ave at Bennet St,42.326599,-71.066498,42.349426,-71.0621,member

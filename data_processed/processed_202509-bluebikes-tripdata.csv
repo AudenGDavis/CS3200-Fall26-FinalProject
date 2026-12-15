@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+electric_bike,2025-09-20 09:32:51.460,2025-09-20 09:35:02.699,Everett Square (Broadway at Norwood St),Swan St. Park,42.407381,-71.055356,42.412504507772105,-71.05842225271772,member
+classic_bike,2025-09-17 11:20:09.980,2025-09-17 11:41:39.436,Commonwealth Ave at Agganis Way,Nubian Square - Bolling Building,42.35169201885973,-71.11903488636017,42.329842993518085,-71.08386572459494,member
+classic_bike,2025-09-17 07:37:55.648,2025-09-17 07:42:40.162,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,Nubian Square - Bolling Building,42.325333,-71.075354,42.329842993518085,-71.08386572459494,member
+classic_bike,2025-09-19 11:30:08.688,2025-09-19 11:51:49.018,Commonwealth Ave at Agganis Way,Nubian Square - Bolling Building,42.35169201885973,-71.11903488636017,42.329842993518085,-71.08386572459494,member
+electric_bike,2025-09-08 20:02:28.834,2025-09-08 20:25:48.120,Ryan Playground - Dorchester Ave at Harbor View St,Ryan Playground - Dorchester Ave at Harbor View St,42.317778707,-71.05670321,42.317642,-71.056664,member
+classic_bike,2025-09-24 08:12:40.647,2025-09-24 08:27:50.947,Soldiers Field Park - 111 Western Ave,MIT Carleton St at Amherst St,42.364263440638524,-71.1182756971175,42.36054174140606,-71.08669817447662,member
+classic_bike,2025-09-22 08:06:31.403,2025-09-22 08:21:44.178,Soldiers Field Park - 111 Western Ave,MIT Carleton St at Amherst St,42.364263440638524,-71.1182756971175,42.36054174140606,-71.08669817447662,member
+classic_bike,2025-09-17 08:07:28.318,2025-09-17 08:21:10.064,Soldiers Field Park - 111 Western Ave,MIT Carleton St at Amherst St,42.364263440638524,-71.1182756971175,42.36054174140606,-71.08669817447662,member
+classic_bike,2025-09-26 19:49:44.810,2025-09-26 20:10:01.990,Soldiers Field Park - 111 Western Ave,MIT Carleton St at Amherst St,42.364263440638524,-71.1182756971175,42.36054174140606,-71.08669817447662,member
+classic_bike,2025-09-04 07:40:28.218,2025-09-04 07:55:52.882,Soldiers Field Park - 111 Western Ave,MIT Carleton St at Amherst St,42.364263440638524,-71.1182756971175,42.36054174140606,-71.08669817447662,member
+classic_bike,2025-09-06 16:49:09.084,2025-09-06 16:57:25.892,Commonwealth Ave at Agganis Way,JFK Crossing at Harvard St. / Thorndike St.,42.35169201885973,-71.11903488636017,42.346551241753566,-71.1283321143128,member
+classic_bike,2025-09-22 19:20:01.690,2025-09-22 19:31:17.552,Commonwealth Ave at Agganis Way,Landmark Center - Brookline Ave at Park Dr,42.35169201885973,-71.11903488636017,42.343690557197476,-71.10235286881107,member
+classic_bike,2025-09-04 22:12:53.204,2025-09-04 22:36:10.002,Cross St at Hanover St,Kendall T,42.362811,-71.056067,42.362427842912396,-71.08495473861694,casual
+classic_bike,2025-09-05 20:23:06.579,2025-09-05 20:42:39.932,Cross St at Hanover St,Kendall T,42.362811,-71.056067,42.362427842912396,-71.08495473861694,member
+classic_bike,2025-09-25 20:26:58.376,2025-09-25 20:40:21.660,Nashua Street at Red Auerbach Way,Harrison Ave at Bennet St,42.365673,-71.064263,42.34942609892521,-71.06209959843909,member
+classic_bike,2025-09-21 22:59:32.731,2025-09-22 00:25:30.423,Beacon St at Charles St,Wentworth Institute of Technology - Huntington Ave at Vancouver St,42.356052,-71.069849,42.33758601097239,-71.09627097845076,casual
+classic_bike,2025-09-06 15:27:13.044,2025-09-06 15:40:31.447,Tremont St at W. Dedham St,South Station - 700 Atlantic Ave,42.34254913737952,-71.07421449387857,42.352175,-71.055547,member
+classic_bike,2025-09-27 08:38:43.982,2025-09-27 08:50:41.168,South Boston Library - 646 E Broadway,South Station - 700 Atlantic Ave,42.335741,-71.03877,42.352175,-71.055547,member
+electric_bike,2025-09-10 22:03:33.653,2025-09-10 22:13:56.814,Ryan Playground - Dorchester Ave at Harbor View St,Tremont St at Northampton St,42.317642,-71.056664,42.338431795290944,-71.08169049924982,member
+classic_bike,2025-09-27 00:49:34.314,2025-09-27 00:59:19.991,Elm St at White St,Beacon St at Washington / Kirkland,42.38952436305763,-71.11694140364307,42.37875351212593,-71.10707223415375,member
+classic_bike,2025-09-11 09:54:31.564,2025-09-11 10:01:05.104,Cross St at Hanover St,Purchase St at Pearl St,42.362811,-71.056067,42.354659,-71.053181,member
+classic_bike,2025-09-22 10:11:10.096,2025-09-22 10:52:11.922,Somerville City Hall,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,42.386844,-71.09812,42.326599,-71.066498,member
+electric_bike,2025-09-12 17:13:22.364,2025-09-12 17:25:43.001,Forsyth St at Huntington Ave,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,42.340161443,-71.090821266,42.326599,-71.066498,member
+electric_bike,2025-09-04 12:43:29.476,2025-09-04 12:56:09.232,Forsyth St at Huntington Ave,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,42.340171814,-71.090754867,42.326599,-71.066498,member
+electric_bike,2025-09-18 08:42:18.092,2025-09-18 08:51:07.674,Commonwealth Ave at Agganis Way,University Park,42.35169201885973,-71.11903488636017,42.36264779118595,-71.10006093978882,member
+classic_bike,2025-09-01 15:44:53.205,2025-09-01 16:10:04.579,Cross St at Stillman St,Warren St at Chelsea St,42.36370786,-71.05749336,42.371848,-71.060292,casual
+classic_bike,2025-09-02 21:04:28.383,2025-09-02 21:12:43.736,Commonwealth Ave at Agganis Way,Deerfield St at Commonwealth Ave,42.35169201885973,-71.11903488636017,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-09-02 11:32:30.303,2025-09-02 11:50:07.413,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.325333,-71.075354,42.3436658245146,-71.08582377433777,member
+classic_bike,2025-09-15 11:03:54.610,2025-09-15 11:13:00.894,Commonwealth Ave at Agganis Way,Deerfield St at Commonwealth Ave,42.35169201885973,-71.11903488636017,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-09-05 12:04:26.008,2025-09-05 12:16:52.585,Commonwealth Ave at Agganis Way,Deerfield St at Commonwealth Ave,42.35169201885973,-71.11903488636017,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-09-23 17:38:06.240,2025-09-23 17:52:09.855,Commonwealth Ave at Agganis Way,Deerfield St at Commonwealth Ave,42.35169201885973,-71.11903488636017,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-09-24 10:58:24.901,2025-09-24 11:08:10.321,Commonwealth Ave at Agganis Way,Deerfield St at Commonwealth Ave,42.35169201885973,-71.11903488636017,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-09-24 16:08:09.712,2025-09-24 16:15:43.721,Commonwealth Ave at Agganis Way,Deerfield St at Commonwealth Ave,42.35169201885973,-71.11903488636017,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-09-01 11:29:27.171,2025-09-01 11:38:45.897,Commonwealth Ave at Agganis Way,Deerfield St at Commonwealth Ave,42.35169201885973,-71.11903488636017,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-09-29 08:28:30.934,2025-09-29 08:43:56.446,Medford St at Charlestown BCYF,Blossom St at Charles St,42.380429474494896,-71.06055721676967,42.36254,-71.067059,member
+electric_bike,2025-09-22 07:44:51.727,2025-09-22 07:56:57.963,Medford St at Charlestown BCYF,Blossom St at Charles St,42.380512953,-71.060682416,42.36254,-71.067059,member
+classic_bike,2025-09-22 22:46:40.945,2025-09-22 22:50:29.615,Cross St at Hanover St,Cambridge St at Joy St,42.362811,-71.056067,42.36125721646537,-71.06528744101524,member
+classic_bike,2025-09-24 21:11:58.828,2025-09-24 21:22:13.617,Commonwealth Ave at Agganis Way,B.U. Central T Stop - 725 Commonwealth Ave,42.35169201885973,-71.11903488636017,42.350406,-71.108279,member
+electric_bike,2025-09-03 12:28:14.312,2025-09-03 12:29:57.555,Elm St at White St,Wilson Square,42.389447093,-71.116871834,42.38567578752914,-71.11412136298895,member
+classic_bike,2025-09-18 22:07:39.216,2025-09-18 22:29:48.687,Beacon St at Charles St,Longwood Ave at Binney St,42.356052,-71.069849,42.338629,-71.1065,member
+electric_bike,2025-09-17 17:07:07.163,2025-09-17 17:19:58.802,Forest Hills,American Legion Hwy at Cummins Hwy,42.300923,-71.114249,42.278811581565975,-71.11687703062671,casual
+classic_bike,2025-09-05 17:01:17.093,2025-09-05 17:25:37.394,Cross St at Hanover St,Seaport Square - Seaport Blvd at Northern Ave,42.362811,-71.056067,42.35148193460858,-71.04436084628105,casual
+electric_bike,2025-09-15 17:47:06.432,2025-09-15 17:56:44.275,Park Plaza at Charles St S.,Canal St at Causeway St,42.35177052,-71.067907214,42.365188,-71.060788,member
+classic_bike,2025-09-11 21:44:42.713,2025-09-11 21:47:00.625,Kenmore Square - 660 Beacon St,Commonwealth Ave at Granby St,42.34922,-71.095751,42.349856,-71.103825,member
+classic_bike,2025-09-06 16:05:13.739,2025-09-06 16:08:46.931,Kenmore Square - 660 Beacon St,Commonwealth Ave at Granby St,42.34922,-71.095751,42.349856,-71.103825,member
+electric_bike,2025-09-28 13:41:38.055,2025-09-28 13:53:42.911,Commonwealth Ave at Agganis Way,St. Alphonsus St at Tremont St,42.351728439,-71.119007945,42.33329254719182,-71.10124647617339,member
+classic_bike,2025-09-02 19:13:36.874,2025-09-02 19:15:45.144,Green Street T Stop - Green St at Amory St,Williams St at Washington St,42.310579,-71.107341,42.306539,-71.107669,member
+electric_bike,2025-09-07 13:11:53.751,2025-09-07 13:13:54.563,Green Street T Stop - Green St at Amory St,Williams St at Washington St,42.310579,-71.107341,42.306539,-71.107669,member
+classic_bike,2025-09-22 17:33:02.107,2025-09-22 17:55:42.272,Hancock St at Pleasant St,Seaport Blvd at Sleeper St,42.30981924861789,-71.06019938382815,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-09-13 16:06:18.557,2025-09-13 16:30:16.911,Main St at Thompson Sq,Central Square at Mass Ave / Essex St,42.374878467440965,-71.06383498767171,42.36507,-71.1031,member
+electric_bike,2025-09-08 12:51:51.518,2025-09-08 13:10:04.728,191 Beacon St,Copley Square - Dartmouth St at Boylston St,42.380377889,-71.108870625,42.34992828230057,-71.07739206866427,member
+electric_bike,2025-09-04 12:13:23.277,2025-09-04 12:19:06.185,Washington St at Melnea Cass Blvd,South End Library - Tremont St at W Newton St,42.332817,-71.081198,42.341332,-71.076847,member
+classic_bike,2025-09-04 13:27:16.723,2025-09-04 13:35:54.968,Nashua Street at Red Auerbach Way,Lewis Wharf at Atlantic Ave,42.365673,-71.064263,42.363871,-71.050877,member
+electric_bike,2025-09-17 22:00:20.531,2025-09-17 22:02:08.888,Cross St at Hanover St,Valenti Way at Haverhill St,42.362811,-71.056067,42.36473898691789,-71.05934903025626,member
+electric_bike,2025-09-04 17:30:04.556,2025-09-04 17:34:41.123,Elm St at White St,Ball Sq,42.38952436305763,-71.11694140364307,42.39936816059618,-71.11111521723615,member
+classic_bike,2025-09-19 16:41:06.544,2025-09-19 17:11:50.491,Park Plaza at Charles St S.,Washington St at Rutland St,42.351828068920675,-71.06781138111728,42.338514601785995,-71.07404083013535,casual
+classic_bike,2025-09-02 08:28:59.311,2025-09-02 08:32:32.852,Elm St at White St,Community Path at Cedar Street,42.38952436305763,-71.11694140364307,42.39407223665884,-71.11133694648743,member
+classic_bike,2025-09-17 19:06:17.015,2025-09-17 19:13:30.970,Cross St at Hanover St,Mugar Way at Beacon St,42.362811,-71.056067,42.355536284897084,-71.07286870479584,member
+classic_bike,2025-09-15 19:06:50.852,2025-09-15 19:14:27.531,Cross St at Hanover St,Mugar Way at Beacon St,42.362811,-71.056067,42.355536284897084,-71.07286870479584,member
+electric_bike,2025-09-25 17:47:24.696,2025-09-25 18:05:08.297,Parker St at Huntington Ave,NCAAA - Walnut Ave at Crawford St,42.3384884941905,-71.09261138044758,42.316902,-71.091946,member
+electric_bike,2025-09-03 19:11:37.374,2025-09-03 19:29:50.378,Burlington Ave at Brookline Ave,Uphams Corner,42.345775008,-71.10082376,42.31727474327453,-71.06537003967787,member
+classic_bike,2025-09-30 17:46:52.057,2025-09-30 18:04:47.444,Cross St at Hanover St,Kenmore Square - 660 Beacon St,42.362811,-71.056067,42.34922,-71.095751,member
+classic_bike,2025-09-09 17:20:20.122,2025-09-09 17:33:33.694,Beacon St at Charles St,Burlington Ave at Brookline Ave,42.356052,-71.069849,42.345733,-71.100694,member
+classic_bike,2025-09-19 17:10:34.062,2025-09-19 17:16:11.068,Kierstead Park ,Malden High School,42.4293383849641,-71.05191290060668,42.426537658440544,-71.06393694877625,casual
+electric_bike,2025-09-20 09:24:42.584,2025-09-20 09:34:40.160,Chelsea Square,Broadway at Lynde St,42.390226711033826,-71.03857017704286,42.39648358247693,-71.06546759905541,member
+classic_bike,2025-09-12 09:39:53.195,2025-09-12 09:51:13.749,Somerville City Hall Annex,Conway Park - Somerville Avenue,42.39189811591863,-71.09745375830244,42.383638948222654,-71.10853672027588,member
+classic_bike,2025-09-12 10:28:12.944,2025-09-12 10:40:25.957,Burlington Ave at Brookline Ave,Boylston St at Massachusetts Ave,42.345733,-71.100694,42.34740620525209,-71.08678414955648,casual
+classic_bike,2025-09-21 02:36:22.372,2025-09-21 02:42:26.991,B.U. Central - 725 Comm. Ave.,Beacon St at Massachusetts Ave,42.350406,-71.108279,42.35082680669095,-71.0898108780384,member
+classic_bike,2025-09-13 13:58:16.845,2025-09-13 14:23:13.673,Beacon St at Charles St,Beacon St at Massachusetts Ave,42.356052,-71.069849,42.35082680669095,-71.0898108780384,member
+classic_bike,2025-09-19 18:55:24.907,2025-09-19 19:10:11.315,Somerville City Hall Annex,Mass Ave/Lafayette Square,42.39189811591863,-71.09745375830244,42.36356498989399,-71.10044184048091,member
+electric_bike,2025-09-04 17:25:16.912,2025-09-04 17:36:34.144,Kenmore Square - 660 Beacon St,Huntington Ave at Colburn St,42.34922,-71.095751,42.33268137,-71.11083321,member
+electric_bike,2025-09-03 18:38:43.670,2025-09-03 18:41:28.346,Somerville City Hall Annex,Gilman Square T at Medford St,42.39189811591863,-71.09745375830244,42.3867355,-71.0946444,member
+electric_bike,2025-09-08 17:40:36.005,2025-09-08 17:50:50.548,Maverick St at Massport Path,Orient Heights T Stop - Bennington St at Saratoga St,42.367751837,-71.033373117,42.386781,-71.006098,member
+classic_bike,2025-09-11 18:25:32.764,2025-09-11 18:54:38.820,Lesley University,Boston City Hall - 28 State St,42.38674802045056,-71.11901879310608,42.35892,-71.057629,member
+classic_bike,2025-09-25 08:03:13.988,2025-09-25 08:29:55.779,Bowdoin St at Quincy St,Boston City Hall - 28 State St,42.30785224238503,-71.06512248516083,42.35892,-71.057629,member
+electric_bike,2025-09-16 18:06:26.980,2025-09-16 18:14:11.356,Congress St at Boston City Hall,EF - North Point Park,42.360568881,-71.057557344,42.369885,-71.069957,member
+electric_bike,2025-09-26 09:04:11.608,2025-09-26 09:10:58.118,Cross St at Hanover St,Hayes Square - Vine St at Moulton St,42.362833142,-71.056038618,42.377022,-71.056605,member
+electric_bike,2025-09-17 08:33:39.655,2025-09-17 08:56:47.803,Western Ave at Everett St,Boylston St at Arlington St,42.363168,-71.134719,42.352095,-71.07022,member
+classic_bike,2025-09-09 08:26:06.268,2025-09-09 08:57:44.863,Western Ave at Everett St,Boylston St at Arlington St,42.363168,-71.134719,42.352095,-71.07022,member
+classic_bike,2025-09-02 07:08:16.776,2025-09-02 07:14:48.200,Western Ave at Everett St,Harvard University River Houses at DeWolfe St / Cowperthwaite St,42.363168,-71.134719,42.369239074859216,-71.11687034368515,member
+classic_bike,2025-09-23 06:19:06.872,2025-09-23 06:37:43.409,Perry Park,Massachusetts Ave at Boylston St.,42.37927324600841,-71.10341902831351,42.34752,-71.088012,member
+classic_bike,2025-09-29 13:24:21.208,2025-09-29 13:26:49.269,Beacon St at Massachusetts Ave,Massachusetts Ave at Boylston St.,42.35082680669095,-71.0898108780384,42.34752,-71.088012,member
+electric_bike,2025-09-17 07:48:53.165,2025-09-17 08:14:03.170,Somerville City Hall Annex,State Street at Channel Center,42.39189811591863,-71.09745375830244,42.344137,-71.052608,member
+electric_bike,2025-09-02 23:55:33.805,2025-09-02 23:59:44.062,Main St at Devens St,Rutherford Ave at Main St,42.37401575,-71.06331387,42.38385,-71.073114,member
+electric_bike,2025-09-01 16:02:38.720,2025-09-01 16:06:53.485,Main St at Devens St,Rutherford Ave at Main St,42.374062896,-71.063374162,42.38385,-71.073114,member
+classic_bike,2025-09-01 22:28:54.197,2025-09-01 22:38:56.154,Nubian Square - Bolling Building,Nubian Square - Bolling Building,42.329842993518085,-71.08386572459494,42.329842993518085,-71.08386572459494,member
+classic_bike,2025-09-28 16:53:06.232,2025-09-28 16:58:42.471,Herter Park,Herter Park,42.365723613644,-71.13539289,42.365723613644,-71.13539289,member
+classic_bike,2025-09-14 12:37:36.103,2025-09-14 13:34:12.999,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Herter Park,42.366426,-71.105495,42.365723613644,-71.13539289,member
+classic_bike,2025-09-12 10:31:38.012,2025-09-12 11:10:45.982,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,42.366426,-71.105495,member
+electric_bike,2025-09-03 08:51:31.253,2025-09-03 08:53:50.842,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366456032,-71.105650306,42.366426,-71.105495,member
+classic_bike,2025-09-14 18:00:05.153,2025-09-14 18:33:47.886,Herter Park,Herter Park,42.365723613644,-71.13539289,42.365723613644,-71.13539289,casual
+classic_bike,2025-09-02 16:44:05.501,2025-09-02 17:12:16.649,Tremont St at W. Dedham St,Herter Park,42.34254913737952,-71.07421449387857,42.365723613644,-71.13539289,casual
+classic_bike,2025-09-15 19:06:57.102,2025-09-15 19:33:49.200,Park Plaza at Charles St S.,Green Street T Stop - Green St at Amory St,42.351828068920675,-71.06781138111728,42.310579,-71.107341,casual
+electric_bike,2025-09-11 18:09:34.538,2025-09-11 18:56:40.530,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,Nubian Square - Bolling Building,42.380286455,-71.125094771,42.329842993518085,-71.08386572459494,member
+classic_bike,2025-09-13 09:01:13.232,2025-09-13 09:08:40.946,Charles Circle - Charles St at Cambridge St,Boston Public Market - Surface Rd at Sudbury St,42.36079296858265,-71.07118962337152,42.362561,-71.057489,member
+electric_bike,2025-09-03 09:20:48.702,2025-09-03 09:39:45.235,Ball Sq,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.399357796,-71.1111449,42.366426,-71.105495,member
+classic_bike,2025-09-20 18:17:26.998,2025-09-20 18:39:59.605,Cambridge Main Library at Broadway / Trowbridge St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.373379,-71.111075,42.366426,-71.105495,casual
+classic_bike,2025-09-04 16:40:08.312,2025-09-04 16:54:17.678,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Green Street T Stop - Green St at Amory St,42.331184,-71.095171,42.310579,-71.107341,member
+classic_bike,2025-09-09 20:54:24.650,2025-09-09 20:58:03.040,Washington St at Melnea Cass Blvd,Nubian Square - Bolling Building,42.332817,-71.081198,42.329842993518085,-71.08386572459494,member

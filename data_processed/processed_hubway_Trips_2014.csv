@@ -1,0 +1,100 @@
+start_time,end_time,start_station,end_station,bike_id,member_status,zip_code,gender
+6/30/2014 20:06,6/30/2014 20:14,359 Broadway - Broadway at Fayette Street,Inman Square at Vellucci Plaza / Hampshire St,B00082,Member,2139,male
+6/30/2014 19:33,6/30/2014 19:37,359 Broadway - Broadway at Fayette Street,Inman Square at Vellucci Plaza / Hampshire St,T01407,Member,2143,female
+6/30/2014 16:23,6/30/2014 16:48,359 Broadway - Broadway at Fayette Street,TD Garden - Causeway at Portal Park #1,B00528,Member,1938,male
+6/30/2014 15:45,6/30/2014 16:03,359 Broadway - Broadway at Fayette Street,Lechmere Station at Cambridge St / First St,T01182,Member,2139,female
+6/30/2014 23:56,7/1/2014 0:10,Congress / Sleeper,Rowes Wharf - Atlantic Ave,B00239,Casual,,
+6/30/2014 23:55,7/1/2014 0:10,Congress / Sleeper,Rowes Wharf - Atlantic Ave,B00420,Casual,,
+6/30/2014 23:54,7/1/2014 0:05,Harvard Square at Brattle St / Eliot St,Harvard Real Estate - Brighton Mills - 370 Western Ave,T01431,Member,2134,male
+6/30/2014 23:53,6/30/2014 23:59,Faneuil Hall - Union St. at North St.,Rowes Wharf - Atlantic Ave,B01528,Casual,,
+6/30/2014 23:52,6/30/2014 23:56,Davis Square,Powder House Circle - Nathan Tufts Park,T01058,Member,2134,male
+6/30/2014 23:51,6/30/2014 23:57,Aquarium Station - 200 Atlantic Ave.,Tremont St / West St,T01176,Member,2140,male
+6/30/2014 23:49,6/30/2014 23:52,Beacon St / Mass Ave,Kenmore Sq / Comm Ave,T01315,Member,2142,male
+6/30/2014 23:49,7/1/2014 0:31,Teele Square at 239 Holland St,Teele Square at 239 Holland St,T01254,Member,2144,male
+6/30/2014 23:49,6/30/2014 23:56,Back Bay / South End Station,Newbury St / Hereford St,A07817,Member,2115,male
+6/30/2014 23:50,7/1/2014 0:08,Agganis Arena - 925 Comm Ave.,Central Square at Mass Ave / Essex St,T01355,Casual,,
+6/30/2014 23:50,7/1/2014 0:07,Agganis Arena - 925 Comm Ave.,Central Square at Mass Ave / Essex St,T01392,Casual,,
+6/30/2014 23:47,6/30/2014 23:52,Cambridge St. at Joy St.,TD Garden - Causeway at Portal Park #2,B00250,Casual,,
+6/30/2014 23:47,6/30/2014 23:50,MIT at Mass Ave / Amherst St,Lafayette Square at Mass Ave / Main St / Columbia St,B00467,Member,2142,male
+6/30/2014 23:47,6/30/2014 23:52,Conway Park - Somerville Avenue,Porter Square Station,B00039,Member,2144,male
+6/30/2014 23:47,6/30/2014 23:51,Cambridge St. at Joy St.,TD Garden - Causeway at Portal Park #2,B00543,Casual,,
+6/30/2014 23:46,6/30/2014 23:51,Tremont St / W Newton St,Stuart St. at Charles St.,B01807,Member,2118,male
+6/30/2014 23:47,6/30/2014 23:52,Cambridge St. at Joy St.,TD Garden - Causeway at Portal Park #2,B00554,Casual,,
+6/30/2014 23:47,6/30/2014 23:59,Faneuil Hall - Union St. at North St.,Rowes Wharf - Atlantic Ave,B01803,Casual,,
+6/30/2014 23:46,7/1/2014 0:09,Boylston St / Washington St,Beacon St / Mass Ave,B00115,Casual,,
+6/30/2014 23:43,6/30/2014 23:54,Harvard Square at Brattle St / Eliot St,Harvard Real Estate - Brighton Mills - 370 Western Ave,B00421,Member,2135,female
+6/30/2014 23:44,7/1/2014 0:09,Boylston St / Washington St,Beacon St / Mass Ave,B00267,Casual,,
+6/30/2014 23:40,6/30/2014 23:48,South Station - 700 Atlantic Ave.,Congress / Sleeper,B00239,Casual,,
+6/30/2014 23:39,6/30/2014 23:55,Lafayette Square at Mass Ave / Main St / Columbia St,Wilson Square,B00558,Member,2143,female
+6/30/2014 23:38,6/30/2014 23:45,Ames St at Main St,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,B01473,Member,2139,male
+6/30/2014 23:36,6/30/2014 23:45,Longwood Ave/Riverway,Christian Science Plaza,T01105,Member,2115,male
+6/30/2014 23:36,6/30/2014 23:53,TD Garden - Causeway at Portal Park #1,Inman Square at Vellucci Plaza / Hampshire St,T01146,Casual,,
+6/30/2014 23:34,6/30/2014 23:40,Longwood Ave / Binney St,Brookline Village - Station Street @ MBTA,B00359,Member,2445,male
+6/30/2014 23:34,6/30/2014 23:45,Inman Square at Vellucci Plaza / Hampshire St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,T01407,Member,2138,male
+6/30/2014 23:34,6/30/2014 23:47,Ames St at Main St,Back Bay / South End Station,A07817,Member,2116,male
+6/30/2014 23:32,6/30/2014 23:39,Boylston / Mass Ave,Yawkey Way at Boylston St.,B00288,Member,2215,male
+6/30/2014 23:32,6/30/2014 23:40,Back Bay / South End Station,Washington St. at Lenox St.,B00110,Member,2090,male
+6/30/2014 23:29,6/30/2014 23:38,Beacon St / Mass Ave,The Esplanade - Beacon St. at Arlington St.,T01061,Casual,,
+6/30/2014 23:29,6/30/2014 23:38,Beacon St / Mass Ave,The Esplanade - Beacon St. at Arlington St.,T01436,Member,2116,male
+6/30/2014 23:29,6/30/2014 23:47,BIDMC - Brookline at Burlington St,Agganis Arena - 925 Comm Ave.,T01355,Casual,,
+6/30/2014 23:28,6/30/2014 23:33,MIT at Mass Ave / Amherst St,Central Square at Mass Ave / Essex St,B00149,Casual,,
+6/30/2014 23:29,6/30/2014 23:47,BIDMC - Brookline at Burlington St,Agganis Arena - 925 Comm Ave.,T01392,Casual,,
+6/30/2014 23:27,6/30/2014 23:44,TD Garden - Causeway at Portal Park #2,Tremont St. at Berkeley St.,B00068,Member,2116,male
+6/30/2014 23:25,6/30/2014 23:47,One Kendall Square at Hampshire St / Portland St,Powder House Circle - Nathan Tufts Park,B00502,Member,2155,male
+6/30/2014 23:26,6/30/2014 23:38,Chinatown Gate Plaza - Surface Rd. at Beach St.,South Station - 700 Atlantic Ave.,B00239,Casual,,
+6/30/2014 23:24,6/30/2014 23:32,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Cambridge St - at Columbia St / Webster Ave,B00155,Member,2141,male
+6/30/2014 23:24,6/30/2014 23:44,BIDMC - Brookline at Burlington St,Cambridge St. at Joy St.,B00543,Casual,,
+6/30/2014 23:24,6/30/2014 23:44,BIDMC - Brookline at Burlington St,Cambridge St. at Joy St.,B00554,Casual,,
+6/30/2014 23:24,6/30/2014 23:44,BIDMC - Brookline at Burlington St,Cambridge St. at Joy St.,B00250,Casual,,
+6/30/2014 23:22,6/30/2014 23:26,Boylston at Fairfield,Beacon St / Mass Ave,T01061,Member,2114,male
+6/30/2014 23:24,6/30/2014 23:28,Stuart St. at Charles St.,Boylston St / Washington St,B00504,Casual,,
+6/30/2014 23:21,6/30/2014 23:38,MIT at Mass Ave / Amherst St,B.U. Central - 725 Comm. Ave.,B01557,Casual,,
+6/30/2014 23:21,6/30/2014 23:39,MIT at Mass Ave / Amherst St,B.U. Central - 725 Comm. Ave.,A07816,Casual,,
+6/30/2014 23:20,6/30/2014 23:28,Harvard Square at Brattle St / Eliot St,Beacon St at Washington / Kirkland,T01365,Member,2143,male
+6/30/2014 23:20,6/30/2014 23:24,Harvard Square at Brattle St / Eliot St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,B00049,Member,2138,male
+6/30/2014 23:19,6/30/2014 23:32,Stuart St. at Charles St.,Boylston St / Washington St,B00115,Casual,,
+6/30/2014 23:18,6/30/2014 23:29,Magoun Square at Trum Field,Linear Park - Mass. Ave. at Cameron Ave. ,T01402,Member,2140,male
+6/30/2014 23:19,6/30/2014 23:40,TD Garden - Causeway at Portal Park #1,Back Bay / South End Station,B00528,Casual,,
+6/30/2014 23:18,6/30/2014 23:34,Beacon St / Mass Ave,Charlestown - Main St at Austin St,T01126,Member,2129,female
+6/30/2014 23:19,6/30/2014 23:39,TD Garden - Causeway at Portal Park #1,Back Bay / South End Station,B00051,Casual,,
+6/30/2014 23:18,6/30/2014 23:29,Boylston / Mass Ave,Beacon St / Mass Ave,B00332,Member,2115,male
+6/30/2014 23:21,6/30/2014 23:31,Stuart St. at Charles St.,Boylston St / Washington St,B00267,Casual,,
+6/30/2014 23:17,6/30/2014 23:30,TD Garden - Causeway at Portal Park #1,Binney St / Sixth St,B00303,Member,2141,male
+6/30/2014 23:17,6/30/2014 23:31,Boylston St. at Arlington St.,Charlestown - Main St at Austin St,B00450,Member,2129,male
+6/30/2014 23:17,6/30/2014 23:30,TD Garden - Causeway at Portal Park #1,Binney St / Sixth St,T01077,Member,2141,female
+6/30/2014 23:15,6/30/2014 23:31,Tremont St / West St,Boylston / Mass Ave,B00268,Casual,,
+6/30/2014 23:15,6/30/2014 23:31,Tremont St / West St,Boylston / Mass Ave,B00288,Casual,,
+6/30/2014 23:14,6/30/2014 23:27,Central Square at Mass Ave / Essex St,Somerville Hospital at Highland Ave / Crocker St,T01323,Member,2143,male
+6/30/2014 23:14,6/30/2014 23:31,Roxbury Crossing Station,The Esplanade - Beacon St. at Arlington St.,B01552,Member,2114,male
+6/30/2014 23:14,6/30/2014 23:35,TD Garden - Causeway at Portal Park #1,MIT at Mass Ave / Amherst St,B00577,Member,2139,male
+6/30/2014 23:13,6/30/2014 23:23,Central Square at Mass Ave / Essex St,Beacon St at Washington / Kirkland,A07813,Member,2139,male
+6/30/2014 23:13,6/30/2014 23:25,MIT at Mass Ave / Amherst St,Union Square - Somerville,B00310,Member,2143,male
+6/30/2014 23:13,6/30/2014 23:28,Harvard University Gund Hall at Quincy St / Kirkland S,Charlestown - Warren St at Chelsea St,B00082,Member,2129,male
+6/30/2014 23:13,6/30/2014 23:27,One Broadway / Kendall Sq at Main St / 3rd St,Beacon St at Washington / Kirkland,T01299,Member,2143,male
+6/30/2014 23:12,6/30/2014 23:28,Boylston at Fairfield,Cambridge St. at Joy St.,B01804,Member,2114,male
+6/30/2014 23:12,6/30/2014 23:19,Central Square at Mass Ave / Essex St,Cambridge St - at Columbia St / Webster Ave,T01078,Member,2141,female
+6/30/2014 23:12,6/30/2014 23:23,Longwood Ave / Binney St,Allston Green District - Commonwealth Ave & Griggs St,B00064,Member,2134,male
+6/30/2014 23:11,7/1/2014 0:24,Cambridge St. at Joy St.,Cambridge St. at Joy St.,B00351,Casual,,
+6/30/2014 23:11,6/30/2014 23:17,Buswell St. at Park Dr.,Coolidge Corner - Beacon St @ Centre St,B00644,Member,2446,male
+6/30/2014 23:10,6/30/2014 23:18,Wilson Square,Harvard Square at Brattle St / Eliot St,B00421,Member,2143,male
+6/30/2014 23:11,7/1/2014 0:24,Cambridge St. at Joy St.,Cambridge St. at Joy St.,T01213,Casual,,
+6/30/2014 23:10,7/1/2014 0:24,Cambridge St. at Joy St.,Cambridge St. at Joy St.,T01383,Casual,,
+6/30/2014 23:09,6/30/2014 23:13,Beacon St / Mass Ave,MIT at Mass Ave / Amherst St,B00458,Member,2139,male
+6/30/2014 23:09,6/30/2014 23:17,Stuart St. at Charles St.,Boylston St / Washington St,B00275,Member,2130,male
+6/30/2014 23:09,6/30/2014 23:32,TD Garden - Causeway at Portal Park #1,Beacon St at Washington / Kirkland,B00588,Member,2143,male
+6/30/2014 23:08,6/30/2014 23:12,Harvard Square at Brattle St / Eliot St,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,T01052,Member,2452,male
+6/30/2014 23:08,6/30/2014 23:23,TD Garden - Causeway at Portal Park #1,Tremont St / W Newton St,T01053,Member,2118,male
+6/30/2014 23:08,6/30/2014 23:23,TD Garden - Causeway at Portal Park #1,Tremont St / W Newton St,B00519,Member,2118,male
+6/30/2014 23:07,6/30/2014 23:16,Harvard Square at Brattle St / Eliot St,Lafayette Square at Mass Ave / Main St / Columbia St,B00558,Member,2139,male
+6/30/2014 23:05,6/30/2014 23:20,Harvard Square at Mass Ave/ Dunster,Magoun Square at Trum Field,B00055,Member,2155,male
+6/30/2014 23:05,6/30/2014 23:08,Beacon St / Mass Ave,Boylston / Mass Ave,B00332,Member,2115,male
+6/30/2014 23:05,6/30/2014 23:19,Post Office Square,Washington St. at Lenox St.,T01150,Member,2118,male
+6/30/2014 23:03,6/30/2014 23:31,Central Square at Mass Ave / Essex St,Packard's Corner - Comm. Ave. at Brighton Ave.,T01222,Casual,,
+6/30/2014 23:03,6/30/2014 23:32,Central Square at Mass Ave / Essex St,Packard's Corner - Comm. Ave. at Brighton Ave.,B00281,Casual,,
+6/30/2014 23:01,6/30/2014 23:14,MIT at Mass Ave / Amherst St,Lechmere Station at Cambridge St / First St,T01393,Member,2141,female
+6/30/2014 23:01,6/30/2014 23:32,Central Square at Mass Ave / Essex St,Packard's Corner - Comm. Ave. at Brighton Ave.,B00084,Casual,,
+6/30/2014 23:01,6/30/2014 23:12,Cross St. at Hanover St.,Charlestown - Main St at Austin St,B00645,Casual,,
+6/30/2014 23:01,6/30/2014 23:33,Central Square at Mass Ave / Essex St,Packard's Corner - Comm. Ave. at Brighton Ave.,B00563,Casual,,
+6/30/2014 23:00,6/30/2014 23:18,Harvard Square at Mass Ave/ Dunster,Landmark Centre,B00059,Member,2215,male
+6/30/2014 23:02,6/30/2014 23:13,Cross St. at Hanover St.,Charlestown - Main St at Austin St,B00253,Casual,,
+6/30/2014 22:59,6/30/2014 23:04,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,Harvard Square at Mass Ave/ Dunster,B00055,Member,2138,female

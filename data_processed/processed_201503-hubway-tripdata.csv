@@ -1,0 +1,100 @@
+start_time,end_time,start_station,start_latitude,start_longitude,end_station,end_latitude,end_longitude,bike_id,member_status,birth_year,gender
+2015-03-01 13:01:50,2015-03-01 13:07:27,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,769,Subscriber,1988,female
+2015-03-01 14:27:08,2015-03-01 14:36:47,Kendall Street,42.363560158429884,-71.08216792345047,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,1300,Customer,1979,male
+2015-03-01 17:48:25,2015-03-01 17:55:29,Kendall Street,42.363560158429884,-71.08216792345047,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,1094,Subscriber,1986,female
+2015-03-01 19:14:50,2015-03-01 19:23:17,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,800,Subscriber,1988,male
+2015-03-01 19:17:03,2015-03-01 19:21:35,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,644,Customer,1983,male
+2015-03-01 19:20:03,2015-03-01 19:28:42,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,857,Customer,1988,male
+2015-03-01 19:22:06,2015-03-01 19:28:36,Ames St at Main St,42.3625,-71.08822,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1004,Subscriber,1985,male
+2015-03-01 19:29:41,2015-03-01 19:35:30,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,800,Customer,1989,male
+2015-03-01 19:44:46,2015-03-01 19:52:36,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,773,Subscriber,1989,male
+2015-03-01 20:23:09,2015-03-01 20:27:40,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1105,Subscriber,1993,male
+2015-03-01 20:54:38,2015-03-01 21:01:10,Harvard University River Houses at DeWolfe St / Cowperthwaite St,42.36919031768079,-71.11714124679565,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,1101,Subscriber,1994,male
+2015-03-01 21:32:41,2015-03-01 21:39:39,MIT at Mass Ave / Amherst St,42.3581,-71.093198,Ames St at Main St,42.3625,-71.08822,1004,Subscriber,1985,male
+2015-03-02 00:21:07,2015-03-02 00:51:38,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,Linear Park - Mass. Ave. at Cameron Ave. ,42.397828,-71.130516,667,Subscriber,1964,male
+2015-03-02 00:29:07,2015-03-02 00:39:04,MIT at Mass Ave / Amherst St,42.3581,-71.093198,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,709,Subscriber,1991,male
+2015-03-02 00:50:31,2015-03-02 00:55:23,MIT at Mass Ave / Amherst St,42.3581,-71.093198,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,645,Subscriber,1986,male
+2015-03-02 03:02:26,2015-03-02 03:09:41,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,1277,Subscriber,1985,male
+2015-03-02 06:07:27,2015-03-02 06:13:28,Lower Cambridgeport at Magazine St/Riverside Rd,42.356954,-71.113687,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,801,Customer,1990,male
+2015-03-02 06:10:43,2015-03-02 06:22:40,MIT at Mass Ave / Amherst St,42.3581,-71.093198,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,796,Subscriber,1987,male
+2015-03-02 07:03:29,2015-03-02 07:11:46,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Ames St at Main St,42.3625,-71.08822,769,Subscriber,1988,female
+2015-03-02 07:24:42,2015-03-02 07:36:23,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,MIT at Mass Ave / Amherst St,42.3581,-71.093198,796,Subscriber,1987,male
+2015-03-02 07:26:24,2015-03-02 07:32:58,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,1277,Subscriber,1989,male
+2015-03-02 07:28:26,2015-03-02 07:34:51,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,891,Subscriber,1988,female
+2015-03-02 07:30:21,2015-03-02 07:35:36,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,706,Customer,1983,male
+2015-03-02 07:43:17,2015-03-02 07:49:38,Porter Square Station,42.387995,-71.119084,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,744,Subscriber,1966,male
+2015-03-02 07:45:22,2015-03-02 07:53:32,Lower Cambridgeport at Magazine St/Riverside Rd,42.356954,-71.113687,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,1060,Subscriber,1977,male
+2015-03-02 07:52:09,2015-03-02 08:00:38,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,1076,Subscriber,1985,male
+2015-03-02 07:52:51,2015-03-02 08:07:37,Linear Park - Mass. Ave. at Cameron Ave. ,42.397828,-71.130516,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,1031,Subscriber,1982,female
+2015-03-02 07:59:56,2015-03-02 08:10:05,EF - North Point Park,42.369885,-71.069957,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,1095,Customer,1979,male
+2015-03-02 07:59:59,2015-03-02 08:01:44,Ames St at Main St,42.3625,-71.08822,Kendall Street,42.363560158429884,-71.08216792345047,769,Customer,1973,male
+2015-03-02 08:00:31,2015-03-02 08:07:13,MIT at Mass Ave / Amherst St,42.3581,-71.093198,Binney St / Sixth St,42.366095,-71.086388,796,Customer,1987,male
+2015-03-02 08:08:00,2015-03-02 08:18:12,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,MIT at Mass Ave / Amherst St,42.3581,-71.093198,887,Subscriber,1969,male
+2015-03-02 08:11:21,2015-03-02 08:15:15,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,661,Subscriber,1980,male
+2015-03-02 08:14:43,2015-03-02 08:21:16,Central Square at Mass Ave / Essex St,42.36507,-71.1031,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1097,Customer,1978,male
+2015-03-02 08:18:35,2015-03-02 08:22:39,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,659,Subscriber,1983,male
+2015-03-02 08:20:57,2015-03-02 08:26:19,Ames St at Main St,42.3625,-71.08822,MIT at Mass Ave / Amherst St,42.3581,-71.093198,894,Subscriber,1981,male
+2015-03-02 08:23:15,2015-03-02 08:38:57,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,Kendall Street,42.363560158429884,-71.08216792345047,878,Subscriber,1977,female
+2015-03-02 08:27:30,2015-03-02 08:33:49,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,1264,Subscriber,1984,male
+2015-03-02 08:29:09,2015-03-02 08:39:51,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Ames St at Main St,42.3625,-71.08822,871,Subscriber,1985,female
+2015-03-02 08:32:44,2015-03-02 08:36:26,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,1098,Customer,1990,male
+2015-03-02 08:32:53,2015-03-02 08:41:29,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Central Square at Mass Ave / Essex St,42.36507,-71.1031,1291,Customer,1992,female
+2015-03-02 08:34:52,2015-03-02 08:41:22,MIT at Mass Ave / Amherst St,42.3581,-71.093198,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,894,Subscriber,1981,male
+2015-03-02 08:36:18,2015-03-02 08:46:46,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Lower Cambridgeport at Magazine St/Riverside Rd,42.356954,-71.113687,998,Customer,1976,female
+2015-03-02 08:38:08,2015-03-02 08:44:44,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,Ames St at Main St,42.3625,-71.08822,1094,Customer,1967,male
+2015-03-02 08:39:03,2015-03-02 08:55:33,Lower Cambridgeport at Magazine St/Riverside Rd,42.356954,-71.113687,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,1023,Subscriber,,
+2015-03-02 08:43:36,2015-03-02 08:55:55,Porter Square Station,42.387995,-71.119084,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,1082,Customer,1986,male
+2015-03-02 08:45:45,2015-03-02 08:53:25,Ames St at Main St,42.3625,-71.08822,EF - North Point Park,42.369885,-71.069957,1094,Subscriber,1984,male
+2015-03-02 08:46:09,2015-03-02 08:47:58,Ames St at Main St,42.3625,-71.08822,Kendall Street,42.363560158429884,-71.08216792345047,990,Subscriber,1988,male
+2015-03-02 08:51:38,2015-03-02 09:11:14,Porter Square Station,42.387995,-71.119084,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,670,Subscriber,1987,male
+2015-03-02 08:53:51,2015-03-02 09:06:49,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,42.366981,-71.076472,671,Customer,1989,male
+2015-03-02 08:54:02,2015-03-02 09:01:33,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Ames St at Main St,42.3625,-71.08822,1291,Subscriber,1980,male
+2015-03-02 08:55:20,2015-03-02 09:05:21,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1006,Subscriber,1987,male
+2015-03-02 08:56:51,2015-03-02 09:06:51,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,1031,Subscriber,1960,male
+2015-03-02 09:00:20,2015-03-02 09:27:30,Central Square at Mass Ave / Essex St,42.36507,-71.1031,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,736,Subscriber,1956,female
+2015-03-02 09:01:54,2015-03-02 09:05:52,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,Ames St at Main St,42.3625,-71.08822,709,Subscriber,1987,male
+2015-03-02 09:03:47,2015-03-02 09:10:01,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,1283,Customer,1987,female
+2015-03-02 09:07:27,2015-03-02 09:16:06,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Ames St at Main St,42.3625,-71.08822,714,Subscriber,1985,male
+2015-03-02 09:09:11,2015-03-02 09:22:48,Lower Cambridgeport at Magazine St/Riverside Rd,42.356954,-71.113687,Kendall Street,42.363560158429884,-71.08216792345047,998,Customer,1980,male
+2015-03-02 09:12:03,2015-03-02 09:15:31,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,657,Subscriber,1985,male
+2015-03-02 09:12:43,2015-03-02 09:23:06,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,MIT at Mass Ave / Amherst St,42.3581,-71.093198,782,Customer,1992,female
+2015-03-02 09:13:48,2015-03-02 09:20:38,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,MIT at Mass Ave / Amherst St,42.3581,-71.093198,1098,Subscriber,1986,male
+2015-03-02 09:16:14,2015-03-02 09:25:04,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Ames St at Main St,42.3625,-71.08822,938,Customer,1985,male
+2015-03-02 09:21:49,2015-03-02 09:28:45,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,984,Subscriber,1987,female
+2015-03-02 09:23:30,2015-03-02 09:28:13,Harvard University River Houses at DeWolfe St / Cowperthwaite St,42.36919031768079,-71.11714124679565,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,751,Subscriber,1974,female
+2015-03-02 09:25:28,2015-03-02 09:29:55,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,640,Customer,1996,male
+2015-03-02 09:27:11,2015-03-02 09:36:36,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,959,Subscriber,1988,female
+2015-03-02 09:36:44,2015-03-02 09:43:39,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,773,Customer,1983,male
+2015-03-02 09:38:31,2015-03-02 09:50:32,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,896,Subscriber,1982,male
+2015-03-02 09:40:05,2015-03-02 09:49:55,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,798,Customer,1983,male
+2015-03-02 09:41:00,2015-03-02 09:46:43,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Central Square at Mass Ave / Essex St,42.36507,-71.1031,774,Subscriber,1988,male
+2015-03-02 09:43:13,2015-03-02 09:56:28,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,EF - North Point Park,42.369885,-71.069957,874,Subscriber,1986,male
+2015-03-02 09:47:59,2015-03-02 09:55:21,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Ames St at Main St,42.3625,-71.08822,1106,Subscriber,1984,male
+2015-03-02 09:50:22,2015-03-02 09:52:37,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,EF - North Point Park,42.369885,-71.069957,1064,Subscriber,1984,male
+2015-03-02 09:53:07,2015-03-02 09:57:08,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,842,Subscriber,1994,male
+2015-03-02 09:54:51,2015-03-02 10:05:36,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,MIT at Mass Ave / Amherst St,42.3581,-71.093198,868,Subscriber,1985,female
+2015-03-02 09:55:59,2015-03-02 10:02:03,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Central Square at Mass Ave / Essex St,42.36507,-71.1031,999,Customer,1987,female
+2015-03-02 09:57:17,2015-03-02 10:00:22,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,EF - North Point Park,42.369885,-71.069957,656,Subscriber,1986,male
+2015-03-02 09:57:22,2015-03-02 10:02:20,Ames St at Main St,42.3625,-71.08822,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,938,Customer,1978,male
+2015-03-02 09:59:00,2015-03-02 10:06:31,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Ames St at Main St,42.3625,-71.08822,1100,Subscriber,1983,male
+2015-03-02 10:02:37,2015-03-02 10:09:20,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,657,Subscriber,1989,female
+2015-03-02 10:04:05,2015-03-02 10:11:58,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,1011,Customer,1970,male
+2015-03-02 10:11:01,2015-03-02 10:17:30,MIT at Mass Ave / Amherst St,42.3581,-71.093198,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,1006,Subscriber,1975,male
+2015-03-02 10:25:40,2015-03-02 10:30:43,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,Ames St at Main St,42.3625,-71.08822,852,Subscriber,1991,male
+2015-03-02 10:27:23,2015-03-02 17:09:28,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,42.380287,-71.125107,654,Subscriber,1975,male
+2015-03-02 10:33:25,2015-03-02 10:45:48,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,806,Subscriber,1985,male
+2015-03-02 10:33:57,2015-03-02 10:40:08,Porter Square Station,42.387995,-71.119084,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,1302,Subscriber,1967,male
+2015-03-02 10:37:18,2015-03-02 10:45:56,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,42.366981,-71.076472,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,1112,Subscriber,1981,male
+2015-03-02 10:40:38,2015-03-02 10:48:39,MIT at Mass Ave / Amherst St,42.3581,-71.093198,Central Square at Mass Ave / Essex St,42.36507,-71.1031,776,Subscriber,1993,male
+2015-03-02 10:43:14,2015-03-02 10:48:47,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,658,Subscriber,1990,male
+2015-03-02 10:43:25,2015-03-02 10:53:26,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Ames St at Main St,42.3625,-71.08822,1011,Subscriber,1987,male
+2015-03-02 10:44:38,2015-03-02 10:52:27,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,961,Subscriber,1956,male
+2015-03-02 10:48:30,2015-03-02 11:02:02,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Ames St at Main St,42.3625,-71.08822,682,Subscriber,,
+2015-03-02 10:52:20,2015-03-02 10:59:13,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,Ames St at Main St,42.3625,-71.08822,1277,Subscriber,1984,male
+2015-03-02 10:54:25,2015-03-02 11:16:47,Alewife Station at Russell Field,42.396105,-71.139459,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,764,Subscriber,1979,male
+2015-03-02 10:54:55,2015-03-02 11:03:45,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,881,Subscriber,1974,male
+2015-03-02 10:55:44,2015-03-02 11:03:59,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Ames St at Main St,42.3625,-71.08822,1296,Subscriber,1988,male
+2015-03-02 10:57:19,2015-03-02 11:03:27,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,42.366981,-71.076472,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,1280,Subscriber,1956,male
+2015-03-02 10:59:04,2015-03-02 11:07:12,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Ames St at Main St,42.3625,-71.08822,956,Customer,1986,male
+2015-03-02 11:00:16,2015-03-02 11:06:15,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Harvard University River Houses at DeWolfe St / Cowperthwaite St,42.36919031768079,-71.11714124679565,743,Subscriber,1985,male
+2015-03-02 11:01:22,2015-03-02 11:08:23,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,754,Subscriber,1991,male

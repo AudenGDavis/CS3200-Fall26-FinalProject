@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2025-01-03 20:24:01.599,2025-01-03 20:28:53.443,Cambridge St at Joy St,Cross St at Hanover St,42.36125721646537,-71.06528744101524,42.362811,-71.056067,member
+electric_bike,2025-01-04 18:35:13.116,2025-01-04 18:41:07.672,Cambridge St at Joy St,Cross St at Hanover St,42.36125721646537,-71.06528744101524,42.362811,-71.056067,member
+classic_bike,2025-01-16 07:03:47.639,2025-01-16 07:30:52.520,Alewife MBTA at Steel Place,One Kendall Square at Hampshire St / Portland St,42.395588457167094,-71.14260613918304,42.366277,-71.09169,member
+electric_bike,2025-01-13 08:38:00.822,2025-01-13 08:46:08.454,Deerfield St at Commonwealth Ave,Mass Ave at Albany St,42.349290133,-71.09738493,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-01-14 20:23:16.339,2025-01-14 20:27:40.390,Broadway T Stop,Chinatown Gate Plaza,42.343048583900966,-71.05803430091328,42.351356,-71.059367,member
+classic_bike,2025-01-21 17:46:29.285,2025-01-21 18:00:33.657,Alewife MBTA at Steel Place,Huron Ave At Vassal Lane,42.395588457167094,-71.14260613918304,42.381650612901176,-71.13426981498378,member
+classic_bike,2025-01-23 16:29:25.496,2025-01-23 16:42:49.820,Alewife MBTA at Steel Place,Huron Ave At Vassal Lane,42.395588457167094,-71.14260613918304,42.381650612901176,-71.13426981498378,member
+classic_bike,2025-01-09 17:42:27.271,2025-01-09 17:53:39.328,Alewife MBTA at Steel Place,Huron Ave At Vassal Lane,42.395588457167094,-71.14260613918304,42.381650612901176,-71.13426981498378,member
+classic_bike,2025-01-29 20:22:36.256,2025-01-29 20:31:21.347,Harvard Square at Brattle St / Eliot St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.373328798874056,-71.12098601080106,42.366621,-71.114214,member
+classic_bike,2025-01-30 14:06:07.495,2025-01-30 14:15:11.393,Harvard Square at Brattle St / Eliot St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.373328798874056,-71.12098601080106,42.366621,-71.114214,member
+electric_bike,2025-01-10 08:16:59.775,2025-01-10 08:24:30.256,Broadway T Stop,Tremont St at W. Dedham St,42.343056202,-71.057961464,42.34254913737952,-71.07421449387857,member
+electric_bike,2025-01-08 14:44:06.641,2025-01-08 14:54:17.720,Purchase St at Pearl St,Copley Square - Dartmouth St at Boylston St,42.354659,-71.053181,42.34992828230057,-71.07739206866427,casual
+classic_bike,2025-01-15 05:52:26.051,2025-01-15 06:18:33.028,Main St at Austin St,Geiger Gibson Community Health Center,42.375603,-71.064608,42.31886468217537,-71.04536797860419,member
+electric_bike,2025-01-22 16:58:37.569,2025-01-22 17:01:33.479,Alewife MBTA at Steel Place,Discovery Park - 30 Acorn Park Drive,42.395588457167094,-71.14260613918304,42.39790817368333,-71.14797130814623,member
+classic_bike,2025-01-10 15:48:09.555,2025-01-10 16:09:04.578,Deerfield St at Commonwealth Ave,Clinton St at North St,42.34924376955301,-71.09728209692548,42.3607028354884,-71.05524927377701,member
+classic_bike,2025-01-21 10:16:29.726,2025-01-21 10:27:47.284,Broadway T Stop,Harrison Ave at E. Dedham St,42.343048583900966,-71.05803430091328,42.339194,-71.06975,member
+electric_bike,2025-01-17 17:02:50.376,2025-01-17 17:06:05.744,Commonwealth Ave at Agganis Way,Commonwealth Ave at Naples Rd,42.35174799,-71.118956447,42.351911,-71.123798,member
+classic_bike,2025-01-18 10:31:33.552,2025-01-18 11:02:05.118,Soldiers Field Park - 111 Western Ave,Mugar Way at Beacon St,42.364263440638524,-71.1182756971175,42.355536284897084,-71.07286870479584,member
+classic_bike,2025-01-16 08:35:46.413,2025-01-16 08:44:41.497,Nashua Street at Red Auerbach Way,Mugar Way at Beacon St,42.365673,-71.064263,42.355536284897084,-71.07286870479584,member
+electric_bike,2025-01-15 15:35:04.907,2025-01-15 15:42:05.148,Massachusetts Ave at Columbus Ave,Deerfield St at Commonwealth Ave,42.340835,-71.0816197,42.34924376955301,-71.09728209692548,member
+classic_bike,2025-01-25 16:48:29.067,2025-01-25 17:05:55.951,Christian Science Plaza - Massachusetts Ave at Westland Ave,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,42.3436658245146,-71.08582377433777,42.326599,-71.066498,member
+electric_bike,2025-01-18 00:06:15.553,2025-01-18 00:14:29.059,Lansdowne T Stop,St. Alphonsus St at Tremont St,42.34734473177431,-71.1001680795016,42.33329254719182,-71.10124647617339,member
+classic_bike,2025-01-13 14:50:37.445,2025-01-13 15:02:50.061,Kenmore Square,Back Bay T Stop - Dartmouth St at Stuart St,42.348706,-71.097009,42.34807412317439,-71.07657015323639,member
+classic_bike,2025-01-01 13:26:17.980,2025-01-01 13:32:18.193,Vassal Lane at Tobin/VLUS,Concord Ave at Spinelli Place,42.38536765218425,-71.13775670528412,42.390719,-71.1538877,member
+classic_bike,2025-01-17 17:07:05.992,2025-01-17 17:16:09.048,Mass Ave at Hadley/Walden,Perry Park,42.39120971915856,-71.12260755160605,42.37927324600841,-71.10341902831351,member
+classic_bike,2025-01-15 17:15:45.545,2025-01-15 17:25:14.393,Mass Ave at Hadley/Walden,Perry Park,42.39120971915856,-71.12260755160605,42.37927324600841,-71.10341902831351,member
+classic_bike,2025-01-13 16:31:57.872,2025-01-13 16:36:35.742,One Broadway / Kendall Sq at Main St / 3rd St,325 Binney St.,42.36224178650923,-71.0831107199192,42.36722,-71.08903,member
+electric_bike,2025-01-22 16:03:33.289,2025-01-22 16:07:13.767,One Broadway / Kendall Sq at Main St / 3rd St,325 Binney St.,42.36224178650923,-71.0831107199192,42.36722,-71.08903,member
+classic_bike,2025-01-12 09:58:43.802,2025-01-12 10:12:28.468,MLK Blvd at Washington St,Parker St at Huntington Ave,42.32143814183195,-71.09126061201096,42.3384884941905,-71.09261138044758,member
+classic_bike,2025-01-09 14:01:43.637,2025-01-09 14:16:40.163,MLK Blvd at Washington St,Forsyth St at Huntington Ave,42.32143814183195,-71.09126061201096,42.339202,-71.090511,member
+classic_bike,2025-01-23 17:47:57.681,2025-01-23 18:05:18.439,One Broadway / Kendall Sq at Main St / 3rd St,Massachusetts Ave at Boylston St.,42.36224178650923,-71.0831107199192,42.34752,-71.088012,member
+electric_bike,2025-01-23 06:35:22.648,2025-01-23 06:44:40.183,One Broadway / Kendall Sq at Main St / 3rd St,Massachusetts Ave at Boylston St.,42.36224178650923,-71.0831107199192,42.34752,-71.088012,member
+classic_bike,2025-01-31 13:08:39.488,2025-01-31 13:20:24.823,Kendall T,Harvard Kennedy School at Bennett St / Eliot St,42.362427842912396,-71.08495473861694,42.3722168027866,-71.12188071012497,member
+electric_bike,2025-01-19 15:22:35.294,2025-01-19 15:28:51.370,Vassal Lane at Tobin/VLUS,Harvard Law School at Mass Ave / Jarvis St,42.38536765218425,-71.13775670528412,42.379011,-71.119945,member
+classic_bike,2025-01-08 09:22:30.954,2025-01-08 09:28:07.004,40 Thorndike St,Broadway at Kittie Knox Bike Path,42.369061,-71.079999,42.36412658996667,-71.0873863200095,member
+electric_bike,2025-01-19 14:38:08.409,2025-01-19 14:47:41.970,Galileo Galilei Way at Main Street,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.363003781560096,-71.08974037706501,42.377945,-71.116865,member
+electric_bike,2025-01-21 19:16:30.787,2025-01-21 21:24:53.573,Nashua Street at Red Auerbach Way,Valenti Way at Haverhill St,42.365673,-71.064263,42.36473898691789,-71.05934903025626,member
+electric_bike,2025-01-24 05:20:33.451,2025-01-24 05:34:04.332,Everett Square (Broadway at Norwood St),Valenti Way at Haverhill St,42.407381,-71.055356,42.36473898691789,-71.05934903025626,member
+classic_bike,2025-01-16 20:52:17.521,2025-01-16 21:04:09.064,Lansdowne T Stop,MIT at Mass Ave / Amherst St,42.34734473177431,-71.1001680795016,42.3581,-71.093198,member
+classic_bike,2025-01-03 14:47:54.515,2025-01-03 14:50:32.571,Hyde Square - Centre St at Perkins St,Jackson Square T Stop,42.32176525723952,-71.10984160567114,42.32293117195949,-71.10014140605927,member
+classic_bike,2025-01-03 11:46:01.023,2025-01-03 11:50:15.132,Hyde Square - Centre St at Perkins St,Jackson Square T Stop,42.32176525723952,-71.10984160567114,42.32293117195949,-71.10014140605927,member
+classic_bike,2025-01-17 10:55:30.585,2025-01-17 10:58:59.177,Mass Ave at Hadley/Walden,Linear Park - Mass. Ave. at Cameron Ave. ,42.39120971915856,-71.12260755160605,42.397828,-71.130516,member
+classic_bike,2025-01-25 02:18:09.438,2025-01-25 02:36:20.660,Kendall T,MIT Vassar St,42.362427842912396,-71.08495473861694,42.355601213279265,-71.10394477844238,member
+electric_bike,2025-01-06 10:59:31.053,2025-01-06 11:07:38.059,Kendall T,MIT Vassar St,42.362427842912396,-71.08495473861694,42.355601213279265,-71.10394477844238,member
+electric_bike,2025-01-18 12:57:06.157,2025-01-18 13:02:15.293,Uphams Corner T Stop - Magnolia St at Dudley St,Columbia Rd at Ceylon St,42.318697341722434,-71.0697814822197,42.309572,-71.0729,member
+classic_bike,2025-01-02 08:41:53.316,2025-01-02 08:55:35.197,30 Dane St,Kendall Street,42.38100143038052,-71.10402522613185,42.363560158429884,-71.08216792345047,member
+classic_bike,2025-01-16 09:51:08.505,2025-01-16 10:05:40.053,30 Dane St,Kendall Street,42.38100143038052,-71.10402522613185,42.363076,-71.082321,member
+electric_bike,2025-01-23 12:13:42.970,2025-01-23 12:29:55.693,Deerfield St at Commonwealth Ave,Hyde Square - Centre St at Perkins St,42.349294424,-71.097408056,42.32176525723952,-71.10984160567114,member
+electric_bike,2025-01-18 13:29:07.997,2025-01-18 13:33:46.885,Surface Rd at Summer St,Cross St at Hanover St,42.35294569782581,-71.05656400803126,42.362811,-71.056067,member
+classic_bike,2025-01-02 15:38:08.441,2025-01-02 15:44:03.223,St Mary's,B.U. Central - 725 Comm. Ave.,42.346197076555455,-71.10728681087494,42.350406,-71.108279,member
+classic_bike,2025-01-29 14:35:26.176,2025-01-29 14:56:05.316,Deerfield St at Commonwealth Ave,Union Square East,42.34924376955301,-71.09728209692548,42.380078,-71.090098,member
+classic_bike,2025-01-08 07:09:49.035,2025-01-08 07:23:14.498,Sullivan Square,One Kendall Square at Hampshire St / Portland St,42.384452256358436,-71.07514854529654,42.366277,-71.09169,member
+classic_bike,2025-01-27 17:35:13.888,2025-01-27 17:40:27.748,Purchase St at Pearl St,Seaport Blvd at Sleeper St,42.354659,-71.053181,42.35317809186252,-71.04817356923377,member
+classic_bike,2025-01-06 15:35:46.745,2025-01-06 15:38:25.708,Commonwealth Ave at Agganis Way,Packard's Corner - Commonwealth Ave at Brighton Ave,42.35169201885973,-71.11903488636017,42.352261,-71.123831,member
+electric_bike,2025-01-24 08:53:41.586,2025-01-24 08:59:17.962,University Park,One Kendall Square at Hampshire St / Portland St,42.36264779118595,-71.10006093978882,42.366277,-71.09169,member
+electric_bike,2025-01-04 06:59:56.914,2025-01-04 07:08:50.667,Washington St at Brock St,Packard's Corner - Commonwealth Ave at Brighton Ave,42.3489528466951,-71.16031676530838,42.352261,-71.123831,member
+classic_bike,2025-01-22 18:38:13.691,2025-01-22 18:51:13.902,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Packard's Corner - Commonwealth Ave at Brighton Ave,42.366426,-71.105495,42.352261,-71.123831,member
+classic_bike,2025-01-12 17:31:44.378,2025-01-12 17:49:24.138,Prudential Center - 101 Huntington Ave,One Kendall Square at Hampshire St / Portland St,42.34652003998412,-71.08065776545118,42.366277,-71.09169,member
+electric_bike,2025-01-27 11:11:14.865,2025-01-27 11:17:23.243,East Boston Neighborhood Health Center - 20 Maverick Square,Marion St at White St,42.369536,-71.039431,42.38066930871317,-71.03907315999093,member
+electric_bike,2025-01-30 07:41:08.467,2025-01-30 07:44:26.161,Porzio Park,Gove St at Orleans St,42.364119035231525,-71.02876782417297,42.37057753242139,-71.03558540113227,member
+classic_bike,2025-01-07 19:49:25.516,2025-01-07 19:54:06.508,One Broadway / Kendall Sq at Main St / 3rd St,One Kendall Square at Hampshire St / Portland St,42.36224178650923,-71.0831107199192,42.366277,-71.09169,member
+classic_bike,2025-01-23 17:10:23.572,2025-01-23 17:15:52.545,East Somerville Library (Broadway and Illinois),Grand Union Blvd at Revolution Dr,42.3876281075134,-71.08318716287613,42.391658,-71.080351,member
+classic_bike,2025-01-04 11:58:16.571,2025-01-04 12:06:44.239,30 Dane St,359 Broadway - Broadway at Fayette Street,42.38100143038052,-71.10402522613185,42.370803,-71.104412,member
+electric_bike,2025-01-10 10:19:57.142,2025-01-10 10:22:51.550,Elm St at White St,Grove St at Community Path,42.389447331,-71.11680162,42.396386809455,-71.12011306006025,member
+electric_bike,2025-01-13 06:10:04.313,2025-01-13 06:16:01.667,Purchase St at Pearl St,Lewis Wharf at Atlantic Ave,42.354790926,-71.053231716,42.363871,-71.050877,member
+electric_bike,2025-01-23 14:35:48.397,2025-01-23 14:58:03.689,Massachusetts Ave at Columbus Ave,Lewis Wharf at Atlantic Ave,42.340835,-71.0816197,42.363871,-71.050877,member
+classic_bike,2025-01-24 14:53:38.194,2025-01-24 15:01:56.452,Nashua Street at Red Auerbach Way,Lewis Wharf at Atlantic Ave,42.365673,-71.064263,42.363871,-71.050877,member
+electric_bike,2025-01-23 16:59:23.774,2025-01-23 17:02:54.236,Commercial St at Charter St,Lewis Wharf at Atlantic Ave,42.36817,-71.056847,42.363871,-71.050877,member
+electric_bike,2025-01-17 08:25:02.944,2025-01-17 08:34:14.236,Burlington Ave at Brookline Ave,Mass Ave at Albany St,42.345733,-71.100694,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-01-07 09:48:42.302,2025-01-07 09:56:22.908,Cambridge St at Joy St,Lewis Wharf at Atlantic Ave,42.36125721646537,-71.06528744101524,42.363871,-71.050877,member
+electric_bike,2025-01-29 16:23:35.967,2025-01-29 16:30:06.876,Fan Pier,Lewis Wharf at Atlantic Ave,42.3533905070523,-71.04457139968872,42.363871,-71.050877,member
+classic_bike,2025-01-15 17:14:44.602,2025-01-15 17:32:05.454,Gore Street at Lambert Street,Mass Ave at Albany St,42.373079797934935,-71.08634233665725,42.36135837662249,-71.09670273977825,member
+electric_bike,2025-01-08 08:15:31.182,2025-01-08 08:25:14.137,Lansdowne T Stop,Mass Ave at Albany St,42.34734473177431,-71.1001680795016,42.36135837662249,-71.09670273977825,member
+electric_bike,2025-01-03 12:48:27.911,2025-01-03 13:36:05.877,Logan Park,Porzio Park,42.41800742890374,-71.0965722102992,42.364119035231525,-71.02876782417297,member
+classic_bike,2025-01-14 08:26:26.255,2025-01-14 08:41:35.539,Purchase St at Pearl St,Dartmouth St at Newbury St,42.354659,-71.053181,42.35096144421219,-71.07782810926437,member
+classic_bike,2025-01-03 13:48:08.161,2025-01-03 14:17:22.879,Medford Sq - Riverside Ave at River St,Government Center - Cambridge St at Court St,42.417724,-71.108102,42.3598253979878,-71.05979576244862,member
+electric_bike,2025-01-13 10:41:05.362,2025-01-13 10:50:06.583,Columbus Ave at W. Canton St,Government Center - Cambridge St at Court St,42.344737172,-71.076539755,42.3598253979878,-71.05979576244862,member
+classic_bike,2025-01-19 18:22:26.553,2025-01-19 18:27:24.684,Chinatown Gate Plaza,Government Center - Cambridge St at Court St,42.351356,-71.059367,42.3598253979878,-71.05979576244862,member
+classic_bike,2025-01-31 08:55:28.445,2025-01-31 09:04:06.820,Hancock St at Pleasant St,JFK/UMass T Stop,42.30981924861789,-71.06019938382815,42.32033973515723,-71.05118036270142,member
+classic_bike,2025-01-28 10:35:40.757,2025-01-28 10:55:48.844,Lower Cambridgeport at Magazine St / Riverside Rd,Dartmouth St at Newbury St,42.357218503176526,-71.1138716340065,42.35096144421219,-71.07782810926437,member
+electric_bike,2025-01-08 12:07:58.498,2025-01-08 12:13:38.414,University of Massachusetts Boston - Campus Center,JFK/UMass T Stop,42.31218918475612,-71.03648586203235,42.32033973515723,-71.05118036270142,member
+classic_bike,2025-01-10 09:52:01.589,2025-01-10 09:58:19.542,South Station - 700 Atlantic Ave,Seaport Square - Seaport Blvd at Northern Ave,42.352175,-71.055547,42.35148193460858,-71.04436084628105,member
+classic_bike,2025-01-25 18:11:41.174,2025-01-25 18:26:03.575,Warren St at Chelsea St,Seaport Square - Seaport Blvd at Northern Ave,42.371848,-71.060292,42.35148193460858,-71.04436084628105,member
+electric_bike,2025-01-02 15:53:59.099,2025-01-02 16:12:30.391,American Legion Hwy at Cummins Hwy,Curtis Hall - South St at Centre St,42.278811581565975,-71.11687703062671,42.309054,-71.11543,member
+electric_bike,2025-01-08 16:08:23.767,2025-01-08 16:20:39.609,Burlington Ave at Brookline Ave,Tremont St at West St,42.345738888,-71.1009624,42.354979,-71.063348,member
+classic_bike,2025-01-23 17:31:50.042,2025-01-23 17:41:42.146,Burlington Ave at Brookline Ave,Brookline Village - Station Street at MBTA,42.345733,-71.100694,42.33274392304887,-71.11626680949485,member
+classic_bike,2025-01-27 15:28:46.806,2025-01-27 15:37:31.513,Martha Eliot Health Center,Brookline Village - Station Street at MBTA,42.324173,-71.10196,42.33274392304887,-71.11626680949485,member
+classic_bike,2025-01-19 15:47:03.948,2025-01-19 16:01:48.151,Lansdowne T Stop,Washington St at Lenox St,42.34734473177431,-71.1001680795016,42.3350989929096,-71.07903778553009,member
+classic_bike,2025-01-22 21:38:28.125,2025-01-22 21:58:17.888,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,Washington St at Lenox St,42.351586001198456,-71.04569256305693,42.3350989929096,-71.07903778553009,member
+classic_bike,2025-01-23 20:51:00.962,2025-01-23 21:36:44.489,Cambridge Dept. of Public Works -147 Hampshire St.,Brookline Village - Station Street at MBTA,42.37119727759414,-71.09759867191315,42.33274392304887,-71.11626680949485,member
+classic_bike,2025-01-02 07:15:04.007,2025-01-02 07:22:44.326,South Station - 700 Atlantic Ave,Mugar Way at Beacon St,42.352175,-71.055547,42.355536284897084,-71.07286870479584,member
+classic_bike,2025-01-16 07:21:30.178,2025-01-16 07:31:08.998,South Station - 700 Atlantic Ave,Mugar Way at Beacon St,42.352175,-71.055547,42.355536284897084,-71.07286870479584,member
+electric_bike,2025-01-31 08:14:58.572,2025-01-31 08:39:00.364,Packard Ave at Powderhouse Blvd,Tremont St at West St,42.404409885,-71.123141289,42.354979,-71.063348,member
+classic_bike,2025-01-30 23:18:20.469,2025-01-30 23:22:11.475,Mass Ave T Station,Washington St at Lenox St,42.34135615767354,-71.08336953450817,42.3350989929096,-71.07903778553009,member
+electric_bike,2025-01-13 19:49:00.285,2025-01-13 19:51:56.851,Boylston St at Berkeley St,Mugar Way at Beacon St,42.3511419825475,-71.07329249382019,42.355536284897084,-71.07286870479584,member
+electric_bike,2025-01-16 08:38:59.939,2025-01-16 08:51:43.967,Deerfield St at Commonwealth Ave,Brookline Village - Station Street at MBTA,42.34924376955301,-71.09728209692548,42.33274392304887,-71.11626680949485,member
+electric_bike,2025-01-21 17:44:18.734,2025-01-21 18:01:37.717,359 Broadway - Broadway at Fayette Street,Assembly Square T,42.370803,-71.104412,42.392232840046276,-71.07746601104736,member
+classic_bike,2025-01-23 09:32:41.537,2025-01-23 09:37:32.875,Stuart St at Charles St,Mugar Way at Beacon St,42.351146,-71.066289,42.355536284897084,-71.07286870479584,member
+classic_bike,2025-01-22 16:40:40.621,2025-01-22 16:43:57.735,Dudley Square - Bolling Building,Washington St at Lenox St,42.329842993518085,-71.08386572459494,42.3350989929096,-71.07903778553009,member

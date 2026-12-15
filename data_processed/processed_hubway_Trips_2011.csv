@@ -1,0 +1,100 @@
+start_time,end_time,start_station,end_station,bike_id,member_status,zip_code,gender
+11/30/2011 23:58,12/1/2011 0:26,Boston Public Library - 700 Boylston St.,Stuart St. at Charles St.,B00056,Member,2116,male
+11/30/2011 23:56,12/1/2011 0:01,Boylston at Fairfield,Stuart St. at Charles St.,B00133,Casual,,
+11/30/2011 23:18,11/30/2011 23:36,Tremont St / W Newton St,Lewis Wharf - Atlantic Ave.,B00471,Member,2109,male
+11/30/2011 23:15,11/30/2011 23:37,Union Square - Brighton Ave. at Cambridge St.,Boston Public Library - 700 Boylston St.,B00056,Member,2116,male
+11/30/2011 22:59,11/30/2011 23:05,Mayor Martin J. Walsh - 28 State St.,Lewis Wharf - Atlantic Ave.,B00174,Member,2109,male
+11/30/2011 22:48,11/30/2011 23:03,Longwood Ave / Binney St,Tremont St / W Newton St,B00203,Member,2118,male
+11/30/2011 22:42,11/30/2011 22:47,Boston Public Library - 700 Boylston St.,Tremont St. at Berkeley St.,B00431,Member,2118,male
+11/30/2011 22:40,11/30/2011 23:14,Boston Public Library - 700 Boylston St.,Tremont St / West St,B00028,Member,2114,female
+11/30/2011 22:39,11/30/2011 23:14,Boston Public Library - 700 Boylston St.,Tremont St / West St,B00394,Member,2111,male
+11/30/2011 21:57,11/30/2011 22:00,Stuart St. at Charles St.,Tremont St. at Berkeley St.,B00381,Member,2116,female
+11/30/2011 21:50,11/30/2011 21:58,Charles Circle - Charles St. at Cambridge St.,Aquarium Station - 200 Atlantic Ave.,B00555,Member,2128,male
+11/30/2011 21:41,11/30/2011 21:47,South Station - 700 Atlantic Ave.,The Esplanade - Beacon St. at Arlington St.,B00241,Member,2116,male
+11/30/2011 21:33,11/30/2011 21:36,Mayor Martin J. Walsh - 28 State St.,Lewis Wharf - Atlantic Ave.,B00582,Member,2215,female
+11/30/2011 20:55,11/30/2011 21:00,Boston Public Library - 700 Boylston St.,Tremont St. at Berkeley St.,B00553,Member,2118,male
+11/30/2011 20:46,11/30/2011 20:53,Boston Public Library - 700 Boylston St.,Stuart St. at Charles St.,B00381,Casual,,
+11/30/2011 20:39,11/30/2011 20:53,Boston Public Library - 700 Boylston St.,Stuart St. at Charles St.,B00033,Member,2125,male
+11/30/2011 20:19,11/30/2011 20:28,Innovation Lab - 125 Western Ave. at Batten Way,Innovation Lab - 125 Western Ave. at Batten Way,B00114,Member,2134,male
+11/30/2011 20:17,11/30/2011 20:25,Back Bay / South End Station,Northeastern U / North Parking Lot,B00083,Member,2116,male
+11/30/2011 20:12,11/30/2011 20:30,Longwood Ave / Binney St,Longwood Ave / Binney St,B00432,Member,2215,male
+11/30/2011 20:01,11/30/2011 20:11,Stuart St. at Charles St.,Seaport Square - Seaport Blvd. at Boston Wharf,B00563,Member,1890,male
+11/30/2011 20:01,11/30/2011 20:14,Prudential Center / Belvidere,Aquarium Station - 200 Atlantic Ave.,B00313,Member,2332,male
+11/30/2011 20:00,11/30/2011 20:10,Tremont St / West St,Back Bay / South End Station,B00083,Member,2108,male
+11/30/2011 20:00,11/30/2011 20:12,Stuart St. at Charles St.,TD Garden - Causeway at Portal Park #2,B00609,Member,1982,male
+11/30/2011 19:58,11/30/2011 20:21,Aquarium Station - 200 Atlantic Ave.,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,B00501,Member,2478,male
+11/30/2011 19:53,11/30/2011 20:01,Prudential Center / Belvidere,Prudential Center / Belvidere,B00129,Member,2115,male
+11/30/2011 19:46,11/30/2011 19:50,Mayor Martin J. Walsh - 28 State St.,Charles Circle - Charles St. at Cambridge St.,B00555,Member,2128,male
+11/30/2011 19:42,11/30/2011 19:47,South Station - 700 Atlantic Ave.,Lewis Wharf - Atlantic Ave.,B00520,Member,2109,male
+11/30/2011 19:39,11/30/2011 19:46,Boston Public Library - 700 Boylston St.,Tremont St / W Newton St,B00023,Member,2116,male
+11/30/2011 19:37,11/30/2011 19:44,South Station - 700 Atlantic Ave.,Dorchester Ave. at Gillette Park,B00062,Member,2127,male
+11/30/2011 19:35,11/30/2011 19:40,Mayor Martin J. Walsh - 28 State St.,Lewis Wharf - Atlantic Ave.,B00268,Member,2109,male
+11/30/2011 19:33,11/30/2011 19:41,Boston Public Library - 700 Boylston St.,Charles Circle - Charles St. at Cambridge St.,B00080,Member,2144,male
+11/30/2011 19:31,11/30/2011 19:35,Tremont St. at Berkeley St.,Tremont St / W Newton St,B00471,Member,2116,male
+11/30/2011 19:29,11/30/2011 19:33,Back Bay / South End Station,Tremont St / W Newton St,B00251,Member,2118,female
+11/30/2011 19:25,11/30/2011 19:29,Back Bay / South End Station,Tremont St / W Newton St,B00504,Member,2118,male
+11/30/2011 19:24,11/30/2011 19:38,Tremont St / W Newton St,Boston Public Library - 700 Boylston St.,B00224,Member,2118,male
+11/30/2011 19:24,11/30/2011 19:38,Tremont St / W Newton St,Boston Public Library - 700 Boylston St.,B00394,Member,2118,female
+11/30/2011 19:19,11/30/2011 19:24,Back Bay / South End Station,Christian Science Plaza,B00435,Member,2115,male
+11/30/2011 19:18,11/30/2011 23:32,Stuart St. at Charles St.,Boylston at Fairfield,B00043,Casual,,
+11/30/2011 19:15,11/30/2011 19:47,Lewis Wharf - Atlantic Ave.,Boylston at Fairfield,B00457,Member,2113,male
+11/30/2011 19:15,11/30/2011 19:47,Lewis Wharf - Atlantic Ave.,Boylston at Fairfield,B00317,Member,2116,male
+11/30/2011 19:02,11/30/2011 19:10,Cambridge St. at Joy St.,South Station - 700 Atlantic Ave.,B00241,Member,1721,male
+11/30/2011 19:00,11/30/2011 19:06,Charles Circle - Charles St. at Cambridge St.,Stuart St. at Charles St.,B00043,Member,2116,male
+11/30/2011 18:58,11/30/2011 19:05,Northeastern U / North Parking Lot,Boston Public Library - 700 Boylston St.,B00209,Member,2116,male
+11/30/2011 18:44,11/30/2011 18:53,South Station - 700 Atlantic Ave.,Boston Public Library - 700 Boylston St.,B00553,Member,2118,male
+11/30/2011 18:43,11/30/2011 18:50,South Station - 700 Atlantic Ave.,Boston Public Library - 700 Boylston St.,B00080,Member,2116,male
+11/30/2011 18:42,11/30/2011 18:44,Back Bay / South End Station,Boston Public Library - 700 Boylston St.,B00431,Member,2139,male
+11/30/2011 18:38,11/30/2011 18:49,Boston Public Library - 700 Boylston St.,Mayor Martin J. Walsh - 28 State St.,B00174,Member,2155,male
+11/30/2011 18:37,11/30/2011 18:54,Charles Circle - Charles St. at Cambridge St.,Tremont St. at Berkeley St.,B00471,Member,2116,male
+11/30/2011 18:37,11/30/2011 18:39,Prudential Center / Belvidere,Christian Science Plaza,B00149,Member,2115,female
+11/30/2011 18:35,11/30/2011 18:43,South Station - 700 Atlantic Ave.,Tremont St. at Berkeley St.,B00540,Member,2116,male
+11/30/2011 18:30,11/30/2011 18:37,Northeastern U / North Parking Lot,Longwood Ave / Binney St,B00203,Member,2135,male
+11/30/2011 18:29,11/30/2011 18:48,TD Garden - Causeway at Portal Park #2,Stuart St. at Charles St.,B00609,Member,2116,male
+11/30/2011 18:27,11/30/2011 18:35,South Station - 700 Atlantic Ave.,Boston Public Library - 700 Boylston St.,B00023,Member,2116,male
+11/30/2011 18:24,11/30/2011 18:32,Back Bay / South End Station,South Station - 700 Atlantic Ave.,B00540,Member,2744,male
+11/30/2011 18:24,11/30/2011 18:32,Back Bay / South End Station,South Station - 700 Atlantic Ave.,B00080,Member,2745,male
+11/30/2011 18:23,11/30/2011 18:29,Charles Circle - Charles St. at Cambridge St.,TD Garden - Causeway at Portal Park #2,B00213,Member,2113,male
+11/30/2011 18:21,11/30/2011 18:26,South Station - 700 Atlantic Ave.,Seaport Square - Seaport Blvd. at Boston Wharf,B00220,Member,1867,male
+11/30/2011 18:19,11/30/2011 18:28,Charles Circle - Charles St. at Cambridge St.,Tremont St. at Berkeley St.,B00201,Member,2116,female
+11/30/2011 18:19,11/30/2011 18:23,Aquarium Station - 200 Atlantic Ave.,TD Garden - Causeway at Portal Park #2,B00416,Member,1742,male
+11/30/2011 18:18,11/30/2011 18:36,Lewis Wharf - Atlantic Ave.,Tremont St / W Newton St,B00179,Member,2109,male
+11/30/2011 18:18,11/30/2011 18:19,Prudential Center / Belvidere,Christian Science Plaza,B00395,Member,1907,male
+11/30/2011 18:15,11/30/2011 18:20,Boston Public Library - 700 Boylston St.,Tremont St / W Newton St,B00275,Member,2118,male
+11/30/2011 18:14,11/30/2011 18:21,South Station - 700 Atlantic Ave.,Lewis Wharf - Atlantic Ave.,B00176,Member,2113,male
+11/30/2011 18:14,11/30/2011 18:23,Back Bay / South End Station,Tremont St / West St,B00083,Member,2108,female
+11/30/2011 18:12,11/30/2011 18:17,South Station - 700 Atlantic Ave.,Tremont St / West St,B00346,Member,1945,male
+11/30/2011 18:12,11/30/2011 18:31,Prudential Center / Belvidere,Charles Circle - Charles St. at Cambridge St.,B00471,Member,2116,male
+11/30/2011 18:11,11/30/2011 18:37,Longwood Ave / Binney St,Lewis Wharf - Atlantic Ave.,B00277,Member,2109,female
+11/30/2011 18:04,11/30/2011 18:33,Innovation Lab - 125 Western Ave. at Batten Way,Aquarium Station - 200 Atlantic Ave.,B00501,Member,2478,male
+11/30/2011 18:04,11/30/2011 18:10,Mayor Martin J. Walsh - 28 State St.,The Esplanade - Beacon St. at Arlington St.,B00404,Member,2446,female
+11/30/2011 18:04,11/30/2011 18:10,Mayor Martin J. Walsh - 28 State St.,South Station - 700 Atlantic Ave.,B00220,Member,1760,male
+11/30/2011 18:01,11/30/2011 18:09,Seaport Square - Seaport Blvd. at Boston Wharf,TD Garden - Causeway at Portal Park #2,B00413,Member,1742,male
+11/30/2011 18:00,11/30/2011 18:07,Lewis Wharf - Atlantic Ave.,South Station - 700 Atlantic Ave.,B00176,Member,2110,male
+11/30/2011 17:58,11/30/2011 18:02,Seaport Square - Seaport Blvd. at Boston Wharf,Aquarium Station - 200 Atlantic Ave.,B00076,Member,2113,male
+11/30/2011 17:55,11/30/2011 18:06,Boston Public Library - 700 Boylston St.,TD Garden - Causeway at Portal Park #2,B00065,Member,1984,male
+11/30/2011 17:52,11/30/2011 18:08,Prudential Center / Belvidere,TD Garden - Causeway at Portal Park #2,B00417,Member,1945,male
+11/30/2011 17:52,11/30/2011 18:07,South Station - 700 Atlantic Ave.,Prudential Center / Belvidere,B00402,Casual,,
+11/30/2011 17:47,11/30/2011 17:53,South Station - 700 Atlantic Ave.,Stuart St. at Charles St.,B00014,Member,1760,male
+11/30/2011 17:46,11/30/2011 17:51,Lewis Wharf - Atlantic Ave.,TD Garden - Causeway at Portal Park #2,B00133,Member,1930,male
+11/30/2011 17:45,11/30/2011 17:58,South Station - 700 Atlantic Ave.,TD Garden - Causeway at Portal Park #2,B00101,Member,2111,male
+11/30/2011 17:45,11/30/2011 17:56,Boylston at Fairfield,The Esplanade - Beacon St. at Arlington St.,B00291,Member,2116,male
+11/30/2011 17:43,11/30/2011 17:49,South Station - 700 Atlantic Ave.,Aquarium Station - 200 Atlantic Ave.,B00416,Member,2113,male
+11/30/2011 17:42,11/30/2011 17:54,South Station - 700 Atlantic Ave.,TD Garden - Causeway at Portal Park #2,B00008,Member,1929,male
+11/30/2011 17:35,11/30/2011 17:43,Tremont St / West St,Cambridge St. at Joy St.,B00180,Member,1938,male
+11/30/2011 17:34,11/30/2011 17:56,Christian Science Plaza,Boston Public Library - 700 Boylston St.,B00381,Member,2115,male
+11/30/2011 17:33,11/30/2011 18:05,Longwood Ave / Binney St,Aquarium Station - 200 Atlantic Ave.,B00516,Member,2128,male
+11/30/2011 17:33,11/30/2011 17:40,Tremont St / West St,Lewis Wharf - Atlantic Ave.,B00176,Member,2215,female
+11/30/2011 17:32,11/30/2011 17:39,Stuart St. at Charles St.,South Station - 700 Atlantic Ave.,B00014,Member,2025,male
+11/30/2011 17:32,11/30/2011 17:36,Tremont St. at Berkeley St.,Stuart St. at Charles St.,B00563,Member,2116,female
+11/30/2011 17:31,11/30/2011 17:39,South Station - 700 Atlantic Ave.,Lewis Wharf - Atlantic Ave.,B00133,Member,2109,male
+11/30/2011 17:30,11/30/2011 17:39,Boylston at Fairfield,South Station - 700 Atlantic Ave.,B00101,Casual,,
+11/30/2011 17:29,11/30/2011 17:41,Cambridge St. at Joy St.,South Station - 700 Atlantic Ave.,B00023,Member,2360,male
+11/30/2011 17:28,11/30/2011 17:33,Stuart St. at Charles St.,South Station - 700 Atlantic Ave.,B00402,Member,2025,male
+11/30/2011 17:28,11/30/2011 17:44,Northeastern U / North Parking Lot,Christian Science Plaza,B00274,Member,2129,male
+11/30/2011 17:28,11/30/2011 17:35,Boston Public Library - 700 Boylston St.,Mayor Martin J. Walsh - 28 State St.,B00220,Member,2113,male
+11/30/2011 17:26,11/30/2011 17:30,Aquarium Station - 200 Atlantic Ave.,South Station - 700 Atlantic Ave.,B00133,Member,2127,male
+11/30/2011 17:25,11/30/2011 17:33,Boston Public Library - 700 Boylston St.,Christian Science Plaza,B00441,Member,2116,male
+11/30/2011 17:23,11/30/2011 17:32,Seaport Square - Seaport Blvd. at Boston Wharf,TD Garden - Causeway at Portal Park #2,B00597,Member,1463,male
+11/30/2011 17:23,11/30/2011 17:48,Union Square - Brighton Ave. at Cambridge St.,Union Square - Brighton Ave. at Cambridge St.,B00056,Member,2135,male
+11/30/2011 17:23,11/30/2011 17:46,South Station - 700 Atlantic Ave.,Northeastern U / North Parking Lot,B00587,Member,2116,male

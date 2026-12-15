@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+docked_bike,2023-05-22 16:16:20,2023-05-22 17:06:23,Williams St at Washington St,NCAAA - Walnut Ave at Crawford St,42.306539,-71.107669,42.316902,-71.091946,casual
+docked_bike,2023-05-24 08:34:32,2023-05-24 08:56:35,Hyde Square - Barbara St at Centre St,Ames St at Main St,42.321765,-71.109842,42.3625,-71.08822,member
+docked_bike,2023-05-16 08:50:27,2023-05-16 09:13:17,Hyde Square - Barbara St at Centre St,Ames St at Main St,42.321765,-71.109842,42.3625,-71.08822,member
+docked_bike,2023-05-16 14:29:21,2023-05-16 14:44:33,Hyde Square - Barbara St at Centre St,St. Alphonsus St at Tremont St,42.321765,-71.109842,42.333293,-71.101246,member
+docked_bike,2023-05-25 07:26:53,2023-05-25 07:52:34,Williams St at Washington St,Washington St at Fuller St,42.306539,-71.107669,42.281986,-71.071479,casual
+docked_bike,2023-05-31 15:24:34,2023-05-31 15:56:01,Essex St at Dalton Parkway,Mayor Salvo Path at Mill St,42.516223,-70.905535,42.518035,-70.895701,member
+docked_bike,2023-05-23 08:20:50,2023-05-23 08:26:34,Essex St at Dalton Parkway,Mayor Salvo Path at Mill St,42.516223,-70.905535,42.518035,-70.895701,member
+docked_bike,2023-05-29 21:03:32,2023-05-29 21:21:20,Essex St at Dalton Parkway,Mayor Salvo Path at Mill St,42.516223,-70.905535,42.518035,-70.895701,member
+docked_bike,2023-05-30 14:36:34,2023-05-30 14:59:59,Tappan St at Brookline Hills MBTA,Commonwealth Ave at Griggs St,42.33137,-71.126884,42.349225,-71.132753,member
+docked_bike,2023-05-19 13:53:03,2023-05-19 14:14:06,Tappan St at Brookline Hills MBTA,Commonwealth Ave at Griggs St,42.33137,-71.126884,42.349225,-71.132753,member
+docked_bike,2023-05-04 09:14:48,2023-05-04 09:19:28,Hyde Square - Barbara St at Centre St,Stony Brook T Stop,42.321765,-71.109842,42.316966,-71.104374,member
+docked_bike,2023-05-06 16:48:47,2023-05-06 18:33:48,Hyde Square - Barbara St at Centre St,Boylston St at Fairfield St,42.321765,-71.109842,42.348804,-71.082369,casual
+docked_bike,2023-05-21 13:25:10,2023-05-21 13:37:07,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,casual
+docked_bike,2023-05-08 18:58:37,2023-05-08 19:34:33,Williams St at Washington St,Curtis Hall - South St at Centre St,42.306539,-71.107669,42.309054,-71.11543,member
+docked_bike,2023-05-21 20:06:13,2023-05-21 20:13:43,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,casual
+docked_bike,2023-05-13 19:59:44,2023-05-13 20:07:53,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-11 13:51:12,2023-05-11 14:07:16,Tappan St at Brookline Hills MBTA,Brookline Village - Station Street at MBTA,42.33137,-71.126884,42.332744,-71.116267,member
+docked_bike,2023-05-05 10:35:45,2023-05-05 10:53:48,Elm St at White St,Medford Sq - Riverside Ave at River St,42.389524,-71.116941,42.417724,-71.108102,member
+docked_bike,2023-05-30 16:33:15,2023-05-30 16:54:32,Elm St at White St,Medford Sq - Riverside Ave at River St,42.389524,-71.116941,42.417724,-71.108102,member
+docked_bike,2023-05-19 08:23:22,2023-05-19 08:48:13,Hyde Square - Barbara St at Centre St,Cross St at Hanover St,42.321765,-71.109842,42.362811,-71.056067,member
+docked_bike,2023-05-22 09:54:37,2023-05-22 11:32:56,Hyde Square - Barbara St at Centre St,Boylston St at Jersey St,42.321765,-71.109842,42.344651,-71.097325,casual
+docked_bike,2023-05-11 17:12:08,2023-05-11 17:25:07,Tappan St at Brookline Hills MBTA,Harvard Ave at Brainerd Rd,42.33137,-71.126884,42.34953,-71.130228,member
+docked_bike,2023-05-16 18:59:24,2023-05-16 19:25:52,Williams St at Washington St,Harvard Ave at Brainerd Rd,42.306539,-71.107669,42.34953,-71.130228,member
+docked_bike,2023-05-14 16:30:06,2023-05-14 16:46:14,Tappan St at Brookline Hills MBTA,Harvard Ave at Brainerd Rd,42.33137,-71.126884,42.34953,-71.130228,member
+docked_bike,2023-05-31 15:53:21,2023-05-31 16:07:48,Essex St at Dalton Parkway,North St at Liberty Hill Ave,42.516223,-70.905535,42.5299,-70.906143,casual
+docked_bike,2023-05-27 11:21:20,2023-05-27 11:40:48,Hyde Square - Barbara St at Centre St,Boylston St at Jersey St,42.321765,-71.109842,42.344651,-71.097325,casual
+docked_bike,2023-05-27 06:26:02,2023-05-27 06:45:02,Hyde Square - Barbara St at Centre St,Boylston St at Jersey St,42.321765,-71.109842,42.344651,-71.097325,member
+docked_bike,2023-05-16 17:25:04,2023-05-16 17:44:56,Hyde Square - Barbara St at Centre St,Boylston St at Jersey St,42.321765,-71.109842,42.344651,-71.097325,member
+docked_bike,2023-05-03 19:46:59,2023-05-03 20:06:22,Hyde Square - Barbara St at Centre St,Lansdowne T Stop,42.321765,-71.109842,42.347345,-71.100168,member
+docked_bike,2023-05-15 16:57:13,2023-05-15 17:14:09,Hyde Square - Barbara St at Centre St,Lansdowne T Stop,42.321765,-71.109842,42.347345,-71.100168,member
+docked_bike,2023-05-26 16:05:28,2023-05-26 16:21:54,Hyde Square - Barbara St at Centre St,Lansdowne T Stop,42.321765,-71.109842,42.347345,-71.100168,member
+docked_bike,2023-05-06 11:01:01,2023-05-06 11:06:56,Tremont St at W. Dedham St,Harrison Ave at Mullins Way,42.342549,-71.074214,42.345216,-71.06384,member
+docked_bike,2023-05-08 10:38:28,2023-05-08 10:48:44,Park Plaza at Charles St S.,Newbury St at Hereford St,42.351828,-71.067811,42.348717,-71.085954,member
+docked_bike,2023-05-14 12:25:09,2023-05-14 12:56:30,Elm St at White St,Harrison Ave at Mullins Way,42.389524,-71.116941,42.345216,-71.06384,casual
+docked_bike,2023-05-11 18:33:12,2023-05-11 18:49:41,Tremont St at W. Dedham St,Pier 4 Blvd at Autumn Ln,42.342549,-71.074214,42.35021,-71.044671,member
+docked_bike,2023-05-13 20:44:09,2023-05-13 20:55:46,Essex St at Dalton Parkway,Hawthorne Boulevard,42.516223,-70.905535,42.522371,-70.890333,casual
+docked_bike,2023-05-14 08:51:07,2023-05-14 09:58:54,Essex St at Dalton Parkway,Hawthorne Boulevard,42.516223,-70.905535,42.522371,-70.890333,member
+docked_bike,2023-05-07 14:20:22,2023-05-07 14:48:09,Tappan St at Brookline Hills MBTA,Boylston St at Exeter St,42.33137,-71.126884,42.349589,-71.079468,member
+docked_bike,2023-05-25 13:34:40,2023-05-25 13:50:28,Hyde Square - Barbara St at Centre St,Wentworth Institute of Technology - Huntington Ave at Vancouver St,42.321765,-71.109842,42.337586,-71.096271,member
+docked_bike,2023-05-20 22:50:25,2023-05-20 23:05:43,Hyde Square - Barbara St at Centre St,Kenmore Square,42.321765,-71.109842,42.348706,-71.097009,member
+docked_bike,2023-05-26 15:41:02,2023-05-26 16:14:20,Williams St at Washington St,Broadway T Stop,42.306539,-71.107669,42.343049,-71.058034,casual
+docked_bike,2023-05-22 17:12:16,2023-05-22 17:31:43,Hyde Square - Barbara St at Centre St,Wentworth Institute of Technology - Huntington Ave at Vancouver St,42.321765,-71.109842,42.337586,-71.096271,member
+docked_bike,2023-05-24 17:04:39,2023-05-24 17:21:50,Hyde Square - Barbara St at Centre St,Wentworth Institute of Technology - Huntington Ave at Vancouver St,42.321765,-71.109842,42.337586,-71.096271,member
+docked_bike,2023-05-30 17:03:31,2023-05-30 17:16:29,Essex St at Dalton Parkway,Hawthorne Boulevard,42.516223,-70.905535,42.522371,-70.890333,member
+docked_bike,2023-05-11 23:04:51,2023-05-11 23:24:01,Park Plaza at Charles St S.,359 Broadway - Broadway at Fayette Street,42.351828,-71.067811,42.370803,-71.104412,member
+docked_bike,2023-05-20 09:31:13,2023-05-20 10:06:42,Hyde Square - Barbara St at Centre St,Aquarium T Stop - 200 Atlantic Ave,42.321765,-71.109842,42.359912,-71.05143,casual
+docked_bike,2023-05-20 08:11:56,2023-05-20 08:29:42,Hyde Square - Barbara St at Centre St,Washington St at Peters Park,42.321765,-71.109842,42.343033,-71.066887,member
+docked_bike,2023-05-27 08:29:33,2023-05-27 08:44:45,Hyde Square - Barbara St at Centre St,Washington St at Peters Park,42.321765,-71.109842,42.343033,-71.066887,member
+docked_bike,2023-05-27 12:49:22,2023-05-27 13:19:05,Williams St at Washington St,Mass Ave at Albany St,42.306539,-71.107669,42.361358,-71.096703,casual
+docked_bike,2023-05-22 16:18:54,2023-05-22 17:05:31,Williams St at Washington St,NCAAA - Walnut Ave at Crawford St,42.306539,-71.107669,42.316902,-71.091946,casual
+docked_bike,2023-05-22 16:19:56,2023-05-22 17:06:02,Williams St at Washington St,NCAAA - Walnut Ave at Crawford St,42.306539,-71.107669,42.316902,-71.091946,casual
+docked_bike,2023-05-04 17:35:26,2023-05-04 18:01:22,Hood Park,Medford Sq - Riverside Ave at River St,42.380045,-71.073046,42.417724,-71.108102,casual
+docked_bike,2023-05-28 15:23:07,2023-05-28 15:38:00,Hyde Square - Barbara St at Centre St,Landmark Center - Brookline Ave at Park Dr,42.321765,-71.109842,42.343691,-71.102353,member
+docked_bike,2023-05-07 15:17:18,2023-05-07 15:28:00,Elm St at White St,Harvard University Gund Hall at Quincy St / Kirkland St,42.389524,-71.116941,42.376369,-71.114025,casual
+docked_bike,2023-05-10 17:15:39,2023-05-10 17:31:50,Burlington Ave at Brookline Ave,Boylston St at Fairfield St,42.345733,-71.100694,42.348804,-71.082369,member
+docked_bike,2023-05-15 15:47:20,2023-05-15 16:09:31,Tremont St at W. Dedham St,Boylston St at Fairfield St,42.342549,-71.074214,42.348804,-71.082369,member
+docked_bike,2023-05-21 11:16:29,2023-05-21 11:32:56,Hyde Square - Barbara St at Centre St,Commonwealth Ave At Babcock St,42.321765,-71.109842,42.351547,-71.121262,member
+docked_bike,2023-05-14 09:59:16,2023-05-14 10:20:35,Hyde Square - Barbara St at Centre St,Coolidge Corner - Beacon St at Centre St,42.321765,-71.109842,42.341598,-71.123338,member
+docked_bike,2023-05-27 10:07:43,2023-05-27 10:21:36,Hyde Square - Barbara St at Centre St,Coolidge Corner - Beacon St at Centre St,42.321765,-71.109842,42.341598,-71.123338,member
+docked_bike,2023-05-30 10:19:23,2023-05-30 10:30:40,Tappan St at Brookline Hills MBTA,Commonwealth Ave At Babcock St,42.33137,-71.126884,42.351547,-71.121262,casual
+docked_bike,2023-05-24 15:54:08,2023-05-24 16:14:23,Williams St at Washington St,Mt. Hope St at Hyde Park Ave,42.306539,-71.107669,42.284845,-71.118745,casual
+docked_bike,2023-05-15 08:12:52,2023-05-15 08:34:50,Williams St at Washington St,Back Bay T Stop - Dartmouth St at Stuart St,42.306539,-71.107669,42.348074,-71.07657,member
+docked_bike,2023-05-19 10:41:06,2023-05-19 11:01:29,South Boston Library - 646 E Broadway,Cross St at Hanover St,42.335741,-71.03877,42.362811,-71.056067,casual
+docked_bike,2023-05-22 18:53:36,2023-05-22 19:11:50,Hyde Park Ave at Walk Hill St,555 Metropolitan Ave,42.296067,-71.116012,42.2681,-71.11924,casual
+docked_bike,2023-05-31 17:34:12,2023-05-31 18:01:45,Hyde Square - Barbara St at Centre St,Franklin Park Zoo - Franklin Park Rd at Blue Hill Ave,42.321765,-71.109842,42.303469,-71.085347,member
+docked_bike,2023-05-11 12:40:05,2023-05-11 13:29:42,Williams St at Washington St,Cross St at Hanover St,42.306539,-71.107669,42.362811,-71.056067,member
+docked_bike,2023-05-30 18:17:04,2023-05-30 18:23:52,Park Plaza at Charles St S.,Rowes Wharf at Atlantic Ave,42.351828,-71.067811,42.357143,-71.050699,member
+docked_bike,2023-05-29 16:04:12,2023-05-29 16:28:33,South Boston Library - 646 E Broadway,Mugar Way at Beacon St,42.335741,-71.03877,42.355536,-71.072869,casual
+docked_bike,2023-05-29 16:05:00,2023-05-29 16:28:10,South Boston Library - 646 E Broadway,Mugar Way at Beacon St,42.335741,-71.03877,42.355536,-71.072869,casual
+docked_bike,2023-05-22 19:33:09,2023-05-22 19:48:09,South Boston Library - 646 E Broadway,Tremont St at West St,42.335741,-71.03877,42.354979,-71.063348,casual
+docked_bike,2023-05-28 14:12:05,2023-05-28 14:14:51,Park Plaza at Charles St S.,Tremont St at West St,42.351828,-71.067811,42.354979,-71.063348,member
+docked_bike,2023-05-27 19:39:58,2023-05-27 19:52:42,South Boston Library - 646 E Broadway,Tremont St at West St,42.335741,-71.03877,42.354979,-71.063348,casual
+docked_bike,2023-05-01 16:17:08,2023-05-01 16:31:12,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-18 18:49:08,2023-05-18 18:56:16,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-12 12:15:49,2023-05-12 12:26:35,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-28 14:25:17,2023-05-28 16:05:24,Williams St at Washington St,Curtis Hall - South St at Centre St,42.306539,-71.107669,42.309054,-71.11543,casual
+docked_bike,2023-05-04 10:45:47,2023-05-04 11:03:22,Hyde Square - Barbara St at Centre St,Washington St at Lenox St,42.321765,-71.109842,42.335099,-71.079038,member
+docked_bike,2023-05-18 20:01:02,2023-05-18 20:08:09,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,casual
+docked_bike,2023-05-01 16:18:09,2023-05-01 16:31:07,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-12 11:34:43,2023-05-12 12:05:09,Hyde Square - Barbara St at Centre St,Tremont St at West St,42.321765,-71.109842,42.354979,-71.063348,member
+docked_bike,2023-05-29 08:17:55,2023-05-29 08:28:11,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,casual
+docked_bike,2023-05-17 19:56:19,2023-05-17 20:24:00,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,casual
+docked_bike,2023-05-01 16:12:42,2023-05-01 16:35:49,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-11 13:51:53,2023-05-11 14:07:26,Tappan St at Brookline Hills MBTA,Brookline Village - Station Street at MBTA,42.33137,-71.126884,42.332744,-71.116267,casual
+docked_bike,2023-05-04 07:47:45,2023-05-04 07:58:04,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-29 11:16:08,2023-05-29 11:23:35,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-21 15:51:54,2023-05-21 16:28:14,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-01 16:14:09,2023-05-01 16:35:25,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-02 08:12:54,2023-05-02 08:19:30,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-27 19:11:49,2023-05-27 19:44:29,Hyde Square - Barbara St at Centre St,Mugar Way at Beacon St,42.321765,-71.109842,42.355536,-71.072869,casual
+docked_bike,2023-05-17 10:43:19,2023-05-17 10:47:43,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,casual
+docked_bike,2023-05-01 16:13:32,2023-05-01 16:35:37,Hyde Square - Barbara St at Centre St,Curtis Hall - South St at Centre St,42.321765,-71.109842,42.309054,-71.11543,member
+docked_bike,2023-05-03 07:44:01,2023-05-03 07:52:03,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-22 07:35:01,2023-05-22 07:44:21,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-09 07:32:42,2023-05-09 07:47:46,Hyde Square - Barbara St at Centre St,Washington St at Lenox St,42.321765,-71.109842,42.335099,-71.079038,member
+docked_bike,2023-05-05 07:53:27,2023-05-05 08:01:03,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-24 07:43:25,2023-05-24 07:53:02,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-23 07:49:55,2023-05-23 07:57:56,Hyde Square - Barbara St at Centre St,Brookline Village - Station Street at MBTA,42.321765,-71.109842,42.332744,-71.116267,member
+docked_bike,2023-05-27 11:41:23,2023-05-27 12:02:04,Williams St at Washington St,Brookline Village - Station Street at MBTA,42.306539,-71.107669,42.332744,-71.116267,casual

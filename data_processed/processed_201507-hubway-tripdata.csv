@@ -1,0 +1,100 @@
+start_time,end_time,start_station,start_latitude,start_longitude,end_station,end_latitude,end_longitude,bike_id,member_status,birth_year,gender
+2015-07-01 00:02:59,2015-07-01 00:11:07,Stuart St. at Charles St.,42.351146,-71.066289,Boston Medical Center -  East Concord at Harrison Ave,42.336437,-71.073089,609,Subscriber,1994,female
+2015-07-01 00:01:30,2015-07-01 00:05:33,Kendall Street,42.363560158429884,-71.08216792345047,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,724,Customer,1983,male
+2015-07-01 00:00:38,2015-07-01 00:08:34,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Central Square at Mass Ave / Essex St,42.36507,-71.1031,127,Subscriber,1982,male
+2015-07-01 00:01:47,2015-07-01 00:10:13,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,1219,Subscriber,1991,female
+2015-07-01 00:00:56,2015-07-01 00:15:02,Brigham Cir / Huntington Ave,42.334073,-71.105221,JP Center - Centre Street at Myrtle Street,42.313156,-71.11414,71,Subscriber,1983,male
+2015-07-01 00:02:29,2015-07-01 00:18:17,Brigham Cir / Huntington Ave,42.334073,-71.105221,Egleston Square at Columbus Ave,42.315692,-71.098634,128,Subscriber,1978,male
+2015-07-01 00:01:16,2015-07-01 00:12:35,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Kenmore Sq / Comm Ave,42.348706,-71.097009,349,Subscriber,1989,male
+2015-07-01 00:12:39,2015-07-01 00:21:31,Christian Science Plaza,42.343864,-71.085918,BIDMC - Brookline at Burlington St,42.345733,-71.100694,1315,Customer,1982,male
+2015-07-01 00:14:33,2015-07-01 00:23:33,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,922,Subscriber,1979,male
+2015-07-01 00:15:41,2015-07-01 00:25:25,Binney St / Sixth St,42.366095,-71.086388,Beacon St / Mass Ave,42.350851,-71.089886,697,Subscriber,1996,male
+2015-07-01 00:16:09,2015-07-01 00:24:25,Binney St / Sixth St,42.366095,-71.086388,EF - North Point Park,42.369885,-71.069957,65,Subscriber,1983,male
+2015-07-01 00:17:47,2015-07-01 00:34:27,Davis Square,42.396969,-71.123024,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,838,Subscriber,1988,male
+2015-07-01 00:19:20,2015-07-01 00:24:48,Seaport Square - Seaport Blvd. at Boston Wharf,42.351205,-71.043983,Lewis Wharf - Atlantic Ave.,42.363871,-71.050877,870,Customer,1957,male
+2015-07-01 00:20:31,2015-07-01 00:43:56,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,596,Subscriber,1990,male
+2015-07-01 00:25:26,2015-07-01 00:33:41,Boylston / Mass Ave,42.347265,-71.088088,Washington St. at Lenox St.,42.3348756,-71.0790969,1293,Subscriber,1996,male
+2015-07-01 00:27:32,2015-07-01 00:41:07,Boylston / Mass Ave,42.347265,-71.088088,Central Square at Mass Ave / Essex St,42.36507,-71.1031,33,Subscriber,1988,female
+2015-07-01 00:28:29,2015-07-01 00:47:54,Back Bay / South End Station,42.34807412317439,-71.07657015323639,Back Bay / South End Station,42.34807412317439,-71.07657015323639,1339,Subscriber,,
+2015-07-01 00:28:39,2015-07-01 00:48:05,Back Bay / South End Station,42.34807412317439,-71.07657015323639,Back Bay / South End Station,42.34807412317439,-71.07657015323639,248,Subscriber,,
+2015-07-01 00:30:07,2015-07-01 00:53:46,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,Back Bay / South End Station,42.34807412317439,-71.07657015323639,782,Subscriber,,
+2015-07-01 00:30:37,2015-07-01 00:53:17,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,Back Bay / South End Station,42.34807412317439,-71.07657015323639,1025,Subscriber,1995,male
+2015-07-01 00:30:43,2015-07-01 00:53:32,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,Back Bay / South End Station,42.34807412317439,-71.07657015323639,946,Subscriber,,
+2015-07-01 00:31:41,2015-07-01 00:39:24,Seaport Square - Seaport Blvd. at Boston Wharf,42.351205,-71.043983,TD Garden - Causeway at Portal Park #1,42.365942,-71.060515,97,Customer,1987,male
+2015-07-01 00:35:12,2015-07-01 00:37:41,Coolidge Corner - Beacon St @ Centre St,42.341598,-71.123338,Coolidge Corner - Beacon St @ Centre St,42.341598,-71.123338,223,Subscriber,1985,male
+2015-07-01 00:35:42,2015-07-01 00:45:48,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,Boston Public Library - 700 Boylston St.,42.349673,-71.077303,838,Subscriber,1988,male
+2015-07-01 00:36:12,2015-07-01 00:53:27,Binney St / Sixth St,42.366095,-71.086388,TD Garden - Causeway at Portal Park #2,42.366222,-71.059914,274,Subscriber,1986,male
+2015-07-01 00:36:57,2015-07-01 00:46:24,Beacon St / Mass Ave,42.350851,-71.089886,Charles St at Beacon St,42.356052,-71.069849,704,Subscriber,1986,male
+2015-07-01 00:40:11,2015-07-01 00:54:13,Columbus Ave. at Mass. Ave.,42.340799,-71.081572,Columbus Ave. at Mass. Ave.,42.340799,-71.081572,347,Subscriber,1955,female
+2015-07-01 00:40:45,2015-07-01 00:48:34,Beacon St / Mass Ave,42.350851,-71.089886,Prudential Center / Belvidere,42.345959,-71.082578,485,Subscriber,,
+2015-07-01 00:40:52,2015-07-01 00:47:02,Beacon St / Mass Ave,42.350851,-71.089886,Prudential Center / Belvidere,42.345959,-71.082578,445,Subscriber,,
+2015-07-01 00:42:05,2015-07-01 00:52:28,Davis Square,42.396969,-71.123024,Somerville City Hall,42.386844,-71.09812,34,Subscriber,1985,male
+2015-07-01 00:42:17,2015-07-01 01:01:30,Lewis Wharf - Atlantic Ave.,42.363871,-71.050877,Cross St. at Hanover St.,42.362811,-71.056067,92,Subscriber,1988,male
+2015-07-01 00:51:04,2015-07-01 01:02:17,BIDMC - Brookline at Burlington St,42.345733,-71.100694,Columbus Ave. at Mass. Ave.,42.340799,-71.081572,1315,Customer,1982,male
+2015-07-01 00:55:22,2015-07-01 01:00:33,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Central Square at Mass Ave / Essex St,42.36507,-71.1031,679,Customer,1982,male
+2015-07-01 00:57:47,2015-07-01 01:26:39,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Jackson Square T at Centre St,42.322701,-71.099533,325,Subscriber,1986,male
+2015-07-01 00:59:59,2015-07-01 01:12:23,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,140,Subscriber,1996,male
+2015-07-01 01:04:34,2015-07-01 01:07:47,Tremont St / W Newton St,42.341332,-71.076847,Washington St. at Waltham St.,42.341522,-71.068922,595,Subscriber,1969,male
+2015-07-01 01:08:09,2015-07-01 01:38:50,Magoun Square at Trum Field,42.398365,-71.107818,New Balance - 20 Guest St.,42.357402,-71.147782,144,Subscriber,1986,male
+2015-07-01 01:15:20,2015-07-01 01:27:37,Washington St. at Lenox St.,42.3348756,-71.0790969,Washington St. at Lenox St.,42.3348756,-71.0790969,1376,Subscriber,1950,male
+2015-07-01 01:19:49,2015-07-01 01:26:27,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,842,Subscriber,1988,female
+2015-07-01 01:19:58,2015-07-01 01:29:44,Innovation Lab - 125 Western Ave. at Batten Way,42.363732,-71.124565,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,262,Customer,1985,male
+2015-07-01 01:34:04,2015-07-01 01:50:25,Harvard Square at Brattle St / Eliot St,42.373231,-71.120886,Boylston / Mass Ave,42.347265,-71.088088,1137,Subscriber,,
+2015-07-01 01:35:06,2015-07-01 01:45:49,Newbury St / Hereford St,42.348717,-71.085954,Roxbury Crossing Station,42.331184,-71.095171,987,Customer,1991,male
+2015-07-01 01:38:54,2015-07-01 01:45:40,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,262,Subscriber,1988,female
+2015-07-01 01:48:33,2015-07-01 01:51:50,Roxbury Crossing Station,42.331184,-71.095171,Jackson Square T at Centre St,42.322701,-71.099533,987,Customer,1991,male
+2015-07-01 01:55:03,2015-07-01 02:03:49,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,581,Subscriber,1990,male
+2015-07-01 02:05:18,2015-07-01 02:50:02,Charles St at Beacon St,42.356052,-71.069849,Charles St at Beacon St,42.356052,-71.069849,704,Subscriber,,
+2015-07-01 02:07:51,2015-07-01 02:18:26,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Central Square at Mass Ave / Essex St,42.36507,-71.1031,832,Subscriber,1988,female
+2015-07-01 02:09:42,2015-07-01 02:13:09,Kenmore Sq / Comm Ave,42.348706,-71.097009,Landmark Centre,42.343912,-71.102221,349,Customer,1981,female
+2015-07-01 02:11:22,2015-07-01 02:21:57,Mayor Martin J Walsh - 28 State St,42.35892,-71.057629,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,180,Customer,1976,male
+2015-07-01 02:11:35,2015-07-01 02:17:10,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,124,Subscriber,1986,male
+2015-07-01 02:17:52,2015-07-01 02:50:04,Boylston St / Washington St,42.352409,-71.062679,Charles St at Beacon St,42.356052,-71.069849,1052,Subscriber,,
+2015-07-01 02:24:36,2015-07-01 02:38:08,Boylston / Mass Ave,42.347265,-71.088088,Mass Ave at Newmarket Square,42.326599,-71.066498,186,Subscriber,1984,male
+2015-07-01 03:22:16,2015-07-01 03:43:50,Allston Green District - Commonwealth Ave & Griggs St,42.348607,-71.13401,Roxbury Crossing Station,42.331184,-71.095171,419,Subscriber,1991,female
+2015-07-01 03:32:27,2015-07-01 03:40:48,South Station - 700 Atlantic Ave.,42.352175,-71.055547,Mayor Martin J Walsh - 28 State St,42.35892,-71.057629,656,Subscriber,1958,male
+2015-07-01 03:45:25,2015-07-01 03:47:47,Ruggles Station / Columbus Ave.,42.335911,-71.088496,Roxbury Crossing Station,42.331184,-71.095171,383,Customer,1992,male
+2015-07-01 04:23:38,2015-07-01 04:30:49,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,Harvard University Transportation Services - 175 North Harvard St,42.363796,-71.129164,581,Subscriber,1984,male
+2015-07-01 04:28:59,2015-07-01 04:37:08,E. Cottage St at Columbia Rd,42.320561,-71.06198,Boston Medical Center -  East Concord at Harrison Ave,42.336437,-71.073089,968,Subscriber,1989,female
+2015-07-01 04:35:40,2015-07-01 04:51:13,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,South Station - 700 Atlantic Ave.,42.352175,-71.055547,724,Subscriber,1968,male
+2015-07-01 04:50:56,2015-07-01 05:05:12,Washington Square at Washington St. / Beacon St.,42.339335,-71.13493,Harvard University Transportation Services - 175 North Harvard St,42.363796,-71.129164,931,Subscriber,1991,female
+2015-07-01 04:53:22,2015-07-01 05:22:15,Charlestown - Main St at Austin St,42.375603,-71.064608,Harvard University Transportation Services - 175 North Harvard St,42.363796,-71.129164,80,Customer,1988,male
+2015-07-01 05:10:18,2015-07-01 05:29:45,Charlestown - Main St at Austin St,42.375603,-71.064608,Prudential Center / Belvidere,42.345959,-71.082578,241,Customer,1974,female
+2015-07-01 05:17:39,2015-07-01 05:25:15,Packard's Corner - Comm. Ave. at Brighton Ave.,42.352261,-71.123831,Harvard University Transportation Services - 175 North Harvard St,42.363796,-71.129164,1149,Subscriber,,
+2015-07-01 05:17:54,2015-07-01 05:31:31,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,New Balance Store - Boylston at Dartmouth,42.350413,-71.07655,906,Customer,1987,female
+2015-07-01 05:17:56,2015-07-01 05:24:18,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,1372,Customer,1994,female
+2015-07-01 05:18:55,2015-07-01 05:44:27,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,Boston Medical Center -  East Concord at Harrison Ave,42.336437,-71.073089,545,Subscriber,1983,male
+2015-07-01 05:19:23,2015-07-01 05:29:13,Tremont St / W Newton St,42.341332,-71.076847,Charles Circle - Charles St. at Cambridge St.,42.360835,-71.0708399,889,Subscriber,1983,male
+2015-07-01 05:20:14,2015-07-01 05:42:58,Harvard Real Estate - Brighton Mills - 370 Western Ave,42.361667,-71.13802,MIT at Mass Ave / Amherst St,42.3581,-71.093198,964,Customer,1961,male
+2015-07-01 05:23:04,2015-07-01 05:30:16,Back Bay / South End Station,42.34807412317439,-71.07657015323639,Post Office Square,42.356755,-71.055407,329,Customer,1987,male
+2015-07-01 05:26:30,2015-07-01 05:32:17,Tremont St. at Berkeley St.,42.345392,-71.069616,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,1147,Customer,1988,male
+2015-07-01 05:27:35,2015-07-01 05:44:24,E. Cottage St at Columbia Rd,42.320561,-71.06198,Mayor Martin J Walsh - 28 State St,42.35892,-71.057629,1186,Customer,1965,male
+2015-07-01 05:27:46,2015-07-01 05:36:42,Boston Public Library - 700 Boylston St.,42.349673,-71.077303,Cambridge St. at Joy St.,42.361174,-71.065142,925,Subscriber,1978,male
+2015-07-01 05:30:00,2015-07-01 05:36:37,Charlestown - Warren St at Chelsea St,42.371848,-71.060292,Lewis Wharf - Atlantic Ave.,42.363871,-71.050877,382,Customer,1961,male
+2015-07-01 05:30:06,2015-07-01 05:37:25,Jackson Square T at Centre St,42.322701,-71.099533,Northeastern U / North Parking Lot,42.341814,-71.090179,325,Subscriber,,
+2015-07-01 05:31:10,2015-07-01 05:35:06,Columbus Ave. at Mass. Ave.,42.340799,-71.081572,Back Bay / South End Station,42.34807412317439,-71.07657015323639,394,Customer,1987,male
+2015-07-01 05:31:53,2015-07-01 05:43:19,Allston Green District - Commonwealth Ave & Griggs St,42.348607,-71.13401,Longwood Ave / Binney St,42.338629,-71.1065,1371,Subscriber,1984,male
+2015-07-01 05:32:13,2015-07-01 05:40:09,Charles Circle - Charles St. at Cambridge St.,42.360835,-71.0708399,Post Office Square,42.356755,-71.055407,889,Subscriber,1988,female
+2015-07-01 05:32:49,2015-07-01 05:51:55,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,Longwood Ave / Binney St,42.338629,-71.1065,391,Subscriber,1984,male
+2015-07-01 05:33:07,2015-07-01 05:46:30,Lewis Wharf - Atlantic Ave.,42.363871,-71.050877,Dorchester Ave. at Gillette Park,42.344023,-71.057054,45,Customer,1959,female
+2015-07-01 05:34:37,2015-07-01 05:45:13,Beacon St / Mass Ave,42.350851,-71.089886,Charles Circle - Charles St. at Cambridge St.,42.360835,-71.0708399,1262,Subscriber,1987,male
+2015-07-01 05:35:10,2015-07-01 05:47:03,Newbury St / Hereford St,42.348717,-71.085954,Ink Block,42.345901,-71.063187,1132,Subscriber,,
+2015-07-01 05:35:43,2015-07-01 05:40:28,Columbus Ave. at Mass. Ave.,42.340799,-71.081572,Back Bay / South End Station,42.34807412317439,-71.07657015323639,1315,Subscriber,1992,female
+2015-07-01 05:36:42,2015-07-01 05:41:26,Aquarium Station - 200 Atlantic Ave.,42.35977,-71.051601,South Station - 700 Atlantic Ave.,42.352175,-71.055547,465,Customer,1957,male
+2015-07-01 05:37:47,2015-07-01 05:43:11,Aquarium Station - 200 Atlantic Ave.,42.35977,-71.051601,Seaport Square - Seaport Blvd. at Boston Wharf,42.351205,-71.043983,312,Subscriber,,
+2015-07-01 05:38:01,2015-07-01 05:44:20,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,Central Square at Mass Ave / Essex St,42.36507,-71.1031,555,Subscriber,1979,female
+2015-07-01 05:38:43,2015-07-01 05:52:52,Wilson Square,42.385582,-71.113341,Harvard University Transportation Services - 175 North Harvard St,42.363796,-71.129164,634,Subscriber,1992,male
+2015-07-01 05:40:17,2015-07-01 05:48:10,Tremont St / W Newton St,42.341332,-71.076847,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,1008,Customer,1988,male
+2015-07-01 05:41:56,2015-07-01 05:55:59,Tremont St / W Newton St,42.341332,-71.076847,State Street at Channel Center,42.344137,-71.052608,884,Customer,1991,female
+2015-07-01 05:41:55,2015-07-01 05:55:24,Ruggles Station / Columbus Ave.,42.335911,-71.088496,Post Office Square,42.356755,-71.055407,149,Subscriber,1993,male
+2015-07-01 05:43:47,2015-07-01 05:58:57,West Broadway at Dorchester St,42.335693,-71.045859,Tremont St. at Berkeley St.,42.345392,-71.069616,981,Subscriber,1969,female
+2015-07-01 05:44:02,2015-07-01 06:03:17,Washington Square at Washington St. / Beacon St.,42.339335,-71.13493,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,265,Subscriber,1980,male
+2015-07-01 05:44:52,2015-07-01 05:56:43,Central Square at Mass Ave / Essex St,42.36507,-71.1031,New Balance - 20 Guest St.,42.357402,-71.147782,127,Customer,1987,male
+2015-07-01 05:45:50,2015-07-01 05:51:02,Charles St at Beacon St,42.356052,-71.069849,Boston Public Library - 700 Boylston St.,42.349673,-71.077303,1052,Subscriber,,
+2015-07-01 05:46:06,2015-07-01 05:56:29,Newbury St / Hereford St,42.348717,-71.085954,Post Office Square,42.356755,-71.055407,713,Customer,1989,female
+2015-07-01 05:46:11,2015-07-01 05:51:30,Ruggles Station / Columbus Ave.,42.335911,-71.088496,HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.,42.337171,-71.102797,384,Subscriber,1953,male
+2015-07-01 05:48:25,2015-07-01 05:55:04,Beacon St at Washington / Kirkland,42.37842,-71.105668,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,497,Subscriber,1993,male
+2015-07-01 05:49:06,2015-07-01 05:59:40,Tremont St / W Newton St,42.341332,-71.076847,Boylston St / Washington St,42.352409,-71.062679,49,Customer,1965,female
+2015-07-01 05:49:23,2015-07-01 05:57:00,Charles Circle - Charles St. at Cambridge St.,42.360835,-71.0708399,New Balance Store - Boylston at Dartmouth,42.350413,-71.07655,1262,Subscriber,1991,female
+2015-07-01 05:52:02,2015-07-01 05:58:16,Tremont St / W Newton St,42.341332,-71.076847,Boylston St / Berkeley St,42.350989,-71.073644,42,Customer,1981,female
+2015-07-01 05:53:12,2015-07-01 05:58:44,Northeastern U / North Parking Lot,42.341814,-71.090179,HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.,42.337171,-71.102797,131,Subscriber,1986,female

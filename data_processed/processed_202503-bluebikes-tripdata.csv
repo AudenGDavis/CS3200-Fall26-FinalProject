@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2025-03-10 18:26:06.049,2025-03-10 18:32:06.471,Tremont St at Court St,Ink Block - Harrison Ave at Herald St,42.359086,-71.05971,42.345901,-71.063187,member
+electric_bike,2025-03-07 13:10:02.758,2025-03-07 13:14:25.622,Nonantum Library,Washington St at Walnut St,42.36068455768156,-71.20146199598821,42.351458116963016,-71.20764970779419,member
+classic_bike,2025-03-25 07:22:45.941,2025-03-25 07:34:48.096,Berkshire Street at Cambridge Street,Somerville High School & Central Library,42.37207657915397,-71.08995433905875,42.3864,-71.09601,member
+electric_bike,2025-03-28 18:17:33.334,2025-03-28 18:38:16.770,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Main St at Austin St,42.378016114,-71.116912007,42.375603,-71.064608,member
+electric_bike,2025-03-26 17:15:52.644,2025-03-26 17:28:41.233,Washington St at Peters Park,Lansdowne T Stop,42.342958,-71.067052,42.34734473177431,-71.1001680795016,member
+classic_bike,2025-03-28 08:19:56.762,2025-03-28 08:27:44.548,Washington St at Peters Park,Surface Rd at Summer St,42.342958,-71.067052,42.35294569782581,-71.05656400803126,member
+classic_bike,2025-03-04 15:50:26.975,2025-03-04 15:58:36.195,Northern Strand - West St & Wellington Ave,Encore,42.403444,-71.063278,42.39329263225162,-71.0724475979805,casual
+classic_bike,2025-03-29 17:42:18.584,2025-03-29 18:02:34.111,Berkshire Street at Cambridge Street,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.37207657915397,-71.08995433905875,42.351586001198456,-71.04569256305693,member
+electric_bike,2025-03-29 09:17:20.411,2025-03-29 09:25:59.935,Washington St at Peters Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.342949629,-71.067036271,42.351586001198456,-71.04569256305693,member
+classic_bike,2025-03-29 01:06:24.036,2025-03-29 01:12:16.958,Tremont St at Court St,Shawmut Ave at Oak St W,42.359086,-71.05971,42.34854543411198,-71.06559185315746,member
+electric_bike,2025-03-26 07:34:18.409,2025-03-26 07:38:13.285,Day Sq,Gove St at Orleans St,42.379295,-71.027733,42.37057753242139,-71.03558540113227,member
+classic_bike,2025-03-24 07:34:37.351,2025-03-24 07:40:42.205,NCAAA - Walnut Ave at Crawford St,Nubian Square - Bolling Building,42.316902,-71.091946,42.329842993518085,-71.08386572459494,member
+electric_bike,2025-03-17 16:58:50.126,2025-03-17 17:09:13.725,Maverick St at Massport Path,The Eddy - New St at Sumner St,42.36774122306014,-71.0333597474255,42.370744,-71.044201,member
+classic_bike,2025-03-09 12:53:37.272,2025-03-09 13:03:59.788,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-11 18:04:54.524,2025-03-11 19:00:16.797,Boylston St at Exeter St,Copley Square - Dartmouth St at Boylston St,42.349589423682445,-71.0794677917329,42.34992828230057,-71.07739206866427,member
+electric_bike,2025-03-14 22:38:27.514,2025-03-14 22:44:00.134,Boylston St at Exeter St,Ink Block - Harrison Ave at Herald St,42.349589423682445,-71.0794677917329,42.345901,-71.063187,member
+electric_bike,2025-03-31 21:27:22.407,2025-03-31 21:32:44.334,Boylston St at Exeter St,Ink Block - Harrison Ave at Herald St,42.349589423682445,-71.0794677917329,42.345901,-71.063187,member
+electric_bike,2025-03-03 12:44:41.112,2025-03-03 12:53:52.931,Boylston St at Exeter St,Copley Square - Dartmouth St at Boylston St,42.349589423682445,-71.0794677917329,42.34992828230057,-71.07739206866427,member
+electric_bike,2025-03-18 18:04:28.735,2025-03-18 18:32:40.475,NCAAA - Walnut Ave at Crawford St,Copley Square - Dartmouth St at Boylston St,42.316902,-71.091946,42.34992828230057,-71.07739206866427,member
+electric_bike,2025-03-18 18:04:01.551,2025-03-18 18:31:32.618,NCAAA - Walnut Ave at Crawford St,Copley Square - Dartmouth St at Boylston St,42.316902,-71.091946,42.34992828230057,-71.07739206866427,member
+classic_bike,2025-03-22 08:35:40.072,2025-03-22 08:49:11.655,Centre St at W. Roxbury Post Office,Roslindale Village - Washington St,42.286331991127746,-71.15344755369732,42.28630716010807,-71.12820532182013,member
+classic_bike,2025-03-29 08:13:55.691,2025-03-29 08:25:35.935,Centre St at W. Roxbury Post Office,Roslindale Village - Washington St,42.286331991127746,-71.15344755369732,42.28630716010807,-71.12820532182013,member
+electric_bike,2025-03-03 09:06:44.306,2025-03-03 09:19:36.837,Boylston St at Exeter St,Seaport Square - Seaport Blvd at Northern Ave,42.349671125,-71.079359889,42.35148193460858,-71.04436084628105,member
+classic_bike,2025-03-19 23:54:58.932,2025-03-20 00:06:42.076,Porter Square Station,Packard Ave at Powderhouse Blvd,42.387995,-71.119084,42.40449,-71.123413,member
+classic_bike,2025-03-18 09:55:35.608,2025-03-18 10:05:33.062,Porter Square Station,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.387995,-71.119084,42.366426,-71.105495,member
+classic_bike,2025-03-26 07:56:34.834,2025-03-26 08:07:08.745,Porter Square Station,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.387995,-71.119084,42.366426,-71.105495,member
+classic_bike,2025-03-10 08:00:15.168,2025-03-10 08:12:18.667,Porter Square Station,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.387995,-71.119084,42.366426,-71.105495,member
+classic_bike,2025-03-24 10:05:29.684,2025-03-24 10:17:19.202,Porter Square Station,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.387995,-71.119084,42.366426,-71.105495,member
+classic_bike,2025-03-14 10:53:01.809,2025-03-14 11:04:20.964,Porter Square Station,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.387995,-71.119084,42.366426,-71.105495,member
+classic_bike,2025-03-28 07:53:36.538,2025-03-28 08:05:39.866,Porter Square Station,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.387995,-71.119084,42.366426,-71.105495,member
+classic_bike,2025-03-19 16:39:02.062,2025-03-19 17:10:14.843,St Mary's,Arsenal Yards,42.346197076555455,-71.10728681087494,42.36277388549605,-71.15764854490408,member
+classic_bike,2025-03-06 21:09:56.954,2025-03-06 21:27:50.130,Kenmore Square,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.348706,-71.097009,42.366426,-71.105495,member
+electric_bike,2025-03-22 17:45:41.061,2025-03-22 17:59:45.499,Kenmore Square,300 Summer St,42.348706484,-71.096605301,42.349784,-71.048935,member
+classic_bike,2025-03-25 10:54:21.467,2025-03-25 11:02:42.760,Berkshire Street at Cambridge Street,Mass Ave at Albany St,42.37207657915397,-71.08995433905875,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-25 18:41:24.196,2025-03-25 18:54:48.502,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Chestnut St at Poplar St,42.377945,-71.116865,42.377636,-71.085954,member
+classic_bike,2025-03-26 17:50:36.893,2025-03-26 18:04:57.420,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Chestnut St at Poplar St,42.377945,-71.116865,42.377636,-71.085954,member
+classic_bike,2025-03-31 17:55:21.331,2025-03-31 18:06:14.642,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Chestnut St at Poplar St,42.377945,-71.116865,42.377636,-71.085954,member
+classic_bike,2025-03-04 17:43:08.580,2025-03-04 17:57:48.699,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Chestnut St at Poplar St,42.377945,-71.116865,42.377636,-71.085954,member
+classic_bike,2025-03-11 11:55:53.880,2025-03-11 12:00:59.678,Dana Park,Mass Ave at Albany St,42.361780439606044,-71.10809952020645,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-04 12:02:34.296,2025-03-04 12:07:19.654,Dana Park,Mass Ave at Albany St,42.361780439606044,-71.10809952020645,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-27 16:06:00.689,2025-03-27 16:20:19.459,South End Library - Tremont St at W Newton St,Mass Ave at Albany St,42.341332,-71.076847,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-01 15:03:20.073,2025-03-01 15:42:51.822,Danehy Park,Danehy Park at New Street,42.388966,-71.132788,42.389456,-71.139019,member
+classic_bike,2025-03-08 17:46:53.491,2025-03-08 17:57:55.183,Berkshire Street at Cambridge Street,Mass Ave at Albany St,42.37207657915397,-71.08995433905875,42.36135837662249,-71.09670273977825,member
+electric_bike,2025-03-14 11:47:41.992,2025-03-14 12:01:08.059,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Mass Ave at Albany St,42.377945,-71.116865,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-05 19:11:55.722,2025-03-05 19:18:46.458,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.377945,-71.116865,42.366621,-71.114214,member
+classic_bike,2025-03-13 19:38:37.158,2025-03-13 19:45:52.700,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.377945,-71.116865,42.366621,-71.114214,member
+electric_bike,2025-03-16 19:16:06.674,2025-03-16 19:44:49.873,Boylston St at Exeter St,Surface Rd at State Street,42.34969461,-71.079287052,42.359743,-71.052602,casual
+classic_bike,2025-03-11 21:38:19.257,2025-03-11 22:04:38.819,Wentworth Institute of Technology - Huntington Ave at Vancouver St,Mass Ave at Albany St,42.33758601097239,-71.09627097845076,42.36135837662249,-71.09670273977825,casual
+classic_bike,2025-03-23 11:23:24.836,2025-03-23 12:52:40.702,Kenmore Square,Lewis Wharf at Atlantic Ave,42.348706,-71.097009,42.363871,-71.050877,casual
+classic_bike,2025-03-02 11:10:21.917,2025-03-02 11:21:17.733,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,casual
+classic_bike,2025-03-23 20:25:00.461,2025-03-23 20:46:12.873,St Mary's,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.346197076555455,-71.10728681087494,42.366621,-71.114214,casual
+classic_bike,2025-03-24 17:31:38.438,2025-03-24 17:55:08.854,Boylston St at Exeter St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.349589423682445,-71.0794677917329,42.366621,-71.114214,member
+electric_bike,2025-03-31 14:09:42.373,2025-03-31 14:21:56.517,Wentworth Institute of Technology - Huntington Ave at Vancouver St,Mass Ave at Albany St,42.33758601097239,-71.09627097845076,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-27 15:48:56.862,2025-03-27 16:00:58.523,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-06 13:28:13.793,2025-03-06 13:36:31.375,Boylston St at Exeter St,Mass Ave at Albany St,42.349589423682445,-71.0794677917329,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-06 08:27:40.546,2025-03-06 08:37:06.415,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-28 08:25:17.792,2025-03-28 08:35:55.112,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-12 11:57:34.925,2025-03-12 12:06:33.904,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,member
+electric_bike,2025-03-31 11:05:46.081,2025-03-31 11:12:39.690,Kenmore Square,Mass Ave at Albany St,42.3487854,-71.096330643,42.36135837662249,-71.09670273977825,member
+electric_bike,2025-03-27 16:10:42.198,2025-03-27 16:28:30.657,Kenmore Square,Surface Rd at State Street,42.348706,-71.097009,42.359743,-71.052602,member
+electric_bike,2025-03-31 08:42:07.778,2025-03-31 08:51:03.390,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-23 11:26:30.013,2025-03-23 12:52:47.390,Kenmore Square,Lewis Wharf at Atlantic Ave,42.348706,-71.097009,42.363871,-71.050877,casual
+electric_bike,2025-03-20 18:04:37.973,2025-03-20 18:16:14.842,Broadway T Stop,Savin Hill T Stop - S Sydney St at Bay St,42.343014956,-71.057897687,42.3106,-71.0539,casual
+electric_bike,2025-03-10 18:36:46.369,2025-03-10 18:46:02.820,Broadway T Stop,Lewis Wharf at Atlantic Ave,42.343032122,-71.057930708,42.363871,-71.050877,casual
+classic_bike,2025-03-20 18:28:57.883,2025-03-20 18:40:54.879,St Mary's,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.346197076555455,-71.10728681087494,42.366621,-71.114214,member
+electric_bike,2025-03-12 08:53:03.121,2025-03-12 09:01:07.954,Boylston St at Exeter St,Mass Ave at Albany St,42.349656582,-71.079237819,42.36135837662249,-71.09670273977825,member
+classic_bike,2025-03-13 23:42:02.745,2025-03-14 00:07:45.216,Kenmore Square,Mass Ave at Albany St,42.348706,-71.097009,42.36135837662249,-71.09670273977825,casual
+electric_bike,2025-03-26 08:45:01.552,2025-03-26 09:02:31.848,Wentworth Institute of Technology - Huntington Ave at Vancouver St,Seaport Blvd at Sleeper St,42.337491393,-71.096349955,42.35317809186252,-71.04817356923377,member
+electric_bike,2025-03-15 15:25:00.313,2025-03-15 15:33:31.078,Medford Sq - Riverside Ave at River St,Tufts Sq - Main St at Medford St,42.417724,-71.108102,42.401697,-71.106128,member
+electric_bike,2025-03-31 16:24:06.991,2025-03-31 16:39:35.959,NCAAA - Walnut Ave at Crawford St,Four Corners - 157 Washington St,42.316902,-71.091946,42.304127927390155,-71.07929527759552,member
+electric_bike,2025-03-14 16:41:52.477,2025-03-14 16:49:16.443,Harris Park,Northern Strand at Main St,42.41081837243052,-71.08152866385353,42.42386,-71.067793,member
+classic_bike,2025-03-20 18:35:15.842,2025-03-20 18:43:01.758,Boylston St at Exeter St,Mass Ave T Station,42.349589423682445,-71.0794677917329,42.34135615767354,-71.08336953450817,member
+classic_bike,2025-03-09 09:57:46.760,2025-03-09 10:14:26.804,Centre St at W. Roxbury Post Office,Roslindale Village - Washington St,42.286331991127746,-71.15344755369732,42.28630716010807,-71.12820532182013,member
+classic_bike,2025-03-02 15:03:03.529,2025-03-02 15:09:36.143,Porter Square Station,Conway Park - Somerville Avenue,42.387995,-71.119084,42.383638948222654,-71.10853672027588,member
+classic_bike,2025-03-12 16:51:48.578,2025-03-12 16:56:18.196,Porter Square Station,Conway Park - Somerville Avenue,42.387995,-71.119084,42.383638948222654,-71.10853672027588,member
+classic_bike,2025-03-19 15:01:51.672,2025-03-19 15:07:00.744,Porter Square Station,Conway Park - Somerville Avenue,42.387995,-71.119084,42.383638948222654,-71.10853672027588,member
+electric_bike,2025-03-01 09:02:21.790,2025-03-01 09:19:40.307,Boylston St at Exeter St,ID Building West,42.349660873,-71.079375744,42.344796,-71.031614,member
+classic_bike,2025-03-07 10:38:16.149,2025-03-07 10:47:00.596,St Mary's,Lower Cambridgeport at Magazine St / Riverside Rd,42.346197076555455,-71.10728681087494,42.357218503176526,-71.1138716340065,member
+classic_bike,2025-03-14 18:59:50.696,2025-03-14 19:10:37.122,Boylston St at Exeter St,Lansdowne T Stop,42.349589423682445,-71.0794677917329,42.34734473177431,-71.1001680795016,member
+electric_bike,2025-03-04 16:58:19.725,2025-03-04 17:16:07.458,Medford Sq - Riverside Ave at River St,191 Beacon St,42.417724133,-71.10807085,42.38032335045416,-71.10878612855231,member
+electric_bike,2025-03-08 18:23:02.297,2025-03-08 18:37:00.293,Northern Strand - West St & Wellington Ave,Main St at Brooks Park,42.403444,-71.063278,42.411709,-71.110444,member
+electric_bike,2025-03-31 19:08:32.761,2025-03-31 19:34:17.166,Somerville City Hall Annex,Seaport Hotel - Congress St at Seaport Ln,42.39189811591863,-71.09745375830244,42.34881026188269,-71.04167744055303,member
+classic_bike,2025-03-19 20:45:57.952,2025-03-19 20:56:34.993,Boylston St at Exeter St,Forsyth St at Huntington Ave,42.349589423682445,-71.0794677917329,42.339202,-71.090511,member
+classic_bike,2025-03-03 19:57:55.988,2025-03-03 20:07:56.640,Boylston St at Exeter St,Forsyth St at Huntington Ave,42.349589423682445,-71.0794677917329,42.339202,-71.090511,member
+classic_bike,2025-03-31 07:28:37.377,2025-03-31 07:47:59.279,NCAAA - Walnut Ave at Crawford St,Forsyth St at Huntington Ave,42.316902,-71.091946,42.339202,-71.090511,member
+electric_bike,2025-03-11 15:26:23.531,2025-03-11 15:30:52.921,Medford Sq - Riverside Ave at River St,Main St at Brooks Park,42.417724,-71.108102,42.411709,-71.110444,member
+classic_bike,2025-03-20 18:47:48.047,2025-03-20 18:52:00.711,Medford Sq - Riverside Ave at River St,Main St at Brooks Park,42.417724,-71.108102,42.411709,-71.110444,member
+classic_bike,2025-03-18 09:15:45.385,2025-03-18 09:21:38.514,Medford Sq - Riverside Ave at River St,Main St at Brooks Park,42.417724,-71.108102,42.411709,-71.110444,member
+classic_bike,2025-03-28 19:09:44.755,2025-03-28 19:27:37.885,NCAAA - Walnut Ave at Crawford St,Forsyth St at Huntington Ave,42.316902,-71.091946,42.339202,-71.090511,casual
+classic_bike,2025-03-22 21:39:21.492,2025-03-22 21:56:35.837,NCAAA - Walnut Ave at Crawford St,Parker St at Huntington Ave,42.316902,-71.091946,42.3384884941905,-71.09261138044758,casual
+electric_bike,2025-03-22 22:40:23.691,2025-03-22 23:21:18.384,Medford Sq - Riverside Ave at River St,Parker St at Huntington Ave,42.417724,-71.108102,42.3384884941905,-71.09261138044758,casual
+classic_bike,2025-03-16 13:50:47.197,2025-03-16 14:10:41.423,Medford Sq - Riverside Ave at River St,Somerville City Hall,42.417724,-71.108102,42.386844,-71.09812,member
+classic_bike,2025-03-10 09:43:05.145,2025-03-10 10:00:01.444,Porter Square Station,Cambridge St - at Columbia St / Webster Ave,42.387995,-71.119084,42.372969,-71.094445,member
+classic_bike,2025-03-02 11:56:04.828,2025-03-02 12:19:24.578,Berkshire Street at Cambridge Street,175 N Harvard St,42.37207657915397,-71.08995433905875,42.364474565180565,-71.12840831285212,member
+electric_bike,2025-03-11 08:48:51.243,2025-03-11 08:59:00.511,Porter Square Station,Cambridge St - at Columbia St / Webster Ave,42.388052344,-71.11908102,42.372969,-71.094445,member
+classic_bike,2025-03-07 16:26:02.444,2025-03-07 16:28:03.394,Berkshire Street at Cambridge Street,Cambridge St - at Columbia St / Webster Ave,42.37207657915397,-71.08995433905875,42.372969,-71.094445,member
+classic_bike,2025-03-07 12:53:18.407,2025-03-07 13:06:04.399,Porter Square Station,Cambridge St - at Columbia St / Webster Ave,42.387995,-71.119084,42.372969,-71.094445,member
+electric_bike,2025-03-08 22:59:20.480,2025-03-08 23:04:52.352,Porter Square Station,191 Beacon St,42.387995,-71.119084,42.38032335045416,-71.10878612855231,member
+electric_bike,2025-03-24 21:20:44.628,2025-03-24 21:26:11.162,Porter Square Station,191 Beacon St,42.388032675,-71.119081259,42.38032335045416,-71.10878612855231,member

@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2024-09-29 09:33:59.648,2024-09-29 09:38:54.194,MLK Blvd at Washington St,NCAAA - Walnut Ave at Crawford St,42.32143814183195,-71.09126061201096,42.316902,-71.091946,member
+classic_bike,2024-09-11 17:55:35.235,2024-09-11 18:10:33.662,Kendall T,Conway Park - Somerville Avenue,42.362427842912396,-71.08495473861694,42.383638948222654,-71.10853672027588,member
+classic_bike,2024-09-12 16:53:38.718,2024-09-12 17:10:49.625,One Broadway / Kendall Sq at Main St / 3rd St,Mass Ave T Station,42.36224178650923,-71.0831107199192,42.34135615767354,-71.08336953450817,member
+electric_bike,2024-09-15 18:36:23.819,2024-09-15 18:43:14.393,MLK Blvd at Washington St,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,42.32143814183195,-71.09126061201096,42.325333,-71.075354,casual
+classic_bike,2024-09-04 15:15:11.680,2024-09-04 15:23:11.451,One Broadway / Kendall Sq at Main St / 3rd St,Nashua Street at Red Auerbach Way,42.36224178650923,-71.0831107199192,42.365673,-71.064263,casual
+electric_bike,2024-09-09 07:15:15.312,2024-09-09 07:33:54.514,One Broadway / Kendall Sq at Main St / 3rd St,Nashua Street at Red Auerbach Way,42.362163305,-71.083411098,42.365673,-71.064263,member
+classic_bike,2024-09-03 15:08:10.362,2024-09-03 15:25:57.586,One Broadway / Kendall Sq at Main St / 3rd St,Soldiers Field Park - 111 Western Ave,42.36224178650923,-71.0831107199192,42.364263440638524,-71.1182756971175,member
+electric_bike,2024-09-12 14:38:44.825,2024-09-12 14:52:17.646,Kendall T,Soldiers Field Park - 111 Western Ave,42.362356782,-71.085415602,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-12 15:04:35.154,2024-09-12 15:20:56.157,One Broadway / Kendall Sq at Main St / 3rd St,Soldiers Field Park - 111 Western Ave,42.36224178650923,-71.0831107199192,42.364263440638524,-71.1182756971175,casual
+electric_bike,2024-09-03 14:14:59.335,2024-09-03 14:22:06.198,Kendall T,Nashua Street at Red Auerbach Way,42.362427842912396,-71.08495473861694,42.365673,-71.064263,member
+classic_bike,2024-09-03 16:51:24.193,2024-09-03 17:08:41.674,Kendall T,Commonwealth Ave at Agganis Way,42.362427842912396,-71.08495473861694,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-24 16:09:04.933,2024-09-24 16:33:55.277,Kendall T,Ryan Playground - Dorchester Ave at Harbor View St,42.362427842912396,-71.08495473861694,42.317642,-71.056664,member
+classic_bike,2024-09-17 20:28:28.182,2024-09-17 20:46:06.787,Ames St at Main St,Commonwealth Ave at Agganis Way,42.3625,-71.08822,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-09 21:16:33.344,2024-09-09 21:32:30.215,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+electric_bike,2024-09-17 19:06:13.438,2024-09-17 19:26:51.531,Kendall T,Commonwealth Ave at Agganis Way,42.362427842912396,-71.08495473861694,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-30 17:02:49.130,2024-09-30 17:12:47.007,Kendall T,Nashua Street at Red Auerbach Way,42.362427842912396,-71.08495473861694,42.365673,-71.064263,casual
+classic_bike,2024-09-17 09:47:29.137,2024-09-17 09:59:41.449,Kendall T,Soldiers Field Park - 111 Western Ave,42.362427842912396,-71.08495473861694,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-18 13:46:27.417,2024-09-18 13:49:21.168,Cambridge St at Joy St,Nashua Street at Red Auerbach Way,42.36125721646537,-71.06528744101524,42.365673,-71.064263,member
+electric_bike,2024-09-10 18:53:11.806,2024-09-10 19:10:21.662,High St at Cypress St,Uphams Corner T Stop - Magnolia St at Dudley St,42.32453537,-71.121145964,42.318697341722434,-71.0697814822197,casual
+classic_bike,2024-09-25 14:46:17.231,2024-09-25 14:54:00.880,Morgan Ave at North First St,Nashua Street at Red Auerbach Way,42.37197725963389,-71.07585847383234,42.365673,-71.064263,casual
+electric_bike,2024-09-23 18:41:45.794,2024-09-23 18:58:44.196,Harrison Ave at Mullins Way,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,42.34521562115022,-71.0638403149278,42.325333,-71.075354,casual
+electric_bike,2024-09-04 19:03:43.692,2024-09-04 19:26:08.885,Morgan Ave at North First St,Commonwealth Ave at Agganis Way,42.372223854,-71.076139212,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-02 21:18:25.055,2024-09-02 21:38:08.397,Newbury St at Hereford St,Commonwealth Ave at Agganis Way,42.348717,-71.085954,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-11 17:22:04.582,2024-09-11 17:37:29.727,Ames St at Broadway,Commonwealth Ave at Agganis Way,42.3636929,-71.0875672,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-27 13:44:55.736,2024-09-27 14:02:22.628,Newbury St at Hereford St,Commonwealth Ave at Agganis Way,42.348717,-71.085954,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-16 17:54:22.448,2024-09-16 18:13:02.190,Somerville City Hall Annex,Nashua Street at Red Auerbach Way,42.39189811591863,-71.09745375830244,42.365673,-71.064263,member
+classic_bike,2024-09-24 08:23:46.625,2024-09-24 09:02:11.944,Somerville City Hall Annex,Commonwealth Ave at Agganis Way,42.39189811591863,-71.09745375830244,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-23 21:00:03.392,2024-09-23 21:09:23.320,Lower Cambridgeport at Magazine St / Riverside Rd,Soldiers Field Park - 111 Western Ave,42.357218503176526,-71.1138716340065,42.364263440638524,-71.1182756971175,casual
+classic_bike,2024-09-09 09:05:01.036,2024-09-09 09:21:00.991,Lower Cambridgeport at Magazine St / Riverside Rd,Soldiers Field Park - 111 Western Ave,42.357218503176526,-71.1138716340065,42.364263440638524,-71.1182756971175,casual
+electric_bike,2024-09-13 12:18:42.264,2024-09-13 12:26:15.301,Arch St at Franklin St,Nashua Street at Red Auerbach Way,42.355335019412564,-71.0582291708306,42.365673,-71.064263,casual
+classic_bike,2024-09-05 17:53:47.100,2024-09-05 18:01:04.720,Arch St at Franklin St,Nashua Street at Red Auerbach Way,42.355335019412564,-71.0582291708306,42.365673,-71.064263,member
+classic_bike,2024-09-27 18:09:23.677,2024-09-27 19:29:45.240,Bennington St at Constitution Beach,Nashua Street at Red Auerbach Way,42.385223935870535,-71.01063068965232,42.365673,-71.064263,casual
+classic_bike,2024-09-13 18:32:04.231,2024-09-13 18:41:45.235,Lower Cambridgeport at Magazine St / Riverside Rd,Commonwealth Ave at Agganis Way,42.357218503176526,-71.1138716340065,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-04 08:18:26.406,2024-09-04 08:24:08.833,Lower Cambridgeport at Magazine St / Riverside Rd,Commonwealth Ave at Agganis Way,42.357218503176526,-71.1138716340065,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-19 18:20:36.137,2024-09-19 18:27:18.614,Lower Cambridgeport at Magazine St / Riverside Rd,Commonwealth Ave at Agganis Way,42.357218503176526,-71.1138716340065,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-09 07:59:38.878,2024-09-09 08:12:59.265,Dorchester Ave at King St,Ryan Playground - Dorchester Ave at Harbor View St,42.291718,-71.062571,42.317642,-71.056664,member
+classic_bike,2024-09-10 17:08:27.787,2024-09-10 17:39:17.314,Arch St at Franklin St,Soldiers Field Park - 111 Western Ave,42.355335019412564,-71.0582291708306,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-13 10:12:39.763,2024-09-13 10:19:49.072,Lower Cambridgeport at Magazine St / Riverside Rd,Soldiers Field Park - 111 Western Ave,42.357218503176526,-71.1138716340065,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-13 16:30:26.951,2024-09-13 17:01:04.016,Ames St at Main St,Soldiers Field Park - 111 Western Ave,42.3625,-71.08822,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-04 17:27:47.507,2024-09-04 17:45:09.096,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+classic_bike,2024-09-13 17:54:27.927,2024-09-13 18:25:06.927,Ames St at Main St,Soldiers Field Park - 111 Western Ave,42.3625,-71.08822,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-09 14:41:51.169,2024-09-09 14:52:50.405,Kendall T,Nashua Street at Red Auerbach Way,42.362427842912396,-71.08495473861694,42.365673,-71.064263,member
+classic_bike,2024-09-20 11:36:21.066,2024-09-20 11:46:26.188,One Memorial Drive,Nashua Street at Red Auerbach Way,42.361619320766856,-71.0804355052096,42.365673,-71.064263,member
+classic_bike,2024-09-25 16:53:01.123,2024-09-25 17:08:37.062,Ames St at Main St,Commonwealth Ave at Agganis Way,42.3625,-71.08822,42.35169201885973,-71.11903488636017,member
+electric_bike,2024-09-17 16:54:30.094,2024-09-17 17:07:32.561,St. Alphonsus St at Tremont St,Uphams Corner T Stop - Magnolia St at Dudley St,42.33329254719182,-71.10124647617339,42.318697341722434,-71.0697814822197,member
+classic_bike,2024-09-18 17:17:48.514,2024-09-18 17:31:30.830,St. Alphonsus St at Tremont St,Uphams Corner T Stop - Magnolia St at Dudley St,42.33329254719182,-71.10124647617339,42.318697341722434,-71.0697814822197,member
+electric_bike,2024-09-23 19:39:08.966,2024-09-23 19:47:45.675,St. Alphonsus St at Tremont St,Uphams Corner T Stop - Magnolia St at Dudley St,42.33329254719182,-71.10124647617339,42.318697341722434,-71.0697814822197,member
+electric_bike,2024-09-28 08:58:45.716,2024-09-28 09:15:16.093,Washington St at Fuller St,Ryan Playground - Dorchester Ave at Harbor View St,42.281986277339136,-71.07147924620222,42.317642,-71.056664,casual
+classic_bike,2024-09-13 15:59:26.789,2024-09-13 16:11:09.892,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+classic_bike,2024-09-27 17:14:09.309,2024-09-27 17:22:53.265,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+electric_bike,2024-09-06 16:07:05.804,2024-09-06 16:21:50.254,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+classic_bike,2024-09-09 17:59:07.976,2024-09-09 18:26:24.231,Ames St at Main St,Commonwealth Ave at Agganis Way,42.3625,-71.08822,42.35169201885973,-71.11903488636017,member
+electric_bike,2024-09-26 15:43:48.378,2024-09-26 15:54:13.369,Ames St at Main St,Nashua Street at Red Auerbach Way,42.36242187,-71.088607907,42.365673,-71.064263,member
+electric_bike,2024-09-03 08:20:33.466,2024-09-03 08:30:28.905,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+electric_bike,2024-09-15 09:36:20.049,2024-09-15 09:43:41.666,One Memorial Drive,Nashua Street at Red Auerbach Way,42.361619320766856,-71.0804355052096,42.365673,-71.064263,member
+classic_bike,2024-09-16 18:20:41.517,2024-09-16 18:39:54.727,Ames St at Main St,Commonwealth Ave at Agganis Way,42.3625,-71.08822,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-23 18:16:38.771,2024-09-23 18:40:09.468,Ames St at Main St,Commonwealth Ave at Agganis Way,42.3625,-71.08822,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-16 18:21:14.142,2024-09-16 18:41:29.004,Ames St at Main St,Commonwealth Ave at Agganis Way,42.3625,-71.08822,42.35169201885973,-71.11903488636017,member
+electric_bike,2024-09-04 15:37:48.668,2024-09-04 15:47:40.674,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+electric_bike,2024-09-10 08:58:03.104,2024-09-10 09:09:49.516,Ames St at Main St,Soldiers Field Park - 111 Western Ave,42.3625,-71.08822,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-26 16:14:54.069,2024-09-26 16:21:12.745,One Memorial Drive,Nashua Street at Red Auerbach Way,42.361619320766856,-71.0804355052096,42.365673,-71.064263,member
+classic_bike,2024-09-10 18:28:17.094,2024-09-10 18:43:50.500,Ames St at Main St,Soldiers Field Park - 111 Western Ave,42.3625,-71.08822,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-11 16:27:46.707,2024-09-11 16:42:08.010,Ames St at Main St,Nashua Street at Red Auerbach Way,42.3625,-71.08822,42.365673,-71.064263,member
+classic_bike,2024-09-20 19:08:12.976,2024-09-20 19:24:09.247,Ames St at Main St,Commonwealth Ave at Agganis Way,42.3625,-71.08822,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-09 16:05:28.175,2024-09-09 16:13:37.104,One Memorial Drive,Nashua Street at Red Auerbach Way,42.361619320766856,-71.0804355052096,42.365673,-71.064263,member
+classic_bike,2024-09-24 16:00:21.203,2024-09-24 16:11:57.896,One Memorial Drive,Nashua Street at Red Auerbach Way,42.361619320766856,-71.0804355052096,42.365673,-71.064263,member
+electric_bike,2024-09-18 16:03:29.500,2024-09-18 16:16:48.376,Ames St at Main St,Soldiers Field Park - 111 Western Ave,42.362375259,-71.088623166,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-22 11:51:55.289,2024-09-22 12:06:56.561,St. Alphonsus St at Tremont St,Commonwealth Ave at Agganis Way,42.33329254719182,-71.10124647617339,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-22 17:23:29.858,2024-09-22 17:33:17.330,Ames St at Main St,Soldiers Field Park - 111 Western Ave,42.3625,-71.08822,42.364263440638524,-71.1182756971175,casual
+electric_bike,2024-09-19 09:31:30.993,2024-09-19 09:44:14.626,Ames St at Main St,Soldiers Field Park - 111 Western Ave,42.3625,-71.08822,42.364263440638524,-71.1182756971175,member
+electric_bike,2024-09-13 17:49:56.718,2024-09-13 18:09:06.896,St. Alphonsus St at Tremont St,Ryan Playground - Dorchester Ave at Harbor View St,42.333313227,-71.101241112,42.317642,-71.056664,member
+classic_bike,2024-09-20 12:46:31.814,2024-09-20 13:07:26.713,Massachusetts Ave at Columbus Ave,Commonwealth Ave at Agganis Way,42.340835,-71.0816197,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-06 10:33:08.563,2024-09-06 11:05:20.009,Massachusetts Ave at Columbus Ave,Soldiers Field Park - 111 Western Ave,42.340835,-71.0816197,42.364263440638524,-71.1182756971175,casual
+classic_bike,2024-09-04 09:00:57.191,2024-09-04 09:27:35.835,Washington St at Waltham St,Soldiers Field Park - 111 Western Ave,42.341574718737476,-71.06890439987183,42.364263440638524,-71.1182756971175,casual
+classic_bike,2024-09-14 02:30:58.008,2024-09-14 02:45:03.619,Prudential Center - 101 Huntington Ave,Commonwealth Ave at Agganis Way,42.34652003998412,-71.08065776545118,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-24 18:49:03.887,2024-09-24 18:54:22.245,Cambridge Crossing at North First Street,Nashua Street at Red Auerbach Way,42.371141,-71.076198,42.365673,-71.064263,casual
+electric_bike,2024-09-20 17:37:11.088,2024-09-20 17:48:45.652,Washington St at Waltham St,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,42.341451049,-71.068887711,42.325333,-71.075354,member
+classic_bike,2024-09-28 11:47:16.450,2024-09-28 12:12:09.990,Massachusetts Ave at Columbus Ave,Nashua Street at Red Auerbach Way,42.340835,-71.0816197,42.365673,-71.064263,member
+classic_bike,2024-09-25 17:03:13.137,2024-09-25 17:26:46.885,Harrison Ave at Bennet St,Commonwealth Ave at Agganis Way,42.34942609892521,-71.06209959843909,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-02 14:15:28.879,2024-09-02 14:48:46.990,Harrison Ave at Bennet St,Soldiers Field Park - 111 Western Ave,42.34942609892521,-71.06209959843909,42.364263440638524,-71.1182756971175,member
+classic_bike,2024-09-30 07:45:00.244,2024-09-30 07:49:45.130,Cambridge Crossing at North First Street,Nashua Street at Red Auerbach Way,42.371141,-71.076198,42.365673,-71.064263,member
+classic_bike,2024-09-14 11:30:18.243,2024-09-14 11:47:50.060,Prudential Center - 101 Huntington Ave,Commonwealth Ave at Agganis Way,42.34652003998412,-71.08065776545118,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-03 16:32:07.946,2024-09-03 17:50:36.627,Prudential Center - 101 Huntington Ave,Soldiers Field Park - 111 Western Ave,42.34652003998412,-71.08065776545118,42.364263440638524,-71.1182756971175,casual
+classic_bike,2024-09-19 16:11:17.732,2024-09-19 16:27:31.388,Prudential Center - 101 Huntington Ave,Nashua Street at Red Auerbach Way,42.34652003998412,-71.08065776545118,42.365673,-71.064263,member
+electric_bike,2024-09-25 11:37:59.717,2024-09-25 11:52:08.286,Massachusetts Ave at Columbus Ave,Commonwealth Ave at Agganis Way,42.340809941,-71.081335187,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-06 17:45:56.335,2024-09-06 17:59:34.141,Prudential Center - 101 Huntington Ave,Nashua Street at Red Auerbach Way,42.34652003998412,-71.08065776545118,42.365673,-71.064263,member
+electric_bike,2024-09-17 08:38:55.814,2024-09-17 08:51:40.277,Prudential Center - 101 Huntington Ave,Nashua Street at Red Auerbach Way,42.34652003998412,-71.08065776545118,42.365673,-71.064263,member
+classic_bike,2024-09-16 18:07:16.512,2024-09-16 18:17:49.556,Cambridge Crossing at North First Street,Nashua Street at Red Auerbach Way,42.371141,-71.076198,42.365673,-71.064263,member
+classic_bike,2024-09-19 15:07:31.159,2024-09-19 15:23:11.281,Prudential Center - 101 Huntington Ave,Nashua Street at Red Auerbach Way,42.34652003998412,-71.08065776545118,42.365673,-71.064263,member
+electric_bike,2024-09-24 22:55:45.286,2024-09-24 23:05:12.501,Ames St at Main St,Commonwealth Ave at Agganis Way,42.362245917,-71.088197708,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-03 19:11:12.706,2024-09-03 19:17:53.319,One Broadway / Kendall Sq at Main St / 3rd St,Nashua Street at Red Auerbach Way,42.36224178650923,-71.0831107199192,42.365673,-71.064263,member
+classic_bike,2024-09-05 20:17:19.148,2024-09-05 20:33:46.162,Newbury St at Hereford St,Commonwealth Ave at Agganis Way,42.348717,-71.085954,42.35169201885973,-71.11903488636017,member
+classic_bike,2024-09-20 14:50:54.444,2024-09-20 15:11:13.757,Newbury St at Hereford St,Ryan Playground - Dorchester Ave at Harbor View St,42.348717,-71.085954,42.317642,-71.056664,casual
+electric_bike,2024-09-05 12:16:20.500,2024-09-05 12:25:17.343,Ames St at Broadway,Soldiers Field Park - 111 Western Ave,42.3636929,-71.0875672,42.364263440638524,-71.1182756971175,casual
+electric_bike,2024-09-04 23:07:19.168,2024-09-04 23:20:34.743,Newbury St at Hereford St,Commonwealth Ave at Agganis Way,42.348717,-71.085954,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-04 21:06:29.792,2024-09-04 21:20:36.445,Newbury St at Hereford St,Commonwealth Ave at Agganis Way,42.348717,-71.085954,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-02 16:44:26.480,2024-09-02 16:57:34.743,Newbury St at Hereford St,Commonwealth Ave at Agganis Way,42.348717,-71.085954,42.35169201885973,-71.11903488636017,casual
+classic_bike,2024-09-02 18:21:56.059,2024-09-02 18:41:03.076,Newbury St at Hereford St,Soldiers Field Park - 111 Western Ave,42.348717,-71.085954,42.364263440638524,-71.1182756971175,casual
+electric_bike,2024-09-02 16:10:26.214,2024-09-02 16:28:56.502,High St at Cypress St,Uphams Corner T Stop - Magnolia St at Dudley St,42.324499011,-71.121325254,42.318697341722434,-71.0697814822197,casual

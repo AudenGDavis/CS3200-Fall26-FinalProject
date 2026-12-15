@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2024-06-27 15:40:33.729,2024-06-27 15:44:55.420,Cambridge Main Library at Broadway / Trowbridge St,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.373379,-71.111075,42.366426,-71.105495,member
+classic_bike,2024-06-23 10:15:12.915,2024-06-23 10:22:34.652,Cambridge Main Library at Broadway / Trowbridge St,Harvard Square at Brattle St / Eliot St,42.373379,-71.111075,42.373328798874056,-71.12098601080106,member
+classic_bike,2024-06-21 08:49:22.787,2024-06-21 08:59:18.465,Cambridge Main Library at Broadway / Trowbridge St,Galileo Galilei Way at Fulkerson St/Binney St,42.373379,-71.111075,42.3664204,-71.0885418,member
+classic_bike,2024-06-13 19:47:23.335,2024-06-13 19:56:53.372,O'Brien Highway at First Street,Cambridge Dept. of Public Works -147 Hampshire St.,42.370982,-71.076638,42.37119727759414,-71.09759867191315,member
+classic_bike,2024-06-07 17:20:19.809,2024-06-07 17:28:43.494,Cambridge Main Library at Broadway / Trowbridge St,Mass Ave at Albany St,42.373379,-71.111075,42.36135837662249,-71.09670273977825,member
+classic_bike,2024-06-24 07:49:14.232,2024-06-24 08:04:20.307,Cambridge Main Library at Broadway / Trowbridge St,Blossom St at Charles St,42.373379,-71.111075,42.36435589027983,-71.0695936904267,member
+classic_bike,2024-06-15 13:15:43.332,2024-06-15 14:26:10.407,O'Brien Highway at First Street,Mugar Way at Beacon St,42.370982,-71.076638,42.355536284897084,-71.07286870479584,member
+classic_bike,2024-06-22 18:14:58.679,2024-06-22 18:39:58.462,Cambridge Main Library at Broadway / Trowbridge St,Tremont St at West St,42.373379,-71.111075,42.354979,-71.063348,member
+classic_bike,2024-06-29 21:48:33.838,2024-06-29 21:56:09.616,O'Brien Highway at First Street,Nashua Street at Red Auerbach Way,42.370982,-71.076638,42.365673,-71.064263,member
+classic_bike,2024-06-17 23:56:18.274,2024-06-18 00:03:00.797,O'Brien Highway at First Street,Nashua Street at Red Auerbach Way,42.370982,-71.076638,42.365673,-71.064263,casual
+electric_bike,2024-06-18 10:01:18.327,2024-06-18 10:10:44.421,Cambridge Main Library at Broadway / Trowbridge St,Ames St at Main St,42.373414993,-71.111202598,42.3625,-71.08822,member
+classic_bike,2024-06-20 08:23:56.510,2024-06-20 08:26:51.016,Linear Park - Mass. Ave. at Cameron Ave. ,Davis Square,42.397828,-71.130516,42.396969,-71.123024,member
+classic_bike,2024-06-05 17:14:25.451,2024-06-05 17:18:10.805,Linear Park - Mass. Ave. at Cameron Ave. ,Davis Square,42.397828,-71.130516,42.396969,-71.123024,member
+electric_bike,2024-06-05 08:52:58.234,2024-06-05 09:01:57.574,Huntington Ave at Mass Art,Deerfield St at Commonwealth Ave,42.336463451,-71.098884702,42.34924376955301,-71.09728209692548,member
+classic_bike,2024-06-05 21:10:21.124,2024-06-05 21:24:06.079,Tremont St at E Berkeley St,Colleges of the Fenway - Fenway at Avenue Louis Pasteur,42.345392,-71.069616,42.34011512249236,-71.10061883926392,member
+classic_bike,2024-06-18 22:15:32.648,2024-06-18 22:57:44.105,Huntington Ave at Mass Art,Huntington Ave at Mass Art,42.336585554561154,-71.0988699646623,42.336585554561154,-71.0988699646623,casual
+classic_bike,2024-06-17 20:48:32.522,2024-06-17 21:00:20.466,Cambridge Main Library at Broadway / Trowbridge St,Wilson Square,42.373379,-71.111075,42.38567578752914,-71.11412136298895,member
+classic_bike,2024-06-01 11:00:46.146,2024-06-01 11:04:31.779,Galileo Galilei Way at Main Street,MIT at Mass Ave / Amherst St,42.363003781560096,-71.08974037706501,42.3581,-71.093198,member
+classic_bike,2024-06-06 09:35:38.072,2024-06-06 09:38:18.253,Galileo Galilei Way at Main Street,MIT Carleton St at Amherst St,42.363003781560096,-71.08974037706501,42.36054174140606,-71.08669817447662,member
+electric_bike,2024-06-29 18:28:54.917,2024-06-29 18:43:21.742,Linear Park - Mass. Ave. at Cameron Ave. ,Arsenal Yards,42.397777796,-71.130286217,42.36277388549605,-71.15764854490408,member
+electric_bike,2024-06-22 13:37:25.693,2024-06-22 14:08:31.318,Tremont St at E Berkeley St,Green Street T Stop - Green St at Amory St,42.345486045,-71.06962359,42.310579,-71.107341,casual
+classic_bike,2024-06-27 09:44:18.544,2024-06-27 09:54:56.769,Cambridge Main Library at Broadway / Trowbridge St,Kendall T,42.373379,-71.111075,42.362427842912396,-71.08495473861694,member
+classic_bike,2024-06-10 16:02:18.957,2024-06-10 16:13:40.476,Cambridge Main Library at Broadway / Trowbridge St,Mass Ave at Hadley/Walden,42.373379,-71.111075,42.39120971915856,-71.12260755160605,casual
+classic_bike,2024-06-08 12:18:38.943,2024-06-08 12:30:56.251,Cambridge Main Library at Broadway / Trowbridge St,One Broadway / Kendall Sq at Main St / 3rd St,42.373379,-71.111075,42.36224178650923,-71.0831107199192,member
+classic_bike,2024-06-05 13:19:53.728,2024-06-05 13:26:52.606,Tremont St at E Berkeley St,Harrison Ave at Bennet St,42.345392,-71.069616,42.34942609892521,-71.06209959843909,member
+classic_bike,2024-06-15 12:38:38.556,2024-06-15 12:55:01.878,Cambridge Main Library at Broadway / Trowbridge St,Lansdowne T Stop,42.373379,-71.111075,42.34734473177431,-71.1001680795016,member
+electric_bike,2024-06-14 15:26:05.845,2024-06-14 15:54:52.365,Tremont St at E Berkeley St,Ashmont T Stop,42.345400453,-71.069549084,42.2856944,-71.0641389,member
+classic_bike,2024-06-16 17:40:53.950,2024-06-16 18:09:46.949,Cambridge Main Library at Broadway / Trowbridge St,Ink Block - Harrison Ave at Herald St,42.373379,-71.111075,42.345901,-71.063187,casual
+electric_bike,2024-06-13 09:27:38.092,2024-06-13 09:38:33.610,O'Brien Highway at First Street,Copley Square - Dartmouth St at Boylston St,42.370824814,-71.076526642,42.34992828230057,-71.07739206866427,member
+classic_bike,2024-06-24 08:49:50.657,2024-06-24 09:04:42.801,O'Brien Highway at First Street,Copley Square - Dartmouth St at Boylston St,42.370982,-71.076638,42.34992828230057,-71.07739206866427,member
+classic_bike,2024-06-06 18:08:29.025,2024-06-06 18:23:15.704,O'Brien Highway at First Street,Washington St at Myrtle St,42.370982,-71.076638,42.3817508,-71.0839523,member
+classic_bike,2024-06-24 10:10:53.180,2024-06-24 10:26:35.572,Cambridge Main Library at Broadway / Trowbridge St,Innovation Lab - 125 Western Ave at Batten Way,42.373379,-71.111075,42.36371276003581,-71.12459778785706,casual
+classic_bike,2024-06-29 10:48:10.617,2024-06-29 11:07:15.804,Cambridge Main Library at Broadway / Trowbridge St,Tremont St at Northampton St,42.373379,-71.111075,42.338431795290944,-71.08169049924982,casual
+electric_bike,2024-06-14 15:54:03.366,2024-06-14 16:18:19.086,555 Metropolitan Ave,JFK/UMass T Stop,42.267979503,-71.119158983,42.32033973515723,-71.05118036270142,member
+classic_bike,2024-06-04 21:00:22.648,2024-06-04 21:11:53.811,Tremont St at E Berkeley St,Broadway T Stop,42.345392,-71.069616,42.343048583900966,-71.05803430091328,member
+classic_bike,2024-06-11 20:01:52.078,2024-06-11 20:09:57.438,Tremont St at E Berkeley St,Broadway T Stop,42.345392,-71.069616,42.343048583900966,-71.05803430091328,member
+electric_bike,2024-06-27 08:59:41.590,2024-06-27 09:14:19.282,O'Brien Highway at First Street,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.37079227,-71.076470017,42.351586001198456,-71.04569256305693,member
+classic_bike,2024-06-18 09:54:17.680,2024-06-18 09:59:34.821,O'Brien Highway at First Street,Third at Binney,42.370982,-71.076638,42.36544486137399,-71.08277142047882,member
+classic_bike,2024-06-12 22:27:54.581,2024-06-12 22:51:59.358,Lansdowne T Stop,Washington St at Waltham St,42.34734473177431,-71.1001680795016,42.341574718737476,-71.06890439987183,casual
+classic_bike,2024-06-01 18:47:11.930,2024-06-01 19:07:45.778,Lansdowne T Stop,Washington St at Waltham St,42.34734473177431,-71.1001680795016,42.341574718737476,-71.06890439987183,casual
+electric_bike,2024-06-16 13:35:53.192,2024-06-16 13:48:02.740,Hancock St at Pleasant St,W Broadway at Dorchester St,42.309835076,-71.060180783,42.335958979433094,-71.04622899561036,member
+classic_bike,2024-06-08 13:47:47.416,2024-06-08 14:16:43.311,Hancock St at Pleasant St,Park Plaza at Charles St S.,42.30981924861789,-71.06019938382815,42.351828068920675,-71.06781138111728,member
+electric_bike,2024-06-13 07:45:23.132,2024-06-13 08:06:45.928,Hancock St at Pleasant St,Stuart St at Berkeley St,42.309934735,-71.060253859,42.34954403114251,-71.0724207387284,member
+electric_bike,2024-06-29 18:18:57.483,2024-06-29 18:20:51.340,Lansdowne T Stop,Park Dr at Buswell St,42.347349882,-71.100263357,42.347241,-71.105301,member
+electric_bike,2024-06-13 08:26:11.398,2024-06-13 08:51:25.819,O'Brien Highway at First Street,Fan Pier,42.37089026,-71.076566935,42.3533905070523,-71.04457139968872,member
+electric_bike,2024-06-11 16:33:20.815,2024-06-11 16:46:50.710,555 Metropolitan Ave,Ross Playground,42.267946601,-71.119208097,42.2645666,-71.1145523,member
+classic_bike,2024-06-25 17:39:32.039,2024-06-25 17:50:57.732,Galileo Galilei Way at Main Street,Elevate at One Leighton,42.363003781560096,-71.08974037706501,42.369931,-71.073526,member
+classic_bike,2024-06-28 16:27:55.430,2024-06-28 16:33:47.433,Hancock St at Pleasant St,Meaney Playground - Pleasant St at E Cottage St,42.30981924861789,-71.06019938382815,42.31870274532011,-71.05889977661718,member
+classic_bike,2024-06-21 09:35:56.502,2024-06-21 09:48:08.603,O'Brien Highway at First Street,Main Street/Albany Street/Technology Square,42.370982,-71.076638,42.3629016,-71.0915669,casual
+electric_bike,2024-06-06 17:23:52.674,2024-06-06 17:30:07.113,Lansdowne T Stop,Packard's Corner - Commonwealth Ave at Brighton Ave,42.347250819,-71.100319266,42.352261,-71.123831,member
+electric_bike,2024-06-25 13:47:04.010,2024-06-25 14:01:14.724,555 Metropolitan Ave,555 Metropolitan Ave,42.26797998,-71.119172096,42.2681,-71.11924,member
+electric_bike,2024-06-27 09:53:59.951,2024-06-27 10:08:33.770,555 Metropolitan Ave,555 Metropolitan Ave,42.267934322,-71.119157076,42.2681,-71.11924,member
+classic_bike,2024-06-25 19:46:00.252,2024-06-25 20:09:58.907,Hancock St at Pleasant St,Hancock St at Pleasant St,42.30981924861789,-71.06019938382815,42.30981924861789,-71.06019938382815,member
+classic_bike,2024-06-08 17:06:43.825,2024-06-08 17:09:12.290,Cambridge Main Library at Broadway / Trowbridge St,Harvard Square at Mass Ave/ Dunster,42.373379,-71.111075,42.373268,-71.118579,member
+classic_bike,2024-06-19 12:42:01.835,2024-06-19 12:44:46.032,Cambridge Main Library at Broadway / Trowbridge St,Harvard Square at Mass Ave/ Dunster,42.373379,-71.111075,42.373268,-71.118579,member
+classic_bike,2024-06-19 19:44:16.968,2024-06-19 20:01:50.679,Lansdowne T Stop,Hyde Square - Centre St at Perkins St,42.34734473177431,-71.1001680795016,42.32176525723952,-71.10984160567114,member
+electric_bike,2024-06-17 21:00:18.304,2024-06-17 21:10:23.002,Cambridge Main Library at Broadway / Trowbridge St,Lesley University,42.373425722,-71.111228466,42.38674802045056,-71.11901879310608,member
+classic_bike,2024-06-17 19:16:46.108,2024-06-17 19:34:44.073,Huntington Ave at Mass Art,Newbury St at Hereford St,42.336585554561154,-71.0988699646623,42.348717,-71.085954,member
+classic_bike,2024-06-28 15:18:49.938,2024-06-28 15:37:47.710,Cambridge Main Library at Broadway / Trowbridge St,MIT Pacific St at Purrington St,42.373379,-71.111075,42.35957320109044,-71.10129475593567,member
+electric_bike,2024-06-29 14:15:50.961,2024-06-29 14:35:29.705,Brighton Ave at Linden St,Boylston St at Arlington St,42.35273695,-71.129670143,42.352052,-71.07036,member
+electric_bike,2024-06-28 07:12:08.458,2024-06-28 07:29:28.827,Hancock St at Pleasant St,W Broadway at D St,42.309816003,-71.06018579,42.3391085,-71.0514432,member
+classic_bike,2024-06-30 18:43:02.799,2024-06-30 18:51:23.597,Old Morse Park at Putnam Ave,Soldiers Field Park - 111 Western Ave,42.35766247889882,-71.1084133386612,42.364263440638524,-71.1182756971175,member
+electric_bike,2024-06-22 11:13:17.217,2024-06-22 11:28:05.813,Lansdowne T Stop,Chinatown T Stop,42.347366691,-71.100322962,42.352409,-71.062679,member
+electric_bike,2024-06-09 19:03:53.210,2024-06-09 19:18:59.189,Hancock St at Pleasant St,Boston Medical Center - E Concord St at Harrison Ave,42.309864998,-71.060214281,42.33639915372498,-71.07306711393903,member
+classic_bike,2024-06-27 20:12:10.881,2024-06-27 20:13:11.056,O'Brien Highway at First Street,Morgan Ave at North First St,42.370982,-71.076638,42.37197725963389,-71.07585847383234,member
+classic_bike,2024-06-30 20:35:18.656,2024-06-30 20:49:31.653,Galileo Galilei Way at Main Street,Elm St at White St,42.363003781560096,-71.08974037706501,42.38952436305763,-71.11694140364307,member
+classic_bike,2024-06-15 12:13:11.283,2024-06-15 12:20:46.604,Hancock St at Pleasant St,E Cottage St at Columbia Rd,42.30981924861789,-71.06019938382815,42.320561,-71.06198,member
+classic_bike,2024-06-22 19:13:27.544,2024-06-22 19:22:06.895,Edgerly Education Center,Perry Park,42.38717463348314,-71.08714388528824,42.37927324600841,-71.10341902831351,member
+classic_bike,2024-06-07 16:20:33.953,2024-06-07 16:47:35.582,Huntington Ave at Mass Art,Congress St at Sleeper St,42.336585554561154,-71.0988699646623,42.351004495946704,-71.04930013418198,member
+classic_bike,2024-06-09 18:42:44.519,2024-06-09 18:49:22.214,Graham and Parks School – Linnaean St at Walker St,Harvard Law School at Mass Ave / Jarvis St,42.38294430172271,-71.12449831038248,42.379011,-71.119945,member
+classic_bike,2024-06-29 12:29:39.252,2024-06-29 12:46:52.682,Hancock St at Pleasant St,Mass Ave T Station,42.30981924861789,-71.06019938382815,42.34135615767354,-71.08336953450817,member
+classic_bike,2024-06-15 10:38:22.629,2024-06-15 10:56:37.113,Hancock St at Pleasant St,Back Bay T Stop - Dartmouth St at Stuart St,42.30981924861789,-71.06019938382815,42.34807412317439,-71.07657015323639,member
+classic_bike,2024-06-16 17:55:59.941,2024-06-16 18:12:56.933,Linear Park - Mass. Ave. at Cameron Ave. ,30 Dane St,42.397828,-71.130516,42.38100143038052,-71.10402522613185,member
+electric_bike,2024-06-11 10:35:38.276,2024-06-11 10:55:25.969,Surface Rd at Summer St,Arch St at Franklin St,42.352844954,-71.056726217,42.355335019412564,-71.0582291708306,member
+electric_bike,2024-06-03 07:50:31.602,2024-06-03 08:13:14.311,Hancock St at Pleasant St,Cross St at Hanover St,42.309975982,-71.060231805,42.362811,-71.056067,casual
+classic_bike,2024-06-25 18:35:17.100,2024-06-25 18:48:24.452,Graham and Parks School – Linnaean St at Walker St,Beacon St at Washington / Kirkland,42.38294430172271,-71.12449831038248,42.37875351212593,-71.10707223415375,member
+classic_bike,2024-06-18 08:44:57.189,2024-06-18 09:03:34.814,Brighton Ave at Linden St,Broadway at Kittie Knox Bike Path,42.3528376,-71.1296752,42.36412658996667,-71.0873863200095,member
+electric_bike,2024-06-17 23:06:39.304,2024-06-17 23:07:48.711,Magoun Square at Trum Field,Magoun Square at Trum Field,42.397797227,-71.106104493,42.39778339961249,-71.10594004465383,member
+classic_bike,2024-06-21 17:19:56.202,2024-06-21 17:36:33.397,Huntington Ave at Mass Art,Washington St at Lenox St,42.336585554561154,-71.0988699646623,42.3350989929096,-71.07903778553009,member
+classic_bike,2024-06-21 15:51:35.295,2024-06-21 16:22:40.074,Hancock St at Pleasant St,Brookline Village - Station Street at MBTA,42.30981924861789,-71.06019938382815,42.33274392304887,-71.11626680949485,member
+classic_bike,2024-06-12 22:23:31.716,2024-06-12 22:38:44.256,Lansdowne T Stop,Brookline Village - Station Street at MBTA,42.34734473177431,-71.1001680795016,42.33274392304887,-71.11626680949485,member
+electric_bike,2024-06-07 07:36:40.087,2024-06-07 07:54:41.300,Roslindale Village - South St,Brookline Village - Station Street at MBTA,42.28706789,-71.127772093,42.33274392304887,-71.11626680949485,member
+classic_bike,2024-06-16 19:30:37.074,2024-06-16 19:55:40.798,700 Commonwealth Ave.,Mugar Way at Beacon St,42.34960945333059,-71.10391523698127,42.355536284897084,-71.07286870479584,casual
+classic_bike,2024-06-25 14:25:47.849,2024-06-25 14:30:59.888,Longwood Ave at Binney St,Brookline Village - Station Street at MBTA,42.338629,-71.1065,42.33274392304887,-71.11626680949485,member
+classic_bike,2024-06-27 16:29:41.864,2024-06-27 16:35:07.973,Longwood Ave at Binney St,Brookline Village - Station Street at MBTA,42.338629,-71.1065,42.33274392304887,-71.11626680949485,member
+classic_bike,2024-06-24 17:38:53.728,2024-06-24 17:45:31.401,Longwood Ave at Binney St,Brookline Village - Station Street at MBTA,42.338629,-71.1065,42.33274392304887,-71.11626680949485,member
+classic_bike,2024-06-23 00:48:02.185,2024-06-23 00:49:51.069,Lenox St at Kendall St,Washington St at Lenox St,42.33759485033856,-71.08255058528357,42.3350989929096,-71.07903778553009,member
+classic_bike,2024-06-15 10:01:26.596,2024-06-15 10:12:55.745,Boylston St at Massachusetts Ave,Washington St at Lenox St,42.34740620525209,-71.08678414955648,42.3350989929096,-71.07903778553009,casual
+classic_bike,2024-06-15 10:01:05.230,2024-06-15 10:13:09.348,Boylston St at Massachusetts Ave,Washington St at Lenox St,42.34740620525209,-71.08678414955648,42.3350989929096,-71.07903778553009,casual
+classic_bike,2024-06-15 22:35:23.703,2024-06-16 00:47:38.807,Cross St at Hanover St,Thetford Ave at Norfolk St,42.362811,-71.056067,42.286212948246096,-71.07942931372236,casual
+classic_bike,2024-06-10 18:31:50.870,2024-06-10 18:43:04.649,Graham and Parks School – Linnaean St at Walker St,699 Mt Auburn St,42.38294430172271,-71.12449831038248,42.37500235137831,-71.14871613699506,member
+classic_bike,2024-06-08 19:51:36.613,2024-06-08 20:35:49.997,Cross St at Hanover St,University Park,42.362811,-71.056067,42.36264779118595,-71.10006093978882,casual
+electric_bike,2024-06-03 11:43:17.359,2024-06-03 11:57:33.405,Cross St at Hanover St,University Park,42.36278832,-71.056030512,42.36264779118595,-71.10006093978882,member
+classic_bike,2024-06-28 08:14:42.718,2024-06-28 08:18:26.340,MIT Pacific St at Purrington St,University Park,42.35957320109044,-71.10129475593567,42.36264779118595,-71.10006093978882,member
+classic_bike,2024-06-17 20:35:14.494,2024-06-17 20:40:08.705,Old Morse Park at Putnam Ave,University Park,42.35766247889882,-71.1084133386612,42.36264779118595,-71.10006093978882,member
+classic_bike,2024-06-29 11:54:01.535,2024-06-29 11:59:46.760,Old Morse Park at Putnam Ave,University Park,42.35766247889882,-71.1084133386612,42.36264779118595,-71.10006093978882,casual
+classic_bike,2024-06-29 14:58:38.599,2024-06-29 15:07:15.023,Harvard St at Greene-Rose Heritage Park,University Park,42.36599432867437,-71.09522221614498,42.36264779118595,-71.10006093978882,member
+electric_bike,2024-06-13 07:16:13.378,2024-06-13 07:22:44.314,Cambridge Main Library at Broadway / Trowbridge St,University Park,42.373460174,-71.111206293,42.36264779118595,-71.10006093978882,casual
+electric_bike,2024-06-03 08:52:45.606,2024-06-03 09:01:14.825,Cambridge Main Library at Broadway / Trowbridge St,Galileo Galilei Way at Fulkerson St/Binney St,42.373473883,-71.111144185,42.3664204,-71.0885418,member

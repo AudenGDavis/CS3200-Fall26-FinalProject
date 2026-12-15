@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2024-07-11 02:07:46.443,2024-07-11 02:20:34.180,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,member
+classic_bike,2024-07-19 14:07:03.620,2024-07-19 14:08:06.530,NCAAA - Walnut Ave at Crawford St,NCAAA - Walnut Ave at Crawford St,42.316902,-71.091946,42.316902,-71.091946,member
+electric_bike,2024-07-02 09:06:08.296,2024-07-02 09:12:52.886,Medford Sq - Riverside Ave at River St,Tufts Sq - Main St at Medford St,42.417680264,-71.108054996,42.401697,-71.106128,member
+classic_bike,2024-07-30 13:55:16.971,2024-07-30 14:54:55.077,NCAAA - Walnut Ave at Crawford St,Harvard Square at Mass Ave/ Dunster,42.316902,-71.091946,42.373268,-71.118579,casual
+classic_bike,2024-07-18 19:24:45.546,2024-07-18 19:42:54.574,Maverick St at Massport Path,Addison St at Saratoga St,42.36774122306014,-71.0333597474255,42.38518146513944,-71.0151367,casual
+classic_bike,2024-07-31 13:36:54.357,2024-07-31 13:57:11.004,New Balance - 20 Guest St,Boylston St at Massachusetts Ave,42.35732921867706,-71.14673539996147,42.34740620525209,-71.08678414955648,member
+classic_bike,2024-07-10 13:41:50.515,2024-07-10 14:46:05.557,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Chinatown T Stop,42.326599,-71.066498,42.352409,-71.062679,member
+electric_bike,2024-07-20 18:04:52.698,2024-07-20 18:27:13.990,Centre St at Seaverns Ave,Washington Sq,42.3121203,-71.1142981,42.33985827126298,-71.13421171095978,member
+classic_bike,2024-07-06 18:13:07.843,2024-07-06 18:32:27.237,Surface Rd at Summer St,Boylston St at Dartmouth St,42.35294569782581,-71.05656400803126,42.35019319808638,-71.07744187116623,member
+classic_bike,2024-07-08 17:17:13.307,2024-07-08 17:34:41.680,Purchase St at Pearl St,Boylston St at Arlington St,42.354659,-71.053181,42.352052,-71.07036,casual
+electric_bike,2024-07-22 08:26:45.967,2024-07-22 08:55:05.852,Ashmont T Stop,Boylston St at Berkeley St,42.2856944,-71.0641389,42.3511419825475,-71.07329249382019,member
+electric_bike,2024-07-06 20:32:10.957,2024-07-06 20:39:10.012,Church St,175 N Harvard St,42.374440789,-71.11971879,42.364474565180565,-71.12840831285212,member
+classic_bike,2024-07-30 08:52:37.417,2024-07-30 09:02:14.294,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,Broad Canal Way at Third Street,42.366426,-71.105495,42.36304549626695,-71.08287078916874,member
+electric_bike,2024-07-23 08:44:47.232,2024-07-23 08:51:14.054,Alewife MBTA at Steel Place,Teele Square,42.395588457167094,-71.14260613918304,42.40087950159558,-71.12590793383788,member
+classic_bike,2024-07-31 12:30:33.135,2024-07-31 12:48:19.322,Dudley Square - Bolling Building,Beacon St at Massachusetts Ave,42.329842993518085,-71.08386572459494,42.35082680669095,-71.0898108780384,casual
+classic_bike,2024-07-31 12:30:58.374,2024-07-31 12:48:15.514,Dudley Square - Bolling Building,Beacon St at Massachusetts Ave,42.329842993518085,-71.08386572459494,42.35082680669095,-71.0898108780384,casual
+classic_bike,2024-07-18 14:07:02.256,2024-07-18 14:13:09.412,Maverick St at Massport Path,Airport T Stop - Bremen St at Brooks St,42.36774122306014,-71.0333597474255,42.375353774222354,-71.03131771093103,member
+classic_bike,2024-07-23 13:53:32.073,2024-07-23 13:57:02.600,Maverick St at Massport Path,Piers Park,42.36774122306014,-71.0333597474255,42.36501119822304,-71.03528559207916,member
+classic_bike,2024-07-19 19:52:12.991,2024-07-19 20:02:07.940,Maverick St at Massport Path,Airport T Stop - Bremen St at Brooks St,42.36774122306014,-71.0333597474255,42.375353774222354,-71.03131771093103,member
+electric_bike,2024-07-12 07:54:33.436,2024-07-12 08:08:25.470,Somerville Hospital,87-101 Cambridgepark Drive,42.390463233,-71.10861659,42.395221870310664,-71.14421904097979,member
+classic_bike,2024-07-16 08:53:39.910,2024-07-16 09:02:25.641,Museum of Science,MIT Carleton St at Amherst St,42.36769018024484,-71.07116281986237,42.36054174140606,-71.08669817447662,member
+classic_bike,2024-07-13 19:21:53.914,2024-07-13 19:46:00.260,Foley St at Grand Union Blvd,MIT Carleton St at Amherst St,42.39301840035393,-71.08071684837341,42.36054174140606,-71.08669817447662,member
+electric_bike,2024-07-14 17:25:37.511,2024-07-14 17:35:03.095,Tremont St at Northampton St,Landmark Center - Brookline Ave at Park Dr,42.338431795290944,-71.08169049924982,42.343690557197476,-71.10235286881107,member
+classic_bike,2024-07-19 16:06:40.261,2024-07-19 16:30:18.735,Cleveland Circle,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.335543083570826,-71.15061519672052,42.3436658245146,-71.08582377433777,member
+classic_bike,2024-07-30 13:07:44.115,2024-07-30 13:25:44.563,Cleveland Circle,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.335543083570826,-71.15061519672052,42.3436658245146,-71.08582377433777,member
+classic_bike,2024-07-24 08:05:00.398,2024-07-24 08:17:44.372,Cleveland Circle,Cleveland Circle,42.335543083570826,-71.15061519672052,42.335543083570826,-71.15061519672052,member
+classic_bike,2024-07-04 09:39:26.433,2024-07-04 11:12:35.030,Deerfield St at Commonwealth Ave,Deerfield St at Commonwealth Ave,42.34924376955301,-71.09728209692548,42.34924376955301,-71.09728209692548,casual
+classic_bike,2024-07-07 19:07:39.080,2024-07-07 19:11:36.687,Deerfield St at Commonwealth Ave,Deerfield St at Commonwealth Ave,42.34924376955301,-71.09728209692548,42.34924376955301,-71.09728209692548,member
+classic_bike,2024-07-26 21:37:39.510,2024-07-26 22:03:29.215,Deerfield St at Commonwealth Ave,Deerfield St at Commonwealth Ave,42.34924376955301,-71.09728209692548,42.34924376955301,-71.09728209692548,member
+classic_bike,2024-07-26 21:34:27.299,2024-07-26 21:37:08.779,Deerfield St at Commonwealth Ave,Deerfield St at Commonwealth Ave,42.34924376955301,-71.09728209692548,42.34924376955301,-71.09728209692548,member
+classic_bike,2024-07-03 15:46:28.634,2024-07-03 15:52:45.683,NCAAA - Walnut Ave at Crawford St,Franklin Park - Seaver St at Humboldt Ave,42.316902,-71.091946,42.309796,-71.092225,member
+classic_bike,2024-07-30 22:44:01.565,2024-07-30 22:49:53.619,Innovation Lab - 125 Western Ave at Batten Way,Harvard Square at Mass Ave/ Dunster,42.36371276003581,-71.12459778785706,42.373268,-71.118579,member
+classic_bike,2024-07-18 17:33:39.133,2024-07-18 18:03:51.495,Alewife MBTA at Steel Place,One Kendall Square at Hampshire St / Portland St,42.395588457167094,-71.14260613918304,42.366277,-71.09169,member
+classic_bike,2024-07-02 11:54:35.546,2024-07-02 12:11:43.500,Vassal Lane at Tobin/VLUS,Harvard Square at Mass Ave/ Dunster,42.38536765218425,-71.13775670528412,42.373268,-71.118579,member
+classic_bike,2024-07-17 08:52:11.486,2024-07-17 08:56:01.866,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-07-30 07:54:03.577,2024-07-30 07:57:29.836,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-07-15 08:21:52.553,2024-07-15 08:26:05.279,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-07-24 07:49:45.397,2024-07-24 07:52:52.247,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-07-01 08:44:03.867,2024-07-01 08:48:00.504,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-07-03 14:18:20.843,2024-07-03 14:22:02.732,One Broadway / Kendall Sq at Main St / 3rd St,One Kendall Square at Hampshire St / Portland St,42.36224178650923,-71.0831107199192,42.366277,-71.09169,member
+electric_bike,2024-07-17 13:27:12.667,2024-07-17 13:29:51.018,One Broadway / Kendall Sq at Main St / 3rd St,One Kendall Square at Hampshire St / Portland St,42.362370133,-71.08307898,42.366277,-71.09169,member
+classic_bike,2024-07-21 01:28:00.560,2024-07-21 01:33:28.015,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-07-27 15:41:17.539,2024-07-27 15:42:48.717,One Broadway / Kendall Sq at Main St / 3rd St,Third at Binney,42.36224178650923,-71.0831107199192,42.36544486137399,-71.08277142047882,member
+classic_bike,2024-07-02 20:50:19.041,2024-07-02 21:14:38.573,Kendall T,1200 Beacon St,42.362427842912396,-71.08495473861694,42.34414898749529,-71.11467361450195,member
+classic_bike,2024-07-08 17:34:03.634,2024-07-08 17:56:28.713,MLK Blvd at Washington St,Commonwealth Ave at Naples Rd,42.32143814183195,-71.09126061201096,42.351911,-71.123798,member
+classic_bike,2024-07-12 22:21:07.695,2024-07-12 22:47:11.687,Kendall T,Third at Binney,42.362427842912396,-71.08495473861694,42.36544486137399,-71.08277142047882,member
+classic_bike,2024-07-09 09:33:26.409,2024-07-09 10:00:30.824,Belgrade Ave at Walworth St,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,42.28634589486312,-71.13672129828046,42.33624444796878,-71.08798563480377,member
+electric_bike,2024-07-23 09:56:56.315,2024-07-23 10:25:26.140,Alewife MBTA at Steel Place,Kendall Street,42.395588457167094,-71.14260613918304,42.363560158429884,-71.08216792345047,member
+electric_bike,2024-07-29 21:14:57.532,2024-07-29 21:28:41.303,Longwood Ave at Binney St,Beacon St at Tappan St,42.338629,-71.1065,42.33826680058037,-71.13894682028331,member
+classic_bike,2024-07-26 12:19:59.204,2024-07-26 12:43:31.909,Dudley Square - Bolling Building,Congress St at Northern Ave,42.329842993518085,-71.08386572459494,42.3481,-71.03764,casual
+electric_bike,2024-07-11 08:45:57.589,2024-07-11 09:01:40.076,NCAAA - Walnut Ave at Crawford St,Boylston St at Massachusetts Ave,42.316866994,-71.091924787,42.34740620525209,-71.08678414955648,member
+electric_bike,2024-07-17 09:54:30.663,2024-07-17 10:06:59.504,NCAAA - Walnut Ave at Crawford St,Boylston St at Massachusetts Ave,42.316945791,-71.091964126,42.34740620525209,-71.08678414955648,member
+classic_bike,2024-07-21 09:09:55.112,2024-07-21 09:17:00.062,Silber Way,Boylston St at Massachusetts Ave,42.34949599514002,-71.10057592391968,42.34740620525209,-71.08678414955648,member
+electric_bike,2024-07-31 13:14:29.579,2024-07-31 13:20:33.515,Washington St at Walnut St,Bacon St at Washington St,42.351458116963016,-71.20764970779419,42.35711920909866,-71.1860453666327,casual
+classic_bike,2024-07-22 16:43:44.049,2024-07-22 16:53:43.575,Somerville City Hall Annex,Somerville City Hall Annex,42.39189811591863,-71.09745375830244,42.39189811591863,-71.09745375830244,member
+classic_bike,2024-07-03 09:18:14.555,2024-07-03 09:31:14.509,Maverick St at Massport Path,Central Square East Boston,42.36774122306014,-71.0333597474255,42.37544912547037,-71.03918548682486,member
+electric_bike,2024-07-21 09:02:16.099,2024-07-21 09:21:46.014,Jackson Square T Stop,State Street at Channel Center,42.32293117195949,-71.10014140605927,42.344137,-71.052608,member
+electric_bike,2024-07-27 16:11:56.226,2024-07-27 16:43:36.963,Medford Sq - Riverside Ave at River St,Washington Sq,42.417724,-71.108102,42.33985827126298,-71.13421171095978,member
+classic_bike,2024-07-13 21:21:45.907,2024-07-13 21:26:30.277,Alewife MBTA at Steel Place,Discovery Park - 30 Acorn Park Drive,42.395588457167094,-71.14260613918304,42.39790817368333,-71.14797130814623,member
+electric_bike,2024-07-08 20:08:51.524,2024-07-08 20:24:40.526,160 Arsenal St,84 Cambridgepark Dr,42.364683151,-71.175461292,42.3936,-71.143941,member
+classic_bike,2024-07-24 22:16:32.239,2024-07-24 22:48:10.743,Museum of Science,Packard's Corner - Commonwealth Ave at Brighton Ave,42.36769018024484,-71.07116281986237,42.352261,-71.123831,member
+classic_bike,2024-07-30 21:27:16.678,2024-07-30 21:36:48.388,Innovation Lab - 125 Western Ave at Batten Way,Central Square at Mass Ave / Essex St,42.36371276003581,-71.12459778785706,42.36507,-71.1031,member
+classic_bike,2024-07-31 14:35:21.753,2024-07-31 14:43:33.597,Innovation Lab - 125 Western Ave at Batten Way,Central Square at Mass Ave / Essex St,42.36371276003581,-71.12459778785706,42.36507,-71.1031,member
+electric_bike,2024-07-31 16:08:41.127,2024-07-31 16:12:41.574,Copley Square - Dartmouth St at Boylston St,Beacon St at Charles St,42.34992828230057,-71.07739206866427,42.356052,-71.069849,casual
+classic_bike,2024-07-30 17:37:39.347,2024-07-30 17:59:51.911,75 Binney St,B.U. Central - 725 Comm. Ave.,42.36550728505653,-71.0801375997653,42.350406,-71.108279,casual
+classic_bike,2024-07-09 20:05:28.730,2024-07-09 20:19:15.099,Silber Way,B.U. Central - 725 Comm. Ave.,42.34949599514002,-71.10057592391968,42.350406,-71.108279,member
+classic_bike,2024-07-15 10:42:45.662,2024-07-15 10:47:48.080,Kendall T,Mass Ave at Albany St,42.362427842912396,-71.08495473861694,42.36135837662249,-71.09670273977825,member
+classic_bike,2024-07-18 16:39:28.274,2024-07-18 17:10:40.111,Foss Park,Medford Sq - Riverside Ave at River St,42.39108438146733,-71.09039425849915,42.417724,-71.108102,member
+classic_bike,2024-07-19 17:48:57.778,2024-07-19 19:31:20.467,Hickey Park,Medford Sq - Riverside Ave at River St,42.424981,-71.098973,42.417724,-71.108102,casual
+classic_bike,2024-07-25 20:10:36.828,2024-07-25 20:19:14.270,The Eddy - New St at Sumner St,Maverick St at Massport Path,42.370744,-71.044201,42.36774122306014,-71.0333597474255,member
+classic_bike,2024-07-01 13:52:53.726,2024-07-01 13:56:44.294,The Eddy - New St at Sumner St,Maverick St at Massport Path,42.370744,-71.044201,42.36774122306014,-71.0333597474255,member
+classic_bike,2024-07-13 16:53:57.223,2024-07-13 17:12:58.070,Airport T Stop - Bremen St at Brooks St,Maverick St at Massport Path,42.375353774222354,-71.03131771093103,42.36774122306014,-71.0333597474255,casual
+classic_bike,2024-07-28 19:11:43.605,2024-07-28 19:42:13.829,Medford Sq - Riverside Ave at River St,Medford Sq - Riverside Ave at River St,42.417724,-71.108102,42.417724,-71.108102,member
+classic_bike,2024-07-26 07:48:48.210,2024-07-26 07:50:23.013,Medford Sq - Riverside Ave at River St,Medford Sq - Riverside Ave at River St,42.417724,-71.108102,42.417724,-71.108102,casual
+classic_bike,2024-07-19 17:20:06.083,2024-07-19 17:22:50.741,NCAAA - Walnut Ave at Crawford St,NCAAA - Walnut Ave at Crawford St,42.316902,-71.091946,42.316902,-71.091946,member
+classic_bike,2024-07-29 22:40:56.186,2024-07-29 23:20:16.764,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,member
+classic_bike,2024-07-06 18:14:14.274,2024-07-06 19:05:03.049,Medford Sq - Riverside Ave at River St,Medford Sq - Riverside Ave at River St,42.417724,-71.108102,42.417724,-71.108102,member
+electric_bike,2024-07-06 16:21:06.360,2024-07-06 17:09:48.046,Medford Sq - Riverside Ave at River St,Medford Sq - Riverside Ave at River St,42.417714238,-71.108020902,42.417724,-71.108102,casual
+classic_bike,2024-07-20 19:14:10.404,2024-07-20 19:57:12.563,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,casual
+electric_bike,2024-07-07 11:39:06.000,2024-07-07 12:47:50.158,Medford Sq - Riverside Ave at River St,Medford Sq - Riverside Ave at River St,42.418070912,-71.109006643,42.417724,-71.108102,casual
+classic_bike,2024-07-14 19:06:14.690,2024-07-14 19:40:50.390,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,member
+electric_bike,2024-07-19 19:29:47.158,2024-07-19 20:03:54.831,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,casual
+electric_bike,2024-07-31 21:52:43.138,2024-07-31 22:21:12.119,NCAAA - Walnut Ave at Crawford St,NCAAA - Walnut Ave at Crawford St,42.316902,-71.091946,42.316902,-71.091946,casual
+electric_bike,2024-07-31 21:52:33.161,2024-07-31 22:20:38.404,NCAAA - Walnut Ave at Crawford St,NCAAA - Walnut Ave at Crawford St,42.316902,-71.091946,42.316902,-71.091946,casual
+classic_bike,2024-07-15 09:46:02.101,2024-07-15 10:02:45.564,Somerville City Hall Annex,Medford Sq - Riverside Ave at River St,42.39189811591863,-71.09745375830244,42.417724,-71.108102,member
+classic_bike,2024-07-06 21:12:43.364,2024-07-06 21:44:20.831,Medford Sq - Riverside Ave at River St,Medford Sq - Riverside Ave at River St,42.417724,-71.108102,42.417724,-71.108102,member
+classic_bike,2024-07-31 20:34:09.982,2024-07-31 20:48:33.009,Maverick St at Massport Path,Maverick St at Massport Path,42.36774122306014,-71.0333597474255,42.36774122306014,-71.0333597474255,member
+classic_bike,2024-07-06 18:06:37.234,2024-07-06 18:14:56.460,Tufts Sq - Main St at Medford St,Medford Sq - Riverside Ave at River St,42.401697,-71.106128,42.417724,-71.108102,member
+classic_bike,2024-07-12 17:17:31.031,2024-07-12 17:28:05.410,Ball Sq,Medford Sq - Riverside Ave at River St,42.39936816059618,-71.11111521723615,42.417724,-71.108102,casual
+electric_bike,2024-07-24 23:34:02.972,2024-07-24 23:45:18.352,Mass Ave T Station,NCAAA - Walnut Ave at Crawford St,42.34135615767354,-71.08336953450817,42.316902,-71.091946,casual
+classic_bike,2024-07-26 07:35:31.433,2024-07-26 07:49:10.171,Hormel Stadium,Medford Sq - Riverside Ave at River St,42.40721644126376,-71.09651505947113,42.417724,-71.108102,member
+electric_bike,2024-07-30 07:41:23.133,2024-07-30 07:46:59.614,Hormel Stadium,Medford Sq - Riverside Ave at River St,42.40721644126376,-71.09651505947113,42.417724,-71.108102,member
+electric_bike,2024-07-26 12:33:36.545,2024-07-26 12:51:44.856,Centre St at Seaverns Ave,Uphams Corner T Stop - Magnolia St at Dudley St,42.3121203,-71.1142981,42.318697341722434,-71.0697814822197,member
+electric_bike,2024-07-09 08:03:32.379,2024-07-09 08:11:06.934,Hyde Square - Centre St at Perkins St,One Brigham Circle,42.321653247,-71.109923124,42.333922701369964,-71.10446508982932,member
+classic_bike,2024-07-23 10:36:24.082,2024-07-23 10:51:17.263,Tappan St at Brookline Hills MBTA,One Brigham Circle,42.331370168043215,-71.1268836054569,42.333922701369964,-71.10446508982932,casual
+classic_bike,2024-07-06 20:34:29.602,2024-07-06 20:45:14.393,Ames St at Broadway,955 Mass Ave,42.3636929,-71.0875672,42.36895180540729,-71.10998779535294,member
+classic_bike,2024-07-09 18:02:35.482,2024-07-09 18:20:24.048,Newbury St at Hereford St,Harvard Law School at Mass Ave / Jarvis St,42.348717,-71.085954,42.379011,-71.119945,member
+electric_bike,2024-07-14 14:33:25.604,2024-07-14 14:42:51.798,High St at Cypress St,Washington St at Egremont Rd,42.324480772,-71.121399522,42.34286835071959,-71.14127840855872,member
+classic_bike,2024-07-07 16:26:07.212,2024-07-07 16:37:15.522,Medford Sq - Riverside Ave at River St,Powder House Circle - Nathan Tufts Park,42.417724,-71.108102,42.400877,-71.116772,member

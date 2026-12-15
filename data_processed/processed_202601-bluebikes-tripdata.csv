@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+classic_bike,2026-01-13 09:27:04.035,2026-01-13 09:39:03.682,Tremont St at E Berkeley St,Seaport Square - Seaport Blvd at Northern Ave,42.345392,-71.069616,42.35148193460858,-71.04436084628105,member
+electric_bike,2026-01-14 11:06:09.056,2026-01-14 11:15:17.961,Mass Ave at Albany St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.36135837662249,-71.09670273977825,42.3436658245146,-71.08582377433777,member
+classic_bike,2026-01-24 14:58:02.143,2026-01-24 15:04:11.669,Seaport Blvd at Sleeper St,Lewis Wharf at Atlantic Ave,42.35317809186252,-71.04817356923377,42.363871,-71.050877,member
+classic_bike,2026-01-29 21:50:06.374,2026-01-29 22:00:40.908,Seaport Blvd at Sleeper St,Lewis Wharf at Atlantic Ave,42.35317809186252,-71.04817356923377,42.363871,-71.050877,member
+electric_bike,2026-01-12 14:38:57.130,2026-01-12 14:44:08.202,Packard's Corner - Commonwealth Ave at Brighton Ave,Boston Landing,42.352261,-71.123831,42.356560923089404,-71.14167537549292,member
+classic_bike,2026-01-19 15:38:50.573,2026-01-19 15:51:24.386,Packard's Corner - Commonwealth Ave at Brighton Ave,Kenmore Square,42.352261,-71.123831,42.348706,-71.097009,member
+classic_bike,2026-01-29 09:19:32.108,2026-01-29 09:47:39.493,Linear Park - Mass. Ave. at Cameron Ave. ,Commonwealth Ave at Agganis Way,42.397828,-71.130516,42.35169201885973,-71.11903488636017,member
+classic_bike,2026-01-24 17:35:47.673,2026-01-24 17:48:47.361,Huntington Ave at Mass Art,Commonwealth Ave at Agganis Way,42.336585554561154,-71.0988699646623,42.35169201885973,-71.11903488636017,member
+electric_bike,2026-01-22 11:51:14.648,2026-01-22 12:00:18.628,Huntington Ave at Mass Art,Commonwealth Ave at Agganis Way,42.336585554561154,-71.0988699646623,42.35169201885973,-71.11903488636017,member
+electric_bike,2026-01-13 11:10:19.234,2026-01-13 11:19:06.660,Huntington Ave at Mass Art,Commonwealth Ave at Agganis Way,42.336585554561154,-71.0988699646623,42.35169201885973,-71.11903488636017,member
+electric_bike,2026-01-15 17:17:18.919,2026-01-15 17:27:26.228,South Boston Library - 646 E Broadway,Geiger Gibson Community Health Center,42.335741,-71.03877,42.31886468217537,-71.04536797860419,member
+classic_bike,2026-01-15 08:10:34.405,2026-01-15 08:20:13.976,Commonwealth Ave at Griggs St,B.U. Central T Stop - 725 Commonwealth Ave,42.34922469338298,-71.13275302578586,42.350406,-71.108279,member
+classic_bike,2026-01-08 13:28:51.836,2026-01-08 13:37:13.658,Commonwealth Ave at Griggs St,B.U. Central T Stop - 725 Commonwealth Ave,42.34922469338298,-71.13275302578586,42.350406,-71.108279,member
+classic_bike,2026-01-11 14:05:08.915,2026-01-11 14:18:20.431,Huntington Ave at Mass Art,Huntington Ave at Mass Art,42.336585554561154,-71.0988699646623,42.336585554561154,-71.0988699646623,casual
+classic_bike,2026-01-21 18:56:05.578,2026-01-21 19:13:31.593,Beacon St at Washington / Kirkland,Ames St at Main St,42.37875351212593,-71.10707223415375,42.3625,-71.08822,member
+electric_bike,2026-01-05 12:23:06.774,2026-01-05 12:32:41.340,Beacon St at Washington / Kirkland,Ames St at Main St,42.378811479,-71.107049584,42.3625,-71.08822,member
+electric_bike,2026-01-08 17:48:15.483,2026-01-08 18:00:25.225,Beacon St at Washington / Kirkland,Magoun Square at Trum Field,42.378722668,-71.106958628,42.39778339961249,-71.10594004465383,member
+classic_bike,2026-01-12 10:20:54.608,2026-01-12 10:32:16.321,Tremont St at E Berkeley St,Surface Rd at Summer St,42.345392,-71.069616,42.35294569782581,-71.05656400803126,member
+classic_bike,2026-01-16 19:34:42.643,2026-01-16 19:39:13.658,MIT Pacific St at Purrington St,MIT Stata Center at Vassar St / Main St,42.35957320109044,-71.10129475593567,42.3621312344991,-71.09115600585936,member
+electric_bike,2026-01-17 11:15:29.718,2026-01-17 11:18:16.527,Galileo Galilei Way at Main Street,MIT at Mass Ave / Amherst St,42.363003781560096,-71.08974037706501,42.3583056,-71.0932723,member
+classic_bike,2026-01-23 11:38:03.025,2026-01-23 11:48:50.883,Beacon St at Washington / Kirkland,Third at Binney,42.37875351212593,-71.10707223415375,42.36544486137399,-71.08277142047882,member
+classic_bike,2026-01-21 08:59:18.343,2026-01-21 09:14:31.550,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,Boynton Yards at 101 South Street,42.366621,-71.114214,42.37546,-71.091217,member
+classic_bike,2026-01-06 08:50:59.540,2026-01-06 09:08:54.903,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,Boynton Yards at 101 South Street,42.366621,-71.114214,42.37546,-71.091217,member
+classic_bike,2026-01-15 17:30:06.906,2026-01-15 17:34:48.463,Linear Park - Mass. Ave. at Cameron Ave. ,Davis Square,42.397828,-71.130516,42.396969,-71.123024,member
+classic_bike,2026-01-22 18:33:30.983,2026-01-22 18:38:57.315,Tremont St at E Berkeley St,Mugar Way at Beacon St,42.345392,-71.069616,42.355536284897084,-71.07286870479584,member
+classic_bike,2026-01-09 17:52:53.570,2026-01-09 18:19:43.631,Galileo Galilei Way at Main Street,Davis Square,42.363003781560096,-71.08974037706501,42.396969,-71.123024,member
+classic_bike,2026-01-31 17:24:59.014,2026-01-31 17:47:31.835,Beacon St at Washington / Kirkland,MIT Pacific St at Purrington St,42.37875351212593,-71.10707223415375,42.35957320109044,-71.10129475593567,member
+classic_bike,2026-01-11 19:46:29.198,2026-01-11 19:51:13.658,MIT Pacific St at Purrington St,Moore Youth Center,42.35957320109044,-71.10129475593567,42.363539,-71.111698,member
+classic_bike,2026-01-17 10:47:03.789,2026-01-17 10:51:58.675,Tremont St at E Berkeley St,Chinatown T Stop,42.345392,-71.069616,42.352409,-71.062679,member
+classic_bike,2026-01-05 09:04:30.263,2026-01-05 09:26:08.393,Linear Park - Mass. Ave. at Cameron Ave. ,One Kendall Square at Hampshire St / Portland St,42.397828,-71.130516,42.366277,-71.09169,member
+classic_bike,2026-01-05 16:14:21.777,2026-01-05 16:21:20.305,Bowdoin St at Quincy St,Savin Hill T Stop - S Sydney St at Bay St,42.30785224238503,-71.06512248516083,42.3106,-71.0539,member
+classic_bike,2026-01-13 06:55:57.761,2026-01-13 07:02:27.080,Bowdoin St at Quincy St,Savin Hill T Stop - S Sydney St at Bay St,42.30785224238503,-71.06512248516083,42.3106,-71.0539,member
+classic_bike,2026-01-05 18:06:37.808,2026-01-05 18:19:18.837,Beacon St at Washington / Kirkland,Chestnut St at Poplar St,42.37875351212593,-71.10707223415375,42.377636,-71.085954,member
+electric_bike,2026-01-19 13:09:14.597,2026-01-19 13:23:26.495,Tremont St at E Berkeley St,Gardner St at Alcorn St,42.345392,-71.069616,42.35320766,-71.1233029,member
+classic_bike,2026-01-06 18:14:08.427,2026-01-06 18:28:07.144,Galileo Galilei Way at Main Street,Chestnut St at Poplar St,42.363003781560096,-71.08974037706501,42.377636,-71.085954,member
+classic_bike,2026-01-05 17:50:45.138,2026-01-05 18:00:38.237,Stuart St at Charles St,Lewis Wharf at Atlantic Ave,42.351146,-71.066289,42.363871,-71.050877,member
+electric_bike,2026-01-22 18:47:48.089,2026-01-22 19:00:52.212,South Boston Library - 646 E Broadway,Lewis Wharf at Atlantic Ave,42.335741,-71.03877,42.363871,-71.050877,member
+classic_bike,2026-01-07 13:07:27.813,2026-01-07 13:54:15.568,Gardner St at Harvard Ave,Lewis Wharf at Atlantic Ave,42.353508,-71.131932,42.363871,-71.050877,member
+electric_bike,2026-01-10 16:42:04.677,2026-01-10 16:49:06.520,Main St at Devens St,Lewis Wharf at Atlantic Ave,42.374120474,-71.063436151,42.363871,-71.050877,member
+classic_bike,2026-01-14 09:03:25.757,2026-01-14 09:15:18.292,Main St at Thompson Sq,Surface Rd at State Street,42.374878467440965,-71.06383498767171,42.359743,-71.052602,member
+classic_bike,2026-01-12 07:29:11.210,2026-01-12 07:38:45.707,Northern Strand at Bike Kitchen ,Harris Park,42.420627,-71.072175,42.41081837243052,-71.08152866385353,member
+classic_bike,2026-01-18 12:07:29.084,2026-01-18 12:30:30.323,Hyde Park Ave at Walk Hill St,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,42.29606704649873,-71.11601199963843,42.325333,-71.075354,member
+classic_bike,2026-01-14 17:46:03.247,2026-01-14 17:52:41.472,New Edgerly Plaza - Westland Ave at Edgerly Rd,Boylston St at Exeter St,42.34367194,-71.08742,42.349589423682445,-71.0794677917329,member
+electric_bike,2026-01-13 16:51:11.583,2026-01-13 17:11:31.455,Mugar Way at Beacon St,Boston Landing,42.355592608,-71.072821498,42.356560923089404,-71.14167537549292,member
+classic_bike,2026-01-22 14:35:10.073,2026-01-22 15:57:12.058,Massachusetts Ave at Boylston St.,Boylston St at Exeter St,42.34752,-71.088012,42.349589423682445,-71.0794677917329,casual
+classic_bike,2026-01-12 13:22:13.829,2026-01-12 13:32:06.347,Main St at Thompson Sq,Cross St at Stillman St,42.374878467440965,-71.06383498767171,42.36370786,-71.05749336,member
+electric_bike,2026-01-02 16:02:00.908,2026-01-02 16:08:54.276,Troy Boston,Boylston St at Exeter St,42.34383297,-71.062279224,42.349589423682445,-71.0794677917329,member
+electric_bike,2026-01-08 10:01:11.457,2026-01-08 10:20:33.280,Boynton Yards at 101 South Street,St Mary's,42.37546,-71.091217,42.346197076555455,-71.10728681087494,member
+electric_bike,2026-01-02 11:58:19.830,2026-01-02 12:13:29.060,Central Square at Mass Ave / Essex St,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,42.36507,-71.1031,42.325333,-71.075354,member
+electric_bike,2026-01-07 09:03:54.974,2026-01-07 09:10:50.455,Cross St at Hanover St,Chelsea St at Medford St,42.362811,-71.056067,42.37857,-71.05298,member
+classic_bike,2026-01-10 07:21:13.105,2026-01-10 07:41:00.627,Gardner St at Harvard Ave,Boylston St at Exeter St,42.353508,-71.131932,42.349589423682445,-71.0794677917329,member
+electric_bike,2026-01-09 11:10:41.444,2026-01-09 11:28:08.679,Kenmore Square - 660 Beacon St,Boylston St at Exeter St,42.34922,-71.095751,42.349589423682445,-71.0794677917329,member
+classic_bike,2026-01-10 12:06:00.330,2026-01-10 12:20:22.615,Kenmore Square - 660 Beacon St,Boylston St at Exeter St,42.34922,-71.095751,42.349589423682445,-71.0794677917329,member
+classic_bike,2026-01-15 13:10:26.676,2026-01-15 13:14:29.224,Tremont St at W. Dedham St,Shawmut Ave at Oak St W,42.34254913737952,-71.07421449387857,42.34854543411198,-71.06559185315746,member
+classic_bike,2026-01-01 18:36:02.272,2026-01-01 18:47:01.646,Teele Square,Medford St at Warren St,42.40087950159558,-71.12590793383788,42.41649057463282,-71.14813429053619,member
+electric_bike,2026-01-08 08:22:40.452,2026-01-08 08:26:07.032,Fan Pier,Purchase St at Pearl St,42.3533905070523,-71.04457139968872,42.354659,-71.053181,member
+classic_bike,2026-01-05 17:32:48.304,2026-01-05 17:41:27.901,Dorchester Ave at Gillette Park,Shawmut Ave at Oak St W,42.344040510016356,-71.05737626552582,42.34854543411198,-71.06559185315746,member
+classic_bike,2026-01-13 17:41:11.903,2026-01-13 17:54:01.178,Congress St at Boston Wharf Rd,Shawmut Ave at Oak St W,42.34951487,-71.046713,42.34854543411198,-71.06559185315746,member
+electric_bike,2026-01-07 17:49:55.507,2026-01-07 17:57:21.679,Dorchester Ave at Gillette Park,Shawmut Ave at Oak St W,42.344040510016356,-71.05737626552582,42.34854543411198,-71.06559185315746,member
+classic_bike,2026-01-05 12:37:42.579,2026-01-05 12:43:38.713,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.344040510016356,-71.05737626552582,42.351586001198456,-71.04569256305693,member
+electric_bike,2026-01-14 14:05:45.953,2026-01-14 14:42:49.207,Washington St at Talbot Ave,Fields Corner T Stop,42.290333,-71.071806,42.299633488420625,-71.06068975823291,member
+classic_bike,2026-01-11 10:59:18.142,2026-01-11 11:05:08.293,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.344040510016356,-71.05737626552582,42.351586001198456,-71.04569256305693,member
+classic_bike,2026-01-20 17:41:22.439,2026-01-20 17:46:45.327,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.344040510016356,-71.05737626552582,42.351586001198456,-71.04569256305693,member
+classic_bike,2026-01-09 13:42:56.661,2026-01-09 13:49:13.766,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.344040510016356,-71.05737626552582,42.351586001198456,-71.04569256305693,member
+classic_bike,2026-01-28 19:02:06.344,2026-01-28 19:07:57.346,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.344040510016356,-71.05737626552582,42.351586001198456,-71.04569256305693,member
+classic_bike,2026-01-06 17:11:09.552,2026-01-06 17:27:07.687,Medford St at McNulty Ct,Main St at Austin St,42.37916,-71.0578627,42.375603,-71.064608,member
+electric_bike,2026-01-07 18:19:25.902,2026-01-07 18:54:21.130,Seaport Blvd at Sleeper St,Clinton St at North St,42.35317809186252,-71.04817356923377,42.3607028354884,-71.05524927377701,member
+classic_bike,2026-01-27 19:19:37.778,2026-01-27 19:31:17.791,Medford St at McNulty Ct,Sullivan Square,42.37916,-71.0578627,42.384452256358436,-71.07514854529654,member
+electric_bike,2026-01-17 14:35:56.327,2026-01-17 14:41:41.918,Seaport Blvd at Sleeper St,645 Summer St,42.35317809186252,-71.04817356923377,42.341780891371904,-71.03987016504107,member
+electric_bike,2026-01-07 07:48:35.422,2026-01-07 07:51:13.766,Seaport Blvd at Sleeper St,Purchase St at Pearl St,42.35317809186252,-71.04817356923377,42.354659,-71.053181,member
+classic_bike,2026-01-14 08:15:19.935,2026-01-14 08:21:46.767,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.344040510016356,-71.05737626552582,42.351586001198456,-71.04569256305693,member
+electric_bike,2026-01-06 10:54:26.281,2026-01-06 11:02:34.429,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.343989015,-71.057377577,42.351586001198456,-71.04569256305693,member
+electric_bike,2026-01-09 09:29:39.918,2026-01-09 09:36:10.910,Dorchester Ave at Gillette Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.344070077,-71.057310104,42.351586001198456,-71.04569256305693,member
+classic_bike,2026-01-06 19:57:27.892,2026-01-06 20:18:31.235,Harvard Square at Mass Ave/ Dunster,40 Thorndike St,42.373268,-71.118579,42.369061,-71.079999,member
+electric_bike,2026-01-13 17:06:04.667,2026-01-13 17:17:09.598,One Kendall Square at Hampshire St / Portland St,Sullivan Square,42.366032004,-71.091265321,42.384452256358436,-71.07514854529654,member
+classic_bike,2026-01-04 16:10:21.658,2026-01-04 16:15:09.069,Medford St at McNulty Ct,Main St at Austin St,42.37916,-71.0578627,42.375603,-71.064608,member
+classic_bike,2026-01-12 17:13:19.299,2026-01-12 17:22:05.378,Cross St at Hanover St,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.362811,-71.056067,42.351586001198456,-71.04569256305693,member
+classic_bike,2026-01-16 17:18:37.183,2026-01-16 17:28:58.978,Congress St at Boston City Hall,Main St at Austin St,42.36041774637169,-71.05752243543975,42.375603,-71.064608,member
+classic_bike,2026-01-28 18:24:20.884,2026-01-28 18:39:47.709,MIT Pacific St at Purrington St,40 Thorndike St,42.35957320109044,-71.10129475593567,42.369061,-71.079999,member
+electric_bike,2026-01-08 08:14:34.440,2026-01-08 08:22:31.276,Mt Auburn,Cambridge Main Library at Broadway / Trowbridge St,42.374812,-71.132898,42.373379,-71.111075,member
+classic_bike,2026-01-09 07:54:18.891,2026-01-09 08:01:57.974,Hyde Park Ave at Walk Hill St,Hyde Park Ave at Walk Hill St,42.29606704649873,-71.11601199963843,42.29606704649873,-71.11601199963843,member
+electric_bike,2026-01-08 19:21:08.559,2026-01-08 19:42:02.349,Medford St at McNulty Ct,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.379149437,-71.057856321,42.3436658245146,-71.08582377433777,member
+classic_bike,2026-01-09 09:31:16.873,2026-01-09 09:34:31.181,Galileo Galilei Way at Main Street,One Broadway / Kendall Sq at Main St / 3rd St,42.363003781560096,-71.08974037706501,42.36224178650923,-71.0831107199192,member
+electric_bike,2026-01-09 08:49:08.239,2026-01-09 08:55:28.047,Huntington Ave at Mass Art,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.336585554561154,-71.0988699646623,42.3436658245146,-71.08582377433777,member
+electric_bike,2026-01-06 16:26:10.344,2026-01-06 16:42:35.141,Beacon St at Washington / Kirkland,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.37875351212593,-71.10707223415375,42.3436658245146,-71.08582377433777,member
+classic_bike,2026-01-16 11:07:43.430,2026-01-16 11:15:58.120,Tremont St at E Berkeley St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.345392,-71.069616,42.3436658245146,-71.08582377433777,member
+electric_bike,2026-01-06 18:37:04.718,2026-01-06 18:43:08.945,Grand Union Blvd at Revolution Dr,Broadway at Central St,42.391658,-71.080351,42.39517150121575,-71.09850591982195,member
+electric_bike,2026-01-07 21:58:29.429,2026-01-07 22:06:35.917,Teele Square,Broadway at Central St,42.40087950159558,-71.12590793383788,42.39517150121575,-71.09850591982195,member
+electric_bike,2026-01-03 12:11:06.911,2026-01-03 12:15:14.618,Tremont St at W. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.34254913737952,-71.07421449387857,42.3436658245146,-71.08582377433777,member
+classic_bike,2026-01-23 14:05:38.216,2026-01-23 14:06:47.915,Kenmore Square - 660 Beacon St,Deerfield St at Commonwealth Ave,42.34922,-71.095751,42.34924376955301,-71.09728209692548,member
+classic_bike,2026-01-29 09:37:12.989,2026-01-29 09:44:26.633,Massachusetts Ave at Boylston St.,Deerfield St at Commonwealth Ave,42.34752,-71.088012,42.34924376955301,-71.09728209692548,member
+electric_bike,2026-01-16 11:56:28.492,2026-01-16 12:09:12.375,Central Square at Mass Ave / Essex St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.36507,-71.1031,42.3436658245146,-71.08582377433777,member
+classic_bike,2026-01-29 18:06:07.874,2026-01-29 18:33:29.925,Central Square at Mass Ave / Essex St,Broadway at Central St,42.36507,-71.1031,42.39517150121575,-71.09850591982195,member
+classic_bike,2026-01-15 10:21:38.872,2026-01-15 10:35:57.884,Sennott Park Broadway at Norfolk Street,One Broadway / Kendall Sq at Main St / 3rd St,42.36860524248197,-71.09930185605663,42.36224178650923,-71.0831107199192,member
+classic_bike,2026-01-21 12:12:40.416,2026-01-21 12:31:10.104,Sennott Park Broadway at Norfolk Street,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.36860524248197,-71.09930185605663,42.3436658245146,-71.08582377433777,member
+classic_bike,2026-01-16 08:01:24.171,2026-01-16 08:20:53.551,Clarendon Hill at Broadway,Broadway at Central St,42.405862,-71.131787,42.39517150121575,-71.09850591982195,member
+electric_bike,2026-01-13 17:27:07.040,2026-01-13 17:29:36.372,Somerville City Hall Annex,Broadway at Central St,42.39189811591863,-71.09745375830244,42.39517150121575,-71.09850591982195,member
+electric_bike,2026-01-23 21:36:02.126,2026-01-23 21:41:57.637,Grove St at Community Path,Broadway at Central St,42.396289229,-71.119903803,42.39517150121575,-71.09850591982195,member
+classic_bike,2026-01-23 16:11:39.887,2026-01-23 16:21:25.609,Danehy Park at New Street,Graham and Parks School – Linnaean St at Walker St,42.389456,-71.139019,42.38294430172271,-71.12449831038248,member

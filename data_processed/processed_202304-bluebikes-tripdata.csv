@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+docked_bike,2023-04-13 13:49:59,2023-04-13 13:55:04,Innovation Lab - 125 Western Ave at Batten Way,Soldiers Field Park - 111 Western Ave,42.363713,-71.124598,42.364263,-71.118276,member
+docked_bike,2023-04-25 09:44:38,2023-04-25 09:51:28,Museum of Science,One Broadway / Kendall Sq at Main St / 3rd St,42.36769,-71.071163,42.362242,-71.083111,member
+docked_bike,2023-04-24 18:39:31,2023-04-24 18:58:05,New Balance - 20 Guest St,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,42.357329,-71.146735,42.337417,-71.102861,casual
+docked_bike,2023-04-04 19:25:31,2023-04-04 19:32:14,Museum of Science,Gore Street at Lambert Street,42.36769,-71.071163,42.37308,-71.086342,member
+docked_bike,2023-04-11 08:36:14,2023-04-11 08:52:39,Museum of Science,Columbus Ave at W. Canton St,42.36769,-71.071163,42.344742,-71.076482,member
+docked_bike,2023-04-25 17:44:55,2023-04-25 17:54:46,Foley St at Grand Union Blvd,Main St at Baldwin St,42.393018,-71.080717,42.380857,-71.070629,member
+docked_bike,2023-04-26 15:10:10,2023-04-26 15:54:54,Centre St at Seaverns Ave,Arsenal Yards,42.31212,-71.114298,42.362774,-71.157649,casual
+docked_bike,2023-04-14 19:39:29,2023-04-14 22:51:16,Centre St at Seaverns Ave,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.31212,-71.114298,42.366621,-71.114214,casual
+docked_bike,2023-04-27 16:43:31,2023-04-27 17:05:09,New Balance - 20 Guest St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.357329,-71.146735,42.366621,-71.114214,member
+docked_bike,2023-04-22 00:39:47,2023-04-22 00:48:07,Tremont St at Northampton St,St. Alphonsus St at Tremont St,42.338432,-71.08169,42.333293,-71.101246,casual
+docked_bike,2023-04-14 14:59:18,2023-04-14 15:16:11,Innovation Lab - 125 Western Ave at Batten Way,Ames St at Main St,42.363713,-71.124598,42.3625,-71.08822,member
+docked_bike,2023-04-10 11:15:16,2023-04-10 11:31:26,Innovation Lab - 125 Western Ave at Batten Way,Ames St at Main St,42.363713,-71.124598,42.3625,-71.08822,member
+docked_bike,2023-04-21 07:02:29,2023-04-21 07:08:04,Harrison Ave at E. Dedham St,Back Bay T Stop - Dartmouth St at Stuart St,42.339194,-71.06975,42.348074,-71.07657,member
+docked_bike,2023-04-06 17:25:55,2023-04-06 17:48:07,Innovation Lab - 125 Western Ave at Batten Way,Sullivan Square,42.363713,-71.124598,42.384452,-71.075149,member
+docked_bike,2023-04-25 06:10:44,2023-04-25 06:33:15,Washington St at Myrtle St,Shawmut Ave at Oak St W,42.381751,-71.083952,42.348545,-71.065592,member
+docked_bike,2023-04-19 08:24:10,2023-04-19 08:39:23,West End Park,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.365908,-71.064467,42.351586,-71.045693,member
+docked_bike,2023-04-13 17:55:22,2023-04-13 18:09:57,Harvard St at Greene-Rose Heritage Park,Lesley University,42.365994,-71.095222,42.386748,-71.119019,member
+docked_bike,2023-04-27 17:26:03,2023-04-27 17:42:33,359 Broadway - Broadway at Fayette Street,Lesley University,42.370803,-71.104412,42.386748,-71.119019,member
+docked_bike,2023-04-01 23:11:38,2023-04-01 23:59:01,New Balance - 20 Guest St,Coolidge Sq.,42.357329,-71.146735,42.372076,-71.156831,casual
+docked_bike,2023-04-01 23:12:03,2023-04-01 23:59:08,New Balance - 20 Guest St,Coolidge Sq.,42.357329,-71.146735,42.372076,-71.156831,casual
+docked_bike,2023-04-20 17:36:22,2023-04-20 17:38:42,Danehy Park,Danehy Park at New Street,42.388966,-71.132788,42.389456,-71.139019,member
+docked_bike,2023-04-08 16:53:17,2023-04-08 17:11:40,Boylston St at Charles St (Temp Winter Location),Mass Ave at Albany St,42.352585,-71.067703,42.361358,-71.096703,member
+docked_bike,2023-04-13 20:09:14,2023-04-13 20:16:01,Harvard St at Greene-Rose Heritage Park,Mass Ave at Albany St,42.365994,-71.095222,42.361358,-71.096703,member
+docked_bike,2023-04-22 18:43:04,2023-04-22 19:05:06,359 Broadway - Broadway at Fayette Street,Lewis Wharf at Atlantic Ave,42.370803,-71.104412,42.363871,-71.050877,member
+docked_bike,2023-04-29 12:52:25,2023-04-29 12:59:52,359 Broadway - Broadway at Fayette Street,Mass Ave at Albany St,42.370803,-71.104412,42.361358,-71.096703,member
+docked_bike,2023-04-03 17:58:16,2023-04-03 18:06:29,Harvard St at Greene-Rose Heritage Park,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.365994,-71.095222,42.366621,-71.114214,member
+docked_bike,2023-04-07 19:25:21,2023-04-07 19:27:49,Harvard St at Greene-Rose Heritage Park,Mass Ave at Albany St,42.365994,-71.095222,42.361358,-71.096703,member
+docked_bike,2023-04-14 19:41:57,2023-04-14 20:18:28,Harvard St at Greene-Rose Heritage Park,Mass Ave at Albany St,42.365994,-71.095222,42.361358,-71.096703,casual
+docked_bike,2023-04-13 07:53:53,2023-04-13 08:04:03,State Street at Channel Center,Lewis Wharf at Atlantic Ave,42.344137,-71.052608,42.363871,-71.050877,member
+docked_bike,2023-04-12 17:30:46,2023-04-12 17:41:07,Museum of Science,Lewis Wharf at Atlantic Ave,42.36769,-71.071163,42.363871,-71.050877,member
+docked_bike,2023-04-12 11:30:47,2023-04-12 11:38:41,Innovation Lab - 125 Western Ave at Batten Way,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.363713,-71.124598,42.366621,-71.114214,casual
+docked_bike,2023-04-28 21:13:15,2023-04-28 21:33:12,Tremont St at Northampton St,Lewis Wharf at Atlantic Ave,42.338432,-71.08169,42.363871,-71.050877,member
+docked_bike,2023-04-27 19:57:25,2023-04-27 20:06:58,Newbury St at Hereford St,Mass Ave at Albany St,42.348717,-71.085954,42.361358,-71.096703,member
+docked_bike,2023-04-01 12:08:49,2023-04-01 12:19:47,Ames St at Broadway,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.363693,-71.087567,42.366621,-71.114214,member
+docked_bike,2023-04-19 14:50:42,2023-04-19 15:01:35,Ames St at Broadway,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.363693,-71.087567,42.366621,-71.114214,member
+docked_bike,2023-04-03 17:36:08,2023-04-03 17:48:33,Ames St at Broadway,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.363693,-71.087567,42.366621,-71.114214,member
+docked_bike,2023-04-10 16:40:39,2023-04-10 16:52:35,Ames St at Broadway,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.363693,-71.087567,42.366621,-71.114214,member
+docked_bike,2023-04-01 19:04:52,2023-04-01 19:16:14,Porter Square Station,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.387995,-71.119084,42.366621,-71.114214,member
+docked_bike,2023-04-14 18:03:46,2023-04-14 18:20:43,Porter Square Station,Mass Ave at Albany St,42.387995,-71.119084,42.361358,-71.096703,member
+docked_bike,2023-04-08 15:39:22,2023-04-08 16:00:16,South End Library - Tremont St at W Newton St,Lewis Wharf at Atlantic Ave,42.341332,-71.076847,42.363871,-71.050877,casual
+docked_bike,2023-04-02 13:06:41,2023-04-02 13:24:40,Porter Square Station,Mass Ave at Albany St,42.387995,-71.119084,42.361358,-71.096703,member
+docked_bike,2023-04-18 17:45:02,2023-04-18 18:35:20,Porter Square Station,Lewis Wharf at Atlantic Ave,42.387995,-71.119084,42.363871,-71.050877,casual
+docked_bike,2023-04-04 21:43:03,2023-04-04 21:55:13,Berkshire Street at Cambridge Street,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.372077,-71.089954,42.366621,-71.114214,member
+docked_bike,2023-04-18 13:42:59,2023-04-18 13:57:13,Danehy Park,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.388966,-71.132788,42.366621,-71.114214,casual
+docked_bike,2023-04-01 14:15:08,2023-04-01 14:21:35,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.377945,-71.116865,42.366621,-71.114214,member
+docked_bike,2023-04-26 06:54:24,2023-04-26 06:59:16,Dana Park,Mass Ave at Albany St,42.36178,-71.1081,42.361358,-71.096703,member
+docked_bike,2023-04-05 14:01:21,2023-04-05 14:18:32,South End Library - Tremont St at W Newton St,Savin Hill T Stop - S Sydney St at Bay St,42.341332,-71.076847,42.3106,-71.0539,member
+docked_bike,2023-04-15 12:15:13,2023-04-15 12:22:13,Clinton St at North St,Lewis Wharf at Atlantic Ave,42.360703,-71.055249,42.363871,-71.050877,casual
+docked_bike,2023-04-22 14:20:00,2023-04-22 14:27:41,Seaport Square - Seaport Blvd at Northern Ave,Lewis Wharf at Atlantic Ave,42.351482,-71.044361,42.363871,-71.050877,member
+docked_bike,2023-04-11 17:42:33,2023-04-11 17:50:22,Seaport Square - Seaport Blvd at Northern Ave,Lewis Wharf at Atlantic Ave,42.351482,-71.044361,42.363871,-71.050877,member
+docked_bike,2023-04-04 06:44:00,2023-04-04 06:51:28,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,Lewis Wharf at Atlantic Ave,42.351586,-71.045693,42.363871,-71.050877,member
+docked_bike,2023-04-26 12:12:46,2023-04-26 12:19:18,Innovation Lab - 125 Western Ave at Batten Way,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.363713,-71.124598,42.366621,-71.114214,casual
+docked_bike,2023-04-11 19:36:08,2023-04-11 19:54:01,Museum of Science,Mass Ave at Albany St,42.36769,-71.071163,42.361358,-71.096703,member
+docked_bike,2023-04-13 09:06:13,2023-04-13 09:26:01,Washington St at Myrtle St,Mass Ave at Albany St,42.381751,-71.083952,42.361358,-71.096703,member
+docked_bike,2023-04-11 11:49:15,2023-04-11 11:57:52,Berkshire Street at Cambridge Street,Ames St at Main St,42.372077,-71.089954,42.3625,-71.08822,member
+docked_bike,2023-04-24 12:05:25,2023-04-24 12:18:44,South End Library - Tremont St at W Newton St,One Memorial Drive,42.341332,-71.076847,42.361619,-71.080436,member
+docked_bike,2023-04-27 09:25:18,2023-04-27 09:31:32,Berkshire Street at Cambridge Street,Ames St at Main St,42.372077,-71.089954,42.3625,-71.08822,member
+docked_bike,2023-04-24 18:33:44,2023-04-24 18:55:25,30 Dane St,St. Alphonsus St at Tremont St,42.381001,-71.104025,42.333293,-71.101246,casual
+docked_bike,2023-04-25 20:20:24,2023-04-25 20:40:29,30 Dane St,St. Alphonsus St at Tremont St,42.381001,-71.104025,42.333293,-71.101246,casual
+docked_bike,2023-04-13 16:37:08,2023-04-13 16:58:00,Washington Sq,Ames St at Main St,42.339858,-71.134212,42.3625,-71.08822,member
+docked_bike,2023-04-21 10:41:18,2023-04-21 10:51:05,359 Broadway - Broadway at Fayette Street,Ames St at Main St,42.370803,-71.104412,42.3625,-71.08822,member
+docked_bike,2023-04-06 09:17:05,2023-04-06 09:27:45,359 Broadway - Broadway at Fayette Street,Ames St at Main St,42.370803,-71.104412,42.3625,-71.08822,member
+docked_bike,2023-04-18 08:27:40,2023-04-18 08:37:56,359 Broadway - Broadway at Fayette Street,Ames St at Main St,42.370803,-71.104412,42.3625,-71.08822,member
+docked_bike,2023-04-25 09:03:36,2023-04-25 09:14:16,359 Broadway - Broadway at Fayette Street,Ames St at Main St,42.370803,-71.104412,42.3625,-71.08822,member
+docked_bike,2023-04-11 10:02:10,2023-04-11 10:12:18,359 Broadway - Broadway at Fayette Street,Ames St at Main St,42.370803,-71.104412,42.3625,-71.08822,member
+docked_bike,2023-04-18 13:02:06,2023-04-18 13:09:04,Berkshire Street at Cambridge Street,MIT Carleton St at Amherst St,42.372077,-71.089954,42.360542,-71.086698,member
+docked_bike,2023-04-27 16:47:46,2023-04-27 16:50:03,South End Library - Tremont St at W Newton St,Columbus Ave at W. Canton St,42.341332,-71.076847,42.344742,-71.076482,member
+docked_bike,2023-04-29 12:09:41,2023-04-29 12:35:15,Dana Park,Landmark Center - Brookline Ave at Park Dr,42.36178,-71.1081,42.343691,-71.102353,member
+docked_bike,2023-04-18 17:29:09,2023-04-18 19:38:59,Danehy Park,,42.388966,-71.132788,,,casual
+docked_bike,2023-04-05 22:36:18,2023-04-13 19:26:02,Day Sq,,42.379295,-71.027733,,,casual
+docked_bike,2023-04-26 06:38:42,2023-04-26 06:51:41,Dana Park,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,42.36178,-71.1081,42.337417,-71.102861,member
+docked_bike,2023-04-03 18:13:38,2023-04-03 18:18:47,Porter Square Station,Rindge Avenue - O'Neill Library,42.387995,-71.119084,42.392766,-71.129042,member
+docked_bike,2023-04-15 15:37:02,2023-04-15 15:53:14,Porter Square Station,Rindge Avenue - O'Neill Library,42.387995,-71.119084,42.392766,-71.129042,casual
+docked_bike,2023-04-14 23:03:44,2023-04-14 23:18:23,South End Library - Tremont St at W Newton St,MIT Carleton St at Amherst St,42.341332,-71.076847,42.360542,-71.086698,member
+docked_bike,2023-04-30 11:48:49,2023-04-30 11:59:01,South End Library - Tremont St at W Newton St,Columbus Ave at W. Canton St,42.341332,-71.076847,42.344742,-71.076482,member
+docked_bike,2023-04-06 17:06:44,2023-04-06 17:24:37,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Gore Street at Lambert Street,42.377945,-71.116865,42.37308,-71.086342,member
+docked_bike,2023-04-02 17:27:15,2023-04-02 17:45:34,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,Gore Street at Lambert Street,42.377945,-71.116865,42.37308,-71.086342,member
+docked_bike,2023-04-12 17:11:04,2023-04-12 17:34:10,Boylston St at Charles St (Temp Winter Location),HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,42.352585,-71.067703,42.337417,-71.102861,member
+docked_bike,2023-04-03 20:24:37,2023-04-03 20:31:13,John Ahern Field at Kennedy-Longfellow School,MIT Carleton St at Amherst St,42.369036,-71.08631,42.360542,-71.086698,member
+docked_bike,2023-04-01 23:37:38,2023-04-01 23:59:28,The Overlook at St. Gabriel's,Landmark Center - Brookline Ave at Park Dr,42.34679,-71.145498,42.343691,-71.102353,casual
+docked_bike,2023-04-29 18:39:45,2023-04-29 18:47:06,MIT Stata Center at Vassar St / Main St,Gore Street at Lambert Street,42.362131,-71.091156,42.37308,-71.086342,member
+docked_bike,2023-04-25 08:35:05,2023-04-25 09:16:57,359 Broadway - Broadway at Fayette Street,,42.370803,-71.104412,,,casual
+docked_bike,2023-04-04 17:54:46,2023-04-04 18:10:16,Harrison Ave at E. Dedham St,Landmark Center - Brookline Ave at Park Dr,42.339194,-71.06975,42.343691,-71.102353,member
+docked_bike,2023-04-09 17:30:05,2023-04-15 15:47:25,Blue Hill Ave at Almont St,,42.274621,-71.093726,,,casual
+docked_bike,2023-04-02 12:05:00,2023-04-02 12:29:23,Harrison Ave at Mullins Way,Landmark Center - Brookline Ave at Park Dr,42.345216,-71.06384,42.343691,-71.102353,member
+docked_bike,2023-04-24 22:15:25,2023-04-28 14:44:45,Talbot Ave At Blue Hill Ave,,42.294583,-71.087111,,,casual
+docked_bike,2023-04-26 17:47:07,2023-04-26 18:09:12,MIT Hayward St at Amherst St,MIT Carleton St at Amherst St,42.360859,-71.085519,42.360542,-71.086698,member
+docked_bike,2023-04-15 16:19:18,2023-04-15 16:35:02,MIT Hayward St at Amherst St,,42.360859,-71.085519,,,member
+docked_bike,2023-04-18 18:24:19,2023-04-18 18:46:13,Broad St at Central St,Landmark Center - Brookline Ave at Park Dr,42.358494,-71.054265,42.343691,-71.102353,member
+docked_bike,2023-04-12 08:06:08,2023-04-12 08:37:41,Charlestown Navy Yard,Landmark Center - Brookline Ave at Park Dr,42.374125,-71.054812,42.343691,-71.102353,casual
+docked_bike,2023-04-03 18:03:59,2023-04-03 18:25:45,Coolidge Corner - Beacon St at Centre St,Columbus Ave at W. Canton St,42.341598,-71.123338,42.344742,-71.076482,member
+docked_bike,2023-04-23 21:31:21,2023-04-23 21:38:12,Commonwealth Ave At Babcock St,Marion St at Harvard St,42.351547,-71.121262,42.340122,-71.120706,member
+docked_bike,2023-04-28 10:46:00,2023-04-28 11:09:24,30 Dane St,MIT Carleton St at Amherst St,42.381001,-71.104025,42.360542,-71.086698,member
+docked_bike,2023-04-22 13:01:27,2023-04-22 13:04:17,MIT Stata Center at Vassar St / Main St,MIT Carleton St at Amherst St,42.362131,-71.091156,42.360542,-71.086698,member
+docked_bike,2023-04-21 14:34:56,2023-04-21 15:02:01,Boylston St at Charles St (Temp Winter Location),Gore Street at Lambert Street,42.352585,-71.067703,42.37308,-71.086342,member
+docked_bike,2023-04-15 13:35:47,2023-04-15 14:08:08,Harvard University River Houses at DeWolfe St / Cowperthwaite St,Landmark Center - Brookline Ave at Park Dr,42.369239,-71.11687,42.343691,-71.102353,casual
+docked_bike,2023-04-20 12:29:23,2023-04-20 12:38:28,MIT Stata Center at Vassar St / Main St,Gore Street at Lambert Street,42.362131,-71.091156,42.37308,-71.086342,member
+docked_bike,2023-04-27 20:33:54,2023-04-27 21:13:52,30 Dane St,Marion St at Harvard St,42.381001,-71.104025,42.340122,-71.120706,casual
+docked_bike,2023-04-24 15:50:25,2023-04-24 16:01:33,MIT Stata Center at Vassar St / Main St,,42.362131,-71.091156,,,member

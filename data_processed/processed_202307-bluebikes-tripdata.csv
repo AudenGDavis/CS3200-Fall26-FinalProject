@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+docked_bike,2023-07-18 13:48:34,2023-07-18 13:58:44,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.331184,-71.095171,42.343666,-71.085824,member
+docked_bike,2023-07-19 12:16:30,2023-07-19 12:25:23,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.331184,-71.095171,42.343666,-71.085824,member
+docked_bike,2023-07-28 17:49:26,2023-07-28 18:00:08,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.331184,-71.095171,42.343666,-71.085824,member
+docked_bike,2023-07-22 23:14:17,2023-07-22 23:23:32,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.331184,-71.095171,42.343666,-71.085824,member
+docked_bike,2023-07-21 18:41:22,2023-07-21 18:49:00,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Northeastern University - North Parking Lot,42.331184,-71.095171,42.341814,-71.090179,member
+docked_bike,2023-07-23 14:44:42,2023-07-26 08:12:28,Salem MBTA - Washington at Federal St,Salem Willows Park,42.523452,-70.896111,42.534669,-70.870214,casual
+docked_bike,2023-07-23 02:57:53,2023-07-23 03:05:46,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Northeastern University - North Parking Lot,42.331184,-71.095171,42.341814,-71.090179,casual
+docked_bike,2023-07-31 14:09:39,2023-07-31 14:40:08,Cambridge Main Library at Broadway / Trowbridge St,Northeastern University - North Parking Lot,42.373379,-71.111075,42.341814,-71.090179,member
+docked_bike,2023-07-27 19:15:53,2023-07-27 19:46:24,Cambridge Main Library at Broadway / Trowbridge St,Hayes Square - Vine St at Moulton St,42.373379,-71.111075,42.377022,-71.056605,member
+docked_bike,2023-07-26 22:14:28,2023-07-26 22:58:30,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Broad Canal Way at Third Street,42.331184,-71.095171,42.363045,-71.082871,casual
+docked_bike,2023-07-26 13:29:33,2023-07-26 13:40:19,Boylston St at Arlington St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.35206,-71.070464,42.343666,-71.085824,member
+docked_bike,2023-07-10 18:41:38,2023-07-10 18:55:11,East Somerville Library (Broadway and Illinois),Broadway at Central St,42.387628,-71.083187,42.395172,-71.098506,member
+docked_bike,2023-07-12 19:32:37,2023-07-12 19:45:41,The Overlook at St. Gabriel's,Cleveland Circle,42.34679,-71.145498,42.335543,-71.150615,casual
+docked_bike,2023-07-24 19:58:35,2023-07-24 20:15:16,Cambridge Dept. of Public Works -147 Hampshire St.,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.371197,-71.097599,42.343666,-71.085824,member
+docked_bike,2023-07-16 04:40:34,2023-07-16 04:56:54,South Station - 700 Atlantic Ave,Deerfield St at Commonwealth Ave,42.352175,-71.055547,42.349244,-71.097282,member
+docked_bike,2023-07-10 20:06:08,2023-07-10 20:34:53,South Station - 700 Atlantic Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.352175,-71.055547,42.343666,-71.085824,casual
+docked_bike,2023-07-23 14:17:19,2023-07-23 14:33:21,Aquarium T Stop - 200 Atlantic Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.359912,-71.05143,42.343666,-71.085824,casual
+docked_bike,2023-07-30 13:33:10,2023-07-30 14:07:50,Aquarium T Stop - 200 Atlantic Ave,Deerfield St at Commonwealth Ave,42.359912,-71.05143,42.349244,-71.097282,casual
+docked_bike,2023-07-19 14:47:06,2023-07-19 15:32:05,Aquarium T Stop - 200 Atlantic Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.359912,-71.05143,42.343666,-71.085824,casual
+docked_bike,2023-07-19 14:46:53,2023-07-19 15:32:12,Aquarium T Stop - 200 Atlantic Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.359912,-71.05143,42.343666,-71.085824,casual
+docked_bike,2023-07-28 02:34:16,2023-07-28 02:47:21,One Beacon St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.358478,-71.061351,42.343666,-71.085824,member
+docked_bike,2023-07-07 00:01:45,2023-07-07 00:25:03,Aquarium T Stop - 200 Atlantic Ave,Deerfield St at Commonwealth Ave,42.359912,-71.05143,42.349244,-71.097282,member
+docked_bike,2023-07-12 17:31:49,2023-07-12 17:42:41,Binney St / Sixth St,Bunker Hill Community College,42.366088,-71.086336,42.37409,-71.06906,member
+docked_bike,2023-07-27 18:19:35,2023-07-27 18:28:20,Binney St / Sixth St,Bunker Hill Community College,42.366088,-71.086336,42.37409,-71.06906,member
+docked_bike,2023-07-20 18:24:41,2023-07-20 18:36:06,Binney St / Sixth St,Bunker Hill Community College,42.366088,-71.086336,42.37409,-71.06906,member
+docked_bike,2023-07-07 17:24:35,2023-07-07 17:33:46,Binney St / Sixth St,Bunker Hill Community College,42.366088,-71.086336,42.37409,-71.06906,member
+docked_bike,2023-07-23 01:15:36,2023-07-23 01:28:02,One Beacon St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.358478,-71.061351,42.343666,-71.085824,casual
+docked_bike,2023-07-13 18:05:45,2023-07-13 18:11:11,Burlington Ave at Brookline Ave,Deerfield St at Commonwealth Ave,42.345733,-71.100694,42.349244,-71.097282,member
+docked_bike,2023-07-30 16:07:42,2023-07-30 16:12:42,Tremont St at W. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.342549,-71.074214,42.343666,-71.085824,member
+docked_bike,2023-07-10 21:44:17,2023-07-10 21:49:43,Tremont St at W. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.342549,-71.074214,42.343666,-71.085824,member
+docked_bike,2023-07-15 01:27:07,2023-07-15 02:00:10,Park Plaza at Charles St S.,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.351828,-71.067811,42.343666,-71.085824,casual
+docked_bike,2023-07-25 08:04:04,2023-07-25 08:12:13,Tremont St at W. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.342549,-71.074214,42.343666,-71.085824,member
+docked_bike,2023-07-26 08:06:26,2023-07-26 08:14:46,Tremont St at W. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.342549,-71.074214,42.343666,-71.085824,member
+docked_bike,2023-07-11 18:23:40,2023-07-11 18:32:05,Tremont St at W. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.342549,-71.074214,42.343666,-71.085824,member
+docked_bike,2023-07-20 08:10:11,2023-07-20 08:17:34,Tremont St at W. Dedham St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.342549,-71.074214,42.343666,-71.085824,member
+docked_bike,2023-07-30 13:27:08,2023-07-30 14:30:50,Beacon St at Massachusetts Ave,Deerfield St at Commonwealth Ave,42.350827,-71.089811,42.349244,-71.097282,casual
+docked_bike,2023-07-30 13:26:34,2023-07-30 14:31:16,Beacon St at Massachusetts Ave,Deerfield St at Commonwealth Ave,42.350827,-71.089811,42.349244,-71.097282,casual
+docked_bike,2023-07-01 11:20:05,2023-07-01 11:24:11,Beacon St at Massachusetts Ave,Deerfield St at Commonwealth Ave,42.350827,-71.089811,42.349244,-71.097282,member
+docked_bike,2023-07-14 16:43:10,2023-07-14 17:08:27,Smith Pl at Wilson Rd,Broadway at Central St,42.392397,-71.150583,42.395172,-71.098506,member
+docked_bike,2023-07-04 23:19:36,2023-07-04 23:33:41,Beacon St at Massachusetts Ave,Deerfield St at Commonwealth Ave,42.350827,-71.089811,42.349244,-71.097282,member
+docked_bike,2023-07-30 14:54:28,2023-07-30 15:02:54,Beacon St at Massachusetts Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.350827,-71.089811,42.343666,-71.085824,casual
+docked_bike,2023-07-17 14:02:26,2023-07-17 14:33:45,MIT Stata Center at Vassar St / Main St,Harvard Square at Brattle St / Eliot St,42.362131,-71.091156,42.373329,-71.120986,member
+docked_bike,2023-07-24 17:20:48,2023-07-24 17:33:35,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Lansdowne T Stop,42.331184,-71.095171,42.347345,-71.100168,member
+docked_bike,2023-07-14 20:04:56,2023-07-14 20:33:27,Cambridge Main Library at Broadway / Trowbridge St,645 Summer St,42.373379,-71.111075,42.341781,-71.03987,casual
+docked_bike,2023-07-15 21:53:06,2023-07-15 22:00:47,Cambridge Main Library at Broadway / Trowbridge St,Berkshire Street at Cambridge Street,42.373379,-71.111075,42.372077,-71.089954,member
+docked_bike,2023-07-22 18:23:29,2023-07-22 18:32:05,Cambridge Main Library at Broadway / Trowbridge St,Berkshire Street at Cambridge Street,42.373379,-71.111075,42.372077,-71.089954,member
+docked_bike,2023-07-08 18:23:14,2023-07-08 18:32:25,Cambridge Main Library at Broadway / Trowbridge St,Berkshire Street at Cambridge Street,42.373379,-71.111075,42.372077,-71.089954,member
+docked_bike,2023-07-07 20:00:07,2023-07-07 20:16:17,Cambridge Main Library at Broadway / Trowbridge St,Berkshire Street at Cambridge Street,42.373379,-71.111075,42.372077,-71.089954,member
+docked_bike,2023-07-09 20:42:26,2023-07-09 20:54:59,Cambridge Main Library at Broadway / Trowbridge St,Berkshire Street at Cambridge Street,42.373379,-71.111075,42.372077,-71.089954,member
+docked_bike,2023-07-29 17:11:29,2023-07-29 17:18:10,Cambridge Main Library at Broadway / Trowbridge St,Berkshire Street at Cambridge Street,42.373379,-71.111075,42.372077,-71.089954,member
+docked_bike,2023-07-15 11:07:34,2023-07-15 11:22:37,Roxbury Crossing T Stop - Columbus Ave at Tremont St,Walnut Ave at Warren St,42.331184,-71.095171,42.324081,-71.083235,member
+docked_bike,2023-07-13 12:11:42,2023-07-13 12:22:19,Cambridge Main Library at Broadway / Trowbridge St,Berkshire Street at Cambridge Street,42.373379,-71.111075,42.372077,-71.089954,member
+docked_bike,2023-07-19 18:43:52,2023-07-19 18:51:32,Cambridge Main Library at Broadway / Trowbridge St,Dana Park,42.373379,-71.111075,42.36178,-71.1081,member
+docked_bike,2023-07-30 17:40:22,2023-07-30 18:37:05,Boylston St at Arlington St,Cross St at Hanover St,42.35206,-71.070464,42.362811,-71.056067,casual
+docked_bike,2023-07-08 18:16:44,2023-07-08 18:30:51,Boylston St at Arlington St,Cross St at Hanover St,42.35206,-71.070464,42.362811,-71.056067,casual
+docked_bike,2023-07-18 08:49:45,2023-07-18 08:53:17,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-03 08:20:12,2023-07-03 08:23:44,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-25 08:58:37,2023-07-25 09:01:57,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-17 08:45:56,2023-07-17 08:49:48,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-19 08:51:21,2023-07-19 08:54:11,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-12 08:55:04,2023-07-12 08:58:18,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-11 08:31:33,2023-07-11 08:34:45,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-10 08:52:42,2023-07-10 08:55:28,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-21 09:02:34,2023-07-21 09:05:58,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-07 08:47:38,2023-07-07 08:50:26,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-06 08:41:56,2023-07-06 08:45:07,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-24 08:56:30,2023-07-24 08:59:20,Binney St / Sixth St,Broad Canal Way at Third Street,42.366088,-71.086336,42.363045,-71.082871,member
+docked_bike,2023-07-25 08:05:09,2023-07-25 08:22:15,One Beacon St,Broad Canal Way at Third Street,42.358478,-71.061351,42.363045,-71.082871,member
+docked_bike,2023-07-17 07:00:44,2023-07-17 07:12:41,One Beacon St,Broad Canal Way at Third Street,42.358478,-71.061351,42.363045,-71.082871,member
+docked_bike,2023-07-05 21:44:02,2023-07-05 22:10:03,One Beacon St,Northeastern University - North Parking Lot,42.358478,-71.061351,42.341814,-71.090179,member
+docked_bike,2023-07-31 18:25:10,2023-07-31 18:33:22,One Beacon St,Broad Canal Way at Third Street,42.358478,-71.061351,42.363045,-71.082871,member
+docked_bike,2023-07-04 17:02:41,2023-07-04 17:24:09,Beacon St at Massachusetts Ave,Hayes Square - Vine St at Moulton St,42.350827,-71.089811,42.377022,-71.056605,casual
+docked_bike,2023-07-12 18:15:04,2023-07-12 18:25:11,Cambridge Dept. of Public Works -147 Hampshire St.,Broad Canal Way at Third Street,42.371197,-71.097599,42.363045,-71.082871,member
+docked_bike,2023-07-21 20:41:45,2023-07-21 20:57:25,South Station - 700 Atlantic Ave,Hayes Square - Vine St at Moulton St,42.352175,-71.055547,42.377022,-71.056605,casual
+docked_bike,2023-07-21 11:45:53,2023-07-21 11:55:16,Cambridge Dept. of Public Works -147 Hampshire St.,Broad Canal Way at Third Street,42.371197,-71.097599,42.363045,-71.082871,casual
+docked_bike,2023-07-30 11:20:09,2023-07-30 11:29:57,Cambridge Dept. of Public Works -147 Hampshire St.,Broad Canal Way at Third Street,42.371197,-71.097599,42.363045,-71.082871,member
+docked_bike,2023-07-26 18:20:35,2023-07-26 18:43:57,Aquarium T Stop - 200 Atlantic Ave,Deerfield St at Commonwealth Ave,42.359912,-71.05143,42.349244,-71.097282,member
+docked_bike,2023-07-04 13:54:22,2023-07-04 14:06:21,One Beacon St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.358478,-71.061351,42.343666,-71.085824,member
+docked_bike,2023-07-07 00:02:02,2023-07-07 00:25:05,Aquarium T Stop - 200 Atlantic Ave,Deerfield St at Commonwealth Ave,42.359912,-71.05143,42.349244,-71.097282,member
+docked_bike,2023-07-08 16:23:45,2023-07-08 16:43:54,Aquarium T Stop - 200 Atlantic Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.359912,-71.05143,42.343666,-71.085824,member
+docked_bike,2023-07-04 23:45:33,2023-07-05 00:00:25,Binney St / Sixth St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.366088,-71.086336,42.343666,-71.085824,member
+docked_bike,2023-07-20 16:13:07,2023-07-20 16:31:56,One Beacon St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.358478,-71.061351,42.343666,-71.085824,member
+docked_bike,2023-07-04 15:24:50,2023-07-04 15:37:52,Binney St / Sixth St,Deerfield St at Commonwealth Ave,42.366088,-71.086336,42.349244,-71.097282,member
+docked_bike,2023-07-28 17:46:44,2023-07-28 18:00:33,Binney St / Sixth St,Deerfield St at Commonwealth Ave,42.366088,-71.086336,42.349244,-71.097282,casual
+docked_bike,2023-07-24 12:16:50,2023-07-24 12:56:19,Aquarium T Stop - 200 Atlantic Ave,Bunker Hill Community College,42.359912,-71.05143,42.37409,-71.06906,casual
+docked_bike,2023-07-24 12:16:56,2023-07-24 12:55:58,Aquarium T Stop - 200 Atlantic Ave,Bunker Hill Community College,42.359912,-71.05143,42.37409,-71.06906,casual
+docked_bike,2023-07-14 18:34:09,2023-07-14 18:39:26,Tremont St at Northampton St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.338432,-71.08169,42.343666,-71.085824,member
+docked_bike,2023-07-23 13:01:35,2023-07-23 13:25:38,Centre St at Seaverns Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.31212,-71.114298,42.343666,-71.085824,member
+docked_bike,2023-07-16 22:26:12,2023-07-16 22:39:52,Tremont St at Northampton St,Deerfield St at Commonwealth Ave,42.338432,-71.08169,42.349244,-71.097282,member
+docked_bike,2023-07-22 15:29:42,2023-07-22 15:55:03,Centre St at Seaverns Ave,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.31212,-71.114298,42.343666,-71.085824,member
+docked_bike,2023-07-05 16:34:08,2023-07-05 16:59:23,Museum of Science,Deerfield St at Commonwealth Ave,42.36769,-71.071163,42.349244,-71.097282,casual
+docked_bike,2023-07-11 08:32:01,2023-07-11 08:51:02,Innovation Lab - 125 Western Ave at Batten Way,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.363713,-71.124598,42.343666,-71.085824,member
+docked_bike,2023-07-28 10:39:36,2023-07-28 10:58:53,New Balance - 20 Guest St,Cleveland Circle,42.357329,-71.146735,42.335543,-71.150615,casual
+docked_bike,2023-07-19 17:05:54,2023-07-19 17:44:12,Foley St at Grand Union Blvd,Deerfield St at Commonwealth Ave,42.393018,-71.080717,42.349244,-71.097282,member
+docked_bike,2023-07-24 17:28:49,2023-07-24 17:38:54,MIT Stata Center at Vassar St / Main St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.362131,-71.091156,42.343666,-71.085824,member
+docked_bike,2023-07-20 17:08:13,2023-07-20 17:25:27,MIT Stata Center at Vassar St / Main St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.362131,-71.091156,42.343666,-71.085824,member
+docked_bike,2023-07-26 17:10:58,2023-07-26 17:21:55,MIT Stata Center at Vassar St / Main St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.362131,-71.091156,42.343666,-71.085824,member
+docked_bike,2023-07-08 14:03:15,2023-07-08 14:20:27,Boylston St at Arlington St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.35206,-71.070464,42.343666,-71.085824,casual
+docked_bike,2023-07-24 18:53:48,2023-07-24 19:11:01,Harvard University River Houses at DeWolfe St / Cowperthwaite St,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.369239,-71.11687,42.343666,-71.085824,member

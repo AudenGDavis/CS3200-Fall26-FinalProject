@@ -1,0 +1,100 @@
+start_time,end_time,start_station,start_latitude,start_longitude,end_station,end_latitude,end_longitude,bike_id,member_status,birth_year,gender
+2016-04-01 00:01:19,2016-04-01 00:20:32,Back Bay / South End Station,42.34807412317439,-71.07657015323639,Harvard University Housing - 111 Western Ave. at Soldiers Field Park ,42.365064,-71.119233,1005,Subscriber,1986,male
+2016-04-01 00:02:37,2016-04-01 00:04:36,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,678,Customer,1973,male
+2016-04-01 00:12:34,2016-04-01 00:18:51,B.U. Central - 725 Comm. Ave.,42.350406,-71.108279,Packard's Corner - Comm. Ave. at Brighton Ave.,42.352261,-71.123831,723,Subscriber,1990,male
+2016-04-01 00:15:59,2016-04-01 00:41:40,Tremont St / West St,42.354979,-71.063348,Roxbury Crossing Station,42.331184,-71.095171,544,Subscriber,1987,female
+2016-04-01 00:17:48,2016-04-01 00:28:24,Tremont St / West St,42.354979,-71.063348,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,846,Customer,1979,male
+2016-04-01 00:17:54,2016-04-01 00:30:21,B.U. Central - 725 Comm. Ave.,42.350406,-71.108279,Tremont St / West St,42.354979,-71.063348,1323,Subscriber,,
+2016-04-01 00:18:40,2016-04-01 00:28:36,Conway Park - Somerville Avenue,42.383405,-71.107593,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,1322,Subscriber,,
+2016-04-01 00:26:03,2016-04-01 00:32:12,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Harvard University Transportation Services - 175 North Harvard St,42.363796,-71.129164,1529,Subscriber,1988,male
+2016-04-01 00:30:13,2016-04-01 00:35:08,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,1027,Subscriber,1988,male
+2016-04-01 00:30:15,2016-04-01 00:35:04,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.366426,-71.105495,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,694,Subscriber,1985,male
+2016-04-01 00:32:14,2016-04-01 00:55:15,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Brighton Center,42.34894857235593,-71.15027189254761,1134,Customer,1971,male
+2016-04-01 00:34:11,2016-04-01 00:47:22,Christian Science Plaza,42.343864,-71.085918,JFK / UMASS at MBTA Station,42.320494,-71.051122,121,Subscriber,1988,male
+2016-04-01 00:41:48,2016-04-01 00:49:14,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,1121,Subscriber,1992,male
+2016-04-01 00:42:30,2016-04-01 00:56:36,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,646,Subscriber,1988,male
+2016-04-01 00:42:43,2016-04-01 00:56:19,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Binney St / Sixth St,42.366095,-71.086388,678,Subscriber,1985,male
+2016-04-01 01:00:32,2016-04-01 01:06:56,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,646,Subscriber,1989,male
+2016-04-01 01:25:43,2016-04-01 01:28:50,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.377945,-71.116865,1066,Subscriber,1988,male
+2016-04-01 01:29:44,2016-04-01 02:12:17,Tremont St / West St,42.354979,-71.063348,Tremont St / West St,42.354979,-71.063348,1323,Customer,1977,male
+2016-04-01 01:32:35,2016-04-01 01:35:05,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,174,Subscriber,1987,male
+2016-04-01 01:37:39,2016-04-01 02:14:20,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,Christian Science Plaza,42.343864,-71.085918,1019,Subscriber,,
+2016-04-01 01:40:54,2016-04-01 01:46:14,Ames St at Main St,42.3625,-71.08822,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,504,Subscriber,1992,male
+2016-04-01 01:47:49,2016-04-01 01:53:19,B.U. Central - 725 Comm. Ave.,42.350406,-71.108279,Packard's Corner - Comm. Ave. at Brighton Ave.,42.352261,-71.123831,749,Subscriber,1994,male
+2016-04-01 01:56:23,2016-04-01 02:09:24,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,411,Customer,1984,male
+2016-04-01 02:06:37,2016-04-01 02:18:40,HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.,42.337171,-71.102797,Agganis Arena - 925 Comm Ave.,42.351246,-71.115639,1072,Subscriber,1986,male
+2016-04-01 02:09:35,2016-04-01 02:16:51,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,Beacon St at Washington / Kirkland,42.37842,-71.105668,115,Customer,1982,male
+2016-04-01 02:10:39,2016-04-01 02:20:45,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,TD Garden - Causeway at Portal Park #2,42.366222,-71.059914,101,Customer,1984,male
+2016-04-01 02:14:04,2016-04-01 02:28:51,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,Boylston St / Washington St,42.352409,-71.062679,522,Subscriber,,
+2016-04-01 02:18:43,2016-04-01 02:29:04,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,Boylston St / Washington St,42.352409,-71.062679,785,Subscriber,,
+2016-04-01 02:18:57,2016-04-01 02:28:55,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,Boylston St / Washington St,42.352409,-71.062679,684,Subscriber,,
+2016-04-01 02:21:07,2016-04-01 02:25:44,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,Lafayette Square at Mass Ave / Main St / Columbia St,42.36346469304347,-71.10057324171066,180,Customer,1991,male
+2016-04-01 02:26:17,2016-04-01 03:03:16,Innovation Lab - 125 Western Ave. at Batten Way,42.363732,-71.124565,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,788,Subscriber,1984,male
+2016-04-01 03:03:19,2016-04-01 03:38:10,Chinatown Gate Plaza - Surface Rd. at Beach St.,42.351356,-71.059367,Boylston St / Washington St,42.352409,-71.062679,1185,Subscriber,1959,male
+2016-04-01 03:30:02,2016-04-01 03:47:07,Mayor Martin J Walsh - 28 State St,42.35892,-71.057629,West Broadway at Dorchester St,42.335693,-71.045859,698,Customer,1978,male
+2016-04-01 03:51:41,2016-04-01 03:54:47,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,Conway Park - Somerville Avenue,42.383405,-71.107593,1280,Subscriber,1993,male
+2016-04-01 03:57:14,2016-04-01 05:01:03,Central Square at Mass Ave / Essex St,42.36507,-71.1031,MIT at Mass Ave / Amherst St,42.3581,-71.093198,588,Subscriber,1988,male
+2016-04-01 04:04:24,2016-04-01 04:20:42,Central Square at Mass Ave / Essex St,42.36507,-71.1031,Somerville City Hall,42.386844,-71.09812,1081,Subscriber,,
+2016-04-01 04:07:27,2016-04-01 04:19:45,Egleston Square at Columbus Ave,42.315692,-71.098634,Northeastern U / North Parking Lot,42.341814,-71.090179,925,Subscriber,1977,male
+2016-04-01 04:22:10,2016-04-01 04:31:16,Prudential Center / Belvidere,42.345959,-71.082578,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,526,Customer,1970,male
+2016-04-01 04:40:42,2016-04-01 04:48:02,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,605,Subscriber,1968,male
+2016-04-01 04:54:14,2016-04-01 05:09:16,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,B.U. Central - 725 Comm. Ave.,42.350406,-71.108279,173,Customer,1970,male
+2016-04-01 05:53:44,2016-04-01 06:02:39,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,MIT at Mass Ave / Amherst St,42.3581,-71.093198,982,Customer,1977,male
+2016-04-01 05:56:57,2016-04-01 06:21:58,Union Square - Somerville,42.379637,-71.095319,Ruggles Station / Columbus Ave.,42.335911,-71.088496,821,Customer,1980,female
+2016-04-01 06:01:07,2016-04-01 06:06:28,Seaport Square - Seaport Blvd. at Boston Wharf,42.351205,-71.043983,Mayor Martin J Walsh - 28 State St,42.35892,-71.057629,1143,Customer,1986,male
+2016-04-01 06:05:54,2016-04-01 06:12:55,MIT Vassar St,42.355601213279265,-71.10394477844238,Lower Cambridgeport at Magazine St/Riverside Rd,42.356954,-71.113687,122,Subscriber,1990,female
+2016-04-01 06:06:29,2016-04-01 06:09:49,Beacon St at Washington / Kirkland,42.37842,-71.105668,Harvard University Gund Hall at Quincy St / Kirkland S,42.376369,-71.114025,733,Customer,1985,male
+2016-04-01 06:09:23,2016-04-01 06:18:28,Lower Cambridgeport at Magazine St/Riverside Rd,42.356954,-71.113687,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,243,Subscriber,1983,male
+2016-04-01 06:09:54,2016-04-01 06:13:06,Landmark Centre,42.343912,-71.102221,Longwood Ave / Binney St,42.338629,-71.1065,179,Subscriber,1984,male
+2016-04-01 06:14:43,2016-04-01 06:29:03,Ruggles Station / Columbus Ave.,42.335911,-71.088496,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,1215,Subscriber,1971,male
+2016-04-01 06:16:01,2016-04-01 06:37:26,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,TD Garden - Causeway at Portal Park #1,42.365942,-71.060515,143,Customer,1987,female
+2016-04-01 06:19:39,2016-04-01 06:35:11,Cross St. at Hanover St.,42.362811,-71.056067,Prudential Center / Belvidere,42.345959,-71.082578,936,Customer,1973,male
+2016-04-01 06:21:22,2016-04-01 06:37:20,TD Garden - Causeway at Portal Park #1,42.365942,-71.060515,South Station - 700 Atlantic Ave.,42.352175,-71.055547,1257,Customer,1950,male
+2016-04-01 06:22:31,2016-04-01 06:36:01,Nashua Street at Red Auerbach Way,42.36559770612416,-71.06424808502197,Prudential Center / Belvidere,42.345959,-71.082578,557,Subscriber,1961,male
+2016-04-01 06:23:17,2016-04-01 06:35:32,Nashua Street at Red Auerbach Way,42.36559770612416,-71.06424808502197,One Broadway / Kendall Sq at Main St / 3rd St,42.362613,-71.084105,614,Subscriber,1963,male
+2016-04-01 06:24:04,2016-04-01 06:33:37,TD Garden - Causeway at Portal Park #1,42.365942,-71.060515,Seaport Square - Seaport Blvd. at Boston Wharf,42.351205,-71.043983,1048,Subscriber,1958,male
+2016-04-01 06:24:12,2016-04-01 06:30:42,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,1223,Subscriber,1983,female
+2016-04-01 06:27:48,2016-04-01 06:38:53,Aquarium Station - 200 Atlantic Ave.,42.35977,-71.051601,CambridgeSide Galleria - CambridgeSide PL at Land Blvd,42.366981,-71.076472,1020,Customer,1966,male
+2016-04-01 06:29:06,2016-04-01 06:43:00,Aquarium Station - 200 Atlantic Ave.,42.35977,-71.051601,Back Bay / South End Station,42.34807412317439,-71.07657015323639,921,Customer,1972,male
+2016-04-01 06:32:17,2016-04-01 06:36:23,Charlestown - Warren St at Chelsea St,42.371848,-71.060292,TD Garden - Causeway at Portal Park #1,42.365942,-71.060515,1163,Customer,1960,male
+2016-04-01 06:32:55,2016-04-01 06:44:48,Back Bay / South End Station,42.34807412317439,-71.07657015323639,South Station - 700 Atlantic Ave.,42.352175,-71.055547,200,Subscriber,1989,female
+2016-04-01 06:33:14,2016-04-01 06:40:29,Tremont St. at Berkeley St.,42.345392,-71.069616,South Station - 700 Atlantic Ave.,42.352175,-71.055547,1174,Customer,1984,male
+2016-04-01 06:33:14,2016-04-01 06:44:55,Back Bay / South End Station,42.34807412317439,-71.07657015323639,South Station - 700 Atlantic Ave.,42.352175,-71.055547,1069,Subscriber,1984,female
+2016-04-01 06:34:40,2016-04-01 06:38:36,Charlestown - Warren St at Chelsea St,42.371848,-71.060292,TD Garden - Causeway at Portal Park #2,42.366222,-71.059914,767,Customer,1974,male
+2016-04-01 06:35:18,2016-04-01 06:44:41,Ink Block,42.345901,-71.063187,John F Fitzgerald - Surface Road at India Street,42.358155,-71.052163,826,Subscriber,1979,male
+2016-04-01 06:35:23,2016-04-01 06:49:53,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Bunker Hill Community College,42.37408991426522,-71.06905996799469,992,Customer,1982,male
+2016-04-01 06:37:08,2016-04-01 06:40:23,Lewis Wharf - Atlantic Ave.,42.363871,-71.050877,Rowes Wharf - Atlantic Ave,42.357143,-71.050699,996,Subscriber,1986,female
+2016-04-01 06:37:51,2016-04-01 06:54:45,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,42.378338,-71.048927,691,Subscriber,1988,male
+2016-04-01 06:40:28,2016-04-01 06:50:30,Charlestown - Main St at Austin St,42.375603,-71.064608,Faneuil Hall - Union St. at North St.,42.360613,-71.057452,171,Customer,1986,male
+2016-04-01 06:41:09,2016-04-01 06:57:14,Christian Science Plaza,42.343864,-71.085918,West Broadway at Dorchester St,42.335693,-71.045859,345,Subscriber,1992,male
+2016-04-01 06:43:27,2016-04-01 06:47:06,Harvard Law School at Mass Ave / Jarvis St,42.379011,-71.119945,Harvard Kennedy School at Bennett St / Eliot St,42.371196,-71.121473,1124,Customer,1980,male
+2016-04-01 06:44:29,2016-04-01 06:51:05,Beacon St at Washington / Kirkland,42.37842,-71.105668,Harvard Square at Mass Ave/ Dunster,42.373268,-71.118579,854,Subscriber,1988,female
+2016-04-01 06:45:00,2016-04-01 06:52:53,Cross St. at Hanover St.,42.362811,-71.056067,Seaport Square - Seaport Blvd. at Boston Wharf,42.351205,-71.043983,384,Customer,1989,male
+2016-04-01 06:45:03,2016-04-01 06:52:43,Lechmere Station at Cambridge St / First St,42.370677,-71.076529,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,697,Customer,1983,male
+2016-04-01 06:45:08,2016-04-01 06:55:45,Beacon St at Washington / Kirkland,42.37842,-71.105668,Ames St at Main St,42.3625,-71.08822,430,Subscriber,1992,male
+2016-04-01 06:46:10,2016-04-01 06:53:56,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,42.366621,-71.114214,Mt Auburn,42.37478628706384,-71.13320231437683,1168,Subscriber,1986,male
+2016-04-01 06:49:22,2016-04-01 06:53:39,South Station - 700 Atlantic Ave.,42.352175,-71.055547,Rowes Wharf - Atlantic Ave,42.357143,-71.050699,1144,Customer,1974,female
+2016-04-01 06:50:23,2016-04-01 06:59:25,Packard's Corner - Comm. Ave. at Brighton Ave.,42.352261,-71.123831,Longwood Ave / Binney St,42.338629,-71.1065,367,Subscriber,1981,male
+2016-04-01 06:51:15,2016-04-01 06:56:33,South Station - 700 Atlantic Ave.,42.352175,-71.055547,State Street at Channel Center,42.344137,-71.052608,527,Subscriber,1969,male
+2016-04-01 06:52:07,2016-04-01 07:03:29,Charlestown - Main St at Austin St,42.375603,-71.064608,John F Fitzgerald - Surface Road at India Street,42.358155,-71.052163,1241,Customer,1973,male
+2016-04-01 06:52:42,2016-04-01 07:04:10,Nashua Street at Red Auerbach Way,42.36559770612416,-71.06424808502197,South Station - 700 Atlantic Ave.,42.352175,-71.055547,34,Customer,1956,male
+2016-04-01 06:53:27,2016-04-01 06:56:35,South Station - 700 Atlantic Ave.,42.352175,-71.055547,Aquarium Station - 200 Atlantic Ave.,42.35977,-71.051601,1174,Customer,1983,male
+2016-04-01 06:54:00,2016-04-01 07:15:25,359 Broadway - Broadway at Fayette Street,42.370803,-71.104412,HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.,42.337171,-71.102797,338,Subscriber,1990,female
+2016-04-01 06:54:13,2016-04-01 07:00:34,TD Garden - Causeway at Portal Park #1,42.365942,-71.060515,Rowes Wharf - Atlantic Ave,42.357143,-71.050699,143,Customer,1980,male
+2016-04-01 06:54:43,2016-04-01 07:02:58,Cambridge Main Library at Broadway / Trowbridge St,42.373379,-71.111075,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,912,Subscriber,1989,male
+2016-04-01 06:55:41,2016-04-01 07:04:18,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,South Station - 700 Atlantic Ave.,42.352175,-71.055547,876,Customer,1958,male
+2016-04-01 06:55:51,2016-04-01 07:09:05,TD Garden - Causeway at Portal Park #1,42.365942,-71.060515,Seaport Hotel,42.348833,-71.041747,1181,Customer,1984,male
+2016-04-01 06:56:48,2016-04-01 06:59:59,Edwards Playground - Main Street & Eden Street,42.378965,-71.068607,Bunker Hill Community College,42.37408991426522,-71.06905996799469,930,Customer,1988,male
+2016-04-01 06:56:52,2016-04-01 07:05:30,West Broadway at Dorchester St,42.335693,-71.045859,South Station - 700 Atlantic Ave.,42.352175,-71.055547,397,Customer,1992,male
+2016-04-01 06:58:17,2016-04-01 07:15:52,Cambridge St - at Columbia St / Webster Ave,42.372969,-71.094445,Mayor Martin J Walsh - 28 State St,42.35892,-71.057629,828,Customer,1983,male
+2016-04-01 06:59:50,2016-04-01 07:13:10,Porter Square Station,42.387995,-71.119084,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,597,Customer,1974,female
+2016-04-01 06:59:54,2016-04-01 07:13:03,TD Garden - Causeway at Portal Park #2,42.366222,-71.059914,One Kendall Square at Hampshire St / Portland St,42.366277,-71.09169,1563,Customer,1977,male
+2016-04-01 07:00:42,2016-04-01 07:10:46,Charlestown - Main St at Austin St,42.375603,-71.064608,John F Fitzgerald - Surface Road at India Street,42.358155,-71.052163,267,Customer,1987,male
+2016-04-01 07:02:06,2016-04-01 07:14:47,Mayor Martin J Walsh - 28 State St,42.35892,-71.057629,Boylston St / Washington St,42.352409,-71.062679,1115,Customer,1959,male
+2016-04-01 07:03:03,2016-04-01 07:08:43,MIT Pacific St at Purrington St,42.35957320109044,-71.10129475593567,MIT Stata Center at Vassar St / Main St,42.3619622,-71.0920526,1205,Subscriber,1990,female
+2016-04-01 07:03:36,2016-04-01 07:13:29,Nashua Street at Red Auerbach Way,42.36559770612416,-71.06424808502197,The Esplanade - Beacon St. at Arlington St.,42.355596,-71.07278,1235,Customer,1965,male
+2016-04-01 07:04:27,2016-04-01 07:06:52,Linear Park - Mass. Ave. at Cameron Ave. ,42.397828,-71.130516,Davis Square,42.396969,-71.123024,1014,Customer,1985,male
+2016-04-01 07:05:19,2016-04-01 07:15:55,South Boston Library - 646 East Broadway,42.335741,-71.03877,South Station - 700 Atlantic Ave.,42.352175,-71.055547,282,Customer,1983,male
+2016-04-01 07:06:14,2016-04-01 07:22:30,Inman Square at Vellucci Plaza / Hampshire St,42.374035,-71.101427,Chinatown Gate Plaza - Surface Rd. at Beach St.,42.351356,-71.059367,1572,Customer,1979,male
+2016-04-01 07:07:57,2016-04-01 07:15:28,Tremont St. at Berkeley St.,42.345392,-71.069616,South Station - 700 Atlantic Ave.,42.352175,-71.055547,406,Customer,1974,male
+2016-04-01 07:08:41,2016-04-01 07:11:59,Rindge Avenue - O'Neill Library,42.392766,-71.129042,Davis Square,42.396969,-71.123024,252,Subscriber,1980,male

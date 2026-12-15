@@ -1,0 +1,100 @@
+bike_type,start_time,end_time,start_station,end_station,start_latitude,start_longitude,end_latitude,end_longitude,member_status
+electric_bike,2024-03-20 08:18:13,2024-03-20 08:28:36,South Station - 700 Atlantic Ave,Warren St at Chelsea St,42.352622747,-71.055692196,42.371848,-71.060292,member
+electric_bike,2024-03-11 22:45:35,2024-03-11 22:46:46,South Station - 700 Atlantic Ave,South Station - 700 Atlantic Ave,42.352238178,-71.055642247,42.352175,-71.055547,member
+classic_bike,2024-03-06 06:31:27,2024-03-06 06:46:41,South Station - 700 Atlantic Ave,Galileo Galilei Way at Fulkerson St/Binney St,42.352175,-71.055547,42.3664204,-71.0885418,member
+classic_bike,2024-03-13 06:34:26,2024-03-13 06:49:15,South Station - 700 Atlantic Ave,Galileo Galilei Way at Fulkerson St/Binney St,42.352175,-71.055547,42.3664204,-71.0885418,member
+electric_bike,2024-03-31 13:29:10,2024-03-31 13:37:54,South Station - 700 Atlantic Ave,Nashua Street at Red Auerbach Way,42.351907015,-71.055860758,42.365673,-71.064263,member
+classic_bike,2024-03-30 00:38:32,2024-03-30 00:59:22,South Station - 700 Atlantic Ave,Medford St at Charlestown BCYF,42.352175,-71.055547,42.380429474494896,-71.06055721676967,member
+classic_bike,2024-03-25 18:19:18,2024-03-25 18:26:54,South Station - 700 Atlantic Ave,Beacon St at Charles St,42.352175,-71.055547,42.356052,-71.069849,member
+electric_bike,2024-03-11 16:35:44,2024-03-11 16:59:10,South Station - 700 Atlantic Ave,Prudential Center - 101 Huntington Ave,42.352182865,-71.055553317,42.34652003998412,-71.08065776545118,casual
+classic_bike,2024-03-04 17:41:03,2024-03-04 17:47:57,Kendall T,Cambridge Dept. of Public Works -147 Hampshire St.,42.362427842912396,-71.08495473861694,42.37119727759414,-71.09759867191315,member
+classic_bike,2024-03-25 19:54:43,2024-03-25 19:57:17,Harrison Ave at Bennet St,Ink Block - Harrison Ave at Herald St,42.34942609892521,-71.06209959843909,42.345901,-71.063187,member
+classic_bike,2024-03-23 00:09:33,2024-03-23 00:58:11,Lewis Wharf at Atlantic Ave,Lewis Wharf at Atlantic Ave,42.363871,-71.050877,42.363871,-71.050877,casual
+electric_bike,2024-03-27 09:00:27,2024-03-27 09:01:25,Mass Ave at Albany St,Mass Ave at Albany St,42.361056328,-71.096766829,42.36135837662249,-71.09670273977825,member
+classic_bike,2024-03-19 13:01:41,2024-03-19 13:24:40,South Station - 700 Atlantic Ave,One Broadway / Kendall Sq at Main St / 3rd St,42.352175,-71.055547,42.36224178650923,-71.0831107199192,member
+electric_bike,2024-03-17 11:55:18,2024-03-17 11:58:15,University Park,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,42.362685919,-71.10008204,42.366426,-71.105495,member
+classic_bike,2024-03-18 17:10:04,2024-03-18 17:41:51,University Park,Green Street T Stop - Green St at Amory St,42.36264779118595,-71.10006093978882,42.310579,-71.107341,member
+electric_bike,2024-03-18 19:38:10,2024-03-18 19:44:06,South Station - 700 Atlantic Ave,Broadway T Stop,42.352330804,-71.055950046,42.343048583900966,-71.05803430091328,member
+electric_bike,2024-03-29 17:05:39,2024-03-29 17:18:22,Harrison Ave at Bennet St,Boylston St at Exeter St,42.349387288,-71.061676979,42.349589423682445,-71.0794677917329,member
+electric_bike,2024-03-08 13:29:25,2024-03-08 13:38:03,Alewife MBTA at Steel Place,Davis Square,42.39568758,-71.142731428,42.396969,-71.123024,member
+classic_bike,2024-03-13 16:39:53,2024-03-13 17:01:51,Alewife MBTA at Steel Place,Davis Square,42.395588457167094,-71.14260613918304,42.396969,-71.123024,member
+electric_bike,2024-03-07 08:00:33,2024-03-07 08:05:18,South Station - 700 Atlantic Ave,Fan Pier,42.352099061,-71.055592537,42.3533905070523,-71.04457139968872,member
+electric_bike,2024-03-27 20:25:47,2024-03-27 21:35:11,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,,42.326614261,-71.066499472,42.33,-71.08,casual
+classic_bike,2024-03-03 13:59:26,2024-03-04 14:59:05,Alewife MBTA at Steel Place,,42.395588457167094,-71.14260613918304,,,casual
+classic_bike,2024-03-22 12:40:16,2024-03-22 12:56:34,Cambridge Dept. of Public Works -147 Hampshire St.,Union Square East,42.37119727759414,-71.09759867191315,42.380078,-71.090098,member
+electric_bike,2024-03-31 20:21:37,2024-03-31 20:27:40,Cambridge Dept. of Public Works -147 Hampshire St.,Union Square East,42.371247411,-71.097674131,42.380078,-71.090098,member
+electric_bike,2024-03-02 21:22:17,2024-03-02 21:32:03,Mattapan Library,Ashmont T Stop,42.277597785,-71.093296289,42.2856944,-71.0641389,member
+classic_bike,2024-03-06 07:36:26,2024-03-06 07:51:25,University Park,Longwood Ave at Binney St,42.36264779118595,-71.10006093978882,42.338629,-71.1065,member
+classic_bike,2024-03-03 13:09:01,2024-03-03 13:15:37,South Station - 700 Atlantic Ave,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.352175,-71.055547,42.351586001198456,-71.04569256305693,member
+classic_bike,2024-03-13 07:33:12,2024-03-13 07:38:40,South Station - 700 Atlantic Ave,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,42.352175,-71.055547,42.351586001198456,-71.04569256305693,member
+classic_bike,2024-03-03 15:03:48,2024-03-03 16:36:21,South Station - 700 Atlantic Ave,Surface Rd at Summer St,42.352175,-71.055547,42.35294569782581,-71.05656400803126,casual
+electric_bike,2024-03-07 17:34:02,2024-03-07 17:36:43,Harrison Ave at Bennet St,Surface Rd at Summer St,42.349447608,-71.062134981,42.35294569782581,-71.05656400803126,member
+electric_bike,2024-03-29 15:25:26,2024-03-29 15:32:00,Lansdowne T Stop,Commonwealth Ave at Agganis Way,42.347397804,-71.100146055,42.35169201885973,-71.11903488636017,member
+electric_bike,2024-03-14 15:45:48,2024-03-14 15:49:13,University Park,Ames St at Main St,42.362838864,-71.100068212,42.3625,-71.08822,member
+classic_bike,2024-03-07 11:15:33,2024-03-07 11:30:26,University Park,Morgan Ave at North First St,42.36264779118595,-71.10006093978882,42.37197725963389,-71.07585847383234,member
+electric_bike,2024-03-13 14:08:23,2024-03-13 14:16:57,Kendall T,Christian Science Plaza - Massachusetts Ave at Westland Ave,42.362229228,-71.085538864,42.3436658245146,-71.08582377433777,member
+classic_bike,2024-03-11 07:30:34,2024-03-11 07:42:00,Harrison Ave at Bennet St,Seaport Square - Seaport Blvd at Northern Ave,42.34942609892521,-71.06209959843909,42.35148193460858,-71.04436084628105,member
+electric_bike,2024-03-02 10:01:01,2024-03-02 10:07:23,Kendall T,Government Center - Cambridge St at Court St,42.36245048,-71.085118771,42.3598253979878,-71.05979576244862,member
+classic_bike,2024-03-30 14:41:57,2024-03-30 14:47:29,University Park,MIT at Mass Ave / Amherst St,42.36264779118595,-71.10006093978882,42.3581,-71.093198,member
+classic_bike,2024-03-25 15:03:38,2024-03-25 15:12:17,South Station - 700 Atlantic Ave,Valenti Way at Haverhill St,42.352175,-71.055547,42.36473898691789,-71.05934903025626,member
+classic_bike,2024-03-16 16:46:34,2024-03-16 17:00:12,South Station - 700 Atlantic Ave,Valenti Way at Haverhill St,42.352175,-71.055547,42.36473898691789,-71.05934903025626,casual
+classic_bike,2024-03-16 16:46:57,2024-03-16 16:59:40,South Station - 700 Atlantic Ave,Valenti Way at Haverhill St,42.352175,-71.055547,42.36473898691789,-71.05934903025626,casual
+classic_bike,2024-03-15 18:26:10,2024-03-15 18:28:02,University Park,Central Square at Mass Ave / Essex St,42.36264779118595,-71.10006093978882,42.36507,-71.1031,member
+classic_bike,2024-03-18 11:42:43,2024-03-18 11:55:09,Kendall T,Harvard Square at Mass Ave/ Dunster,42.362427842912396,-71.08495473861694,42.373268,-71.118579,member
+classic_bike,2024-03-15 14:31:40,2024-03-15 14:36:10,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-03-18 21:58:13,2024-03-18 22:02:05,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-03-04 09:46:04,2024-03-04 09:50:21,Cambridge Dept. of Public Works -147 Hampshire St.,One Kendall Square at Hampshire St / Portland St,42.37119727759414,-71.09759867191315,42.366277,-71.09169,member
+classic_bike,2024-03-10 15:05:44,2024-03-10 15:09:53,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-03-22 22:45:51,2024-03-22 22:49:00,Cambridge Dept. of Public Works -147 Hampshire St.,One Kendall Square at Hampshire St / Portland St,42.37119727759414,-71.09759867191315,42.366277,-71.09169,member
+classic_bike,2024-03-05 09:47:42,2024-03-05 09:50:54,Kendall T,One Kendall Square at Hampshire St / Portland St,42.362427842912396,-71.08495473861694,42.366277,-71.09169,member
+classic_bike,2024-03-15 12:06:38,2024-03-15 12:10:27,Cambridge Dept. of Public Works -147 Hampshire St.,One Kendall Square at Hampshire St / Portland St,42.37119727759414,-71.09759867191315,42.366277,-71.09169,member
+electric_bike,2024-03-21 14:11:51,2024-03-21 15:47:41,Broadway St at Mt Pleasant St,Medford Sq - Riverside Ave at River St,42.386104584,-71.078263044,42.417724,-71.108102,member
+classic_bike,2024-03-21 16:56:05,2024-03-21 16:59:26,Kendall T,MIT Stata Center at Vassar St / Main St,42.362427842912396,-71.08495473861694,42.3621312344991,-71.09115600585936,member
+classic_bike,2024-03-21 09:11:47,2024-03-21 09:20:41,Cambridge Dept. of Public Works -147 Hampshire St.,MIT Stata Center at Vassar St / Main St,42.37119727759414,-71.09759867191315,42.3621312344991,-71.09115600585936,member
+electric_bike,2024-03-18 08:51:47,2024-03-18 09:00:45,University Park,Cambridge Main Library at Broadway / Trowbridge St,42.362633348,-71.100058198,42.373379,-71.111075,member
+classic_bike,2024-03-22 22:59:52,2024-03-22 23:04:14,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.35169201885973,-71.11903488636017,42.34960945333059,-71.10391523698127,member
+classic_bike,2024-03-02 13:01:55,2024-03-02 13:09:08,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.35169201885973,-71.11903488636017,42.34960945333059,-71.10391523698127,member
+electric_bike,2024-03-20 12:15:38,2024-03-20 12:19:39,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.351729631,-71.11909306,42.34960945333059,-71.10391523698127,casual
+electric_bike,2024-03-27 17:22:15,2024-03-27 17:27:14,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.35176909,-71.118950009,42.34960945333059,-71.10391523698127,casual
+classic_bike,2024-03-08 11:29:18,2024-03-08 11:35:50,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.35169201885973,-71.11903488636017,42.34960945333059,-71.10391523698127,member
+classic_bike,2024-03-04 10:35:20,2024-03-04 10:44:44,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.35169201885973,-71.11903488636017,42.34960945333059,-71.10391523698127,member
+electric_bike,2024-03-29 15:48:50,2024-03-29 15:53:37,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.351699829,-71.118930936,42.34960945333059,-71.10391523698127,member
+classic_bike,2024-03-20 08:10:58,2024-03-20 08:16:33,Commonwealth Ave at Agganis Way,700 Commonwealth Ave.,42.35169201885973,-71.11903488636017,42.34960945333059,-71.10391523698127,member
+electric_bike,2024-03-29 00:59:55,2024-03-29 01:03:12,Mass Ave at Hadley/Walden,Grove St at Community Path,42.391174912,-71.12258327,42.396386809455,-71.12011306006025,member
+classic_bike,2024-03-14 08:17:40,2024-03-14 08:40:17,Elm St at White St,Smith Pl at Wilson Rd,42.38952436305763,-71.11694140364307,42.39239749145834,-71.15058331757609,member
+classic_bike,2024-03-27 10:40:42,2024-03-27 10:47:37,South Boston Library - 646 E Broadway,State Street at Channel Center,42.335741,-71.03877,42.344137,-71.052608,member
+classic_bike,2024-03-21 16:30:53,2024-03-21 16:40:34,Galileo Galilei Way at Fulkerson St/Binney St,Washington St @ New Washington St (Temp Winter Station),42.3664204,-71.0885418,42.38103731531107,-71.08709779349738,member
+classic_bike,2024-03-01 17:08:13,2024-03-01 17:16:34,Galileo Galilei Way at Fulkerson St/Binney St,Washington St @ New Washington St (Temp Winter Station),42.3664204,-71.0885418,42.38103731531107,-71.08709779349738,member
+classic_bike,2024-03-16 13:47:47,2024-03-16 13:55:02,Mass Ave at Hadley/Walden,30 Dane St,42.39120971915856,-71.12260755160605,42.38100143038052,-71.10402522613185,member
+classic_bike,2024-03-20 20:38:46,2024-03-20 20:59:26,University Park,Chinatown Gate Plaza,42.36264779118595,-71.10006093978882,42.351356,-71.059367,member
+electric_bike,2024-03-11 07:58:45,2024-03-11 08:01:07,Union Square - Brighton Ave at Cambridge St,Harvard Ave at Brainerd Rd,42.353428721,-71.137279391,42.34953016890375,-71.13022770741735,member
+classic_bike,2024-03-27 12:52:44,2024-03-27 13:14:37,Commonwealth Ave at Agganis Way,Boylston St at Massachusetts Ave,42.35169201885973,-71.11903488636017,42.34740620525209,-71.08678414955648,casual
+electric_bike,2024-03-09 11:50:48,2024-03-09 11:59:24,Commonwealth Ave at Agganis Way,Boylston St at Massachusetts Ave,42.351680636,-71.119053245,42.34740620525209,-71.08678414955648,member
+electric_bike,2024-03-04 12:36:49,2024-03-04 12:45:41,Innovation Lab - 125 Western Ave at Batten Way,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,42.36368978,-71.124573946,42.377945,-71.116865,member
+classic_bike,2024-03-20 17:53:24,2024-03-20 17:56:41,Burlington Ave at Brookline Ave,Park Dr at Buswell St,42.345733,-71.100694,42.347241,-71.105301,member
+electric_bike,2024-03-03 19:12:48,2024-03-03 19:47:12,Harrison Ave at Bennet St,Tremont St at W. Dedham St,42.349129319,-71.062022686,42.34254913737952,-71.07421449387857,member
+electric_bike,2024-03-10 14:02:44,2024-03-10 15:28:38,Lesley University,Lesley University,42.386461854,-71.119084597,42.38674802045056,-71.11901879310608,member
+electric_bike,2024-03-09 11:57:16,2024-03-09 12:17:40,Nashua Street at Red Auerbach Way,South Boston Library - 646 E Broadway,42.365728974,-71.064457297,42.335741,-71.03877,member
+classic_bike,2024-03-25 19:21:23,2024-03-25 19:27:11,Fan Pier,Surface Rd at India St,42.3533905070523,-71.04457139968872,42.358155,-71.052163,casual
+classic_bike,2024-03-14 14:38:08,2024-03-14 14:44:09,Washington St at Melnea Cass Blvd,Forsyth St at Huntington Ave,42.332817,-71.081198,42.339202,-71.090511,member
+classic_bike,2024-03-16 23:41:48,2024-03-16 23:53:49,Lesley University,955 Mass Ave,42.38674802045056,-71.11901879310608,42.36895180540729,-71.10998779535294,member
+electric_bike,2024-03-31 11:29:09,2024-03-31 11:34:27,Alewife Station at Russell Field,55 Wheeler Street,42.396045804,-71.139398217,42.390821,-71.143946,member
+classic_bike,2024-03-16 16:55:09,2024-03-16 17:02:41,Museum of Science,Charles Circle - Charles St at Cambridge St,42.36769018024484,-71.07116281986237,42.36079296858265,-71.07118962337152,member
+classic_bike,2024-03-30 18:33:43,2024-03-30 19:00:59,Union Square - Brighton Ave at Cambridge St,Arch St at Franklin St,42.353334,-71.137313,42.355335019412564,-71.0582291708306,member
+classic_bike,2024-03-14 18:57:37,2024-03-14 19:32:54,Cambridge Dept. of Public Works -147 Hampshire St.,Seaport Blvd at Sleeper St,42.37119727759414,-71.09759867191315,42.35317809186252,-71.04817356923377,member
+classic_bike,2024-03-08 14:52:45,2024-03-08 15:18:08,Burlington Ave at Brookline Ave,Cross St at Hanover St,42.345733,-71.100694,42.362811,-71.056067,member
+classic_bike,2024-03-19 16:05:55,2024-03-19 16:12:34,Kendall T,Nashua Street at Red Auerbach Way,42.362427842912396,-71.08495473861694,42.365673,-71.064263,member
+electric_bike,2024-03-20 16:05:19,2024-03-20 16:15:30,Kendall T,Nashua Street at Red Auerbach Way,42.362176895,-71.085410476,42.365673,-71.064263,member
+classic_bike,2024-03-21 16:17:00,2024-03-21 16:27:06,Galileo Galilei Way at Fulkerson St/Binney St,Nashua Street at Red Auerbach Way,42.3664204,-71.0885418,42.365673,-71.064263,member
+classic_bike,2024-03-06 15:38:01,2024-03-06 15:57:01,University Park,Nashua Street at Red Auerbach Way,42.36264779118595,-71.10006093978882,42.365673,-71.064263,member
+electric_bike,2024-03-18 16:44:16,2024-03-18 16:56:33,University Park,Nashua Street at Red Auerbach Way,42.36266315,-71.100113988,42.365673,-71.064263,member
+electric_bike,2024-03-29 17:35:41,2024-03-29 17:44:49,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,Nashua Street at Red Auerbach Way,42.378297329,-71.048463821,42.365673,-71.064263,member
+classic_bike,2024-03-17 16:01:45,2024-03-17 16:33:34,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Nashua Street at Red Auerbach Way,42.326599,-71.066498,42.365673,-71.064263,member
+classic_bike,2024-03-27 11:36:44,2024-03-27 11:58:28,Kenmore Square,Nashua Street at Red Auerbach Way,42.348706,-71.097009,42.365673,-71.064263,member
+classic_bike,2024-03-22 15:11:48,2024-03-22 15:24:47,Mass Ave at Albany St,Nashua Street at Red Auerbach Way,42.36135837662249,-71.09670273977825,42.365673,-71.064263,member
+classic_bike,2024-03-23 13:23:14,2024-03-23 13:49:45,Lewis Wharf at Atlantic Ave,Nashua Street at Red Auerbach Way,42.363871,-71.050877,42.365673,-71.064263,casual
+classic_bike,2024-03-23 13:22:59,2024-03-23 13:49:42,Lewis Wharf at Atlantic Ave,Nashua Street at Red Auerbach Way,42.363871,-71.050877,42.365673,-71.064263,casual
+electric_bike,2024-03-05 21:22:58,2024-03-05 21:28:11,Union Square - Brighton Ave at Cambridge St,Brighton Center - Washington St at Cambridge St,42.353384852,-71.137280703,42.34894857235593,-71.15027189254761,member
+electric_bike,2024-03-26 15:28:56,2024-03-26 15:33:34,Commonwealth Ave at Agganis Way,Union Square - Brighton Ave at Cambridge St,42.351693749,-71.119001389,42.353334,-71.137313,member
+classic_bike,2024-03-20 08:29:31,2024-03-20 08:32:45,Washington St at Melnea Cass Blvd,Washington St at Rutland St,42.332817,-71.081198,42.338514601785995,-71.07404083013535,member
+electric_bike,2024-03-20 13:34:40,2024-03-20 13:41:12,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,Albany St at E. Brookline St,42.326594472,-71.066467881,42.33664795427071,-71.0689445958451,member

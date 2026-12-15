@@ -1,5 +1,6 @@
 # the csv's are too big for github, only push the zips to github
-*.csv
+/data/**/*.csv
+/data_subset/**/*.csv
 
 # stupid files macs add - auden
 .DS_Store
