@@ -152,16 +152,25 @@ $ ./process file1.csv file2.csv file3.csv
 $ ./process data_directory
 ```
 
-To load the processed CSVs in MySQL Workbench, run [database_setup.sql](./mySql/database_setup.sql) first, then execute the entire [database_load_data.sql](./mySql/database_load_data.sql) file with `LOAD DATA LOCAL INFILE` enabled. It imports the listed CSVs and calls a stored procedure to populate the tables. Unnamed station endpoints are assigned an `Unknown station` placeholder. The file list covers the CSVs currently in `data_processed`; update it if that set changes.
+On Windows (PowerShell, from the repository root), unzip the data and run `process_data.py` directly. Some 2024–2025 zips contain macOS `__MACOSX/._*.csv` metadata files that the processor cannot read, so extract with Python and skip them:
+
+```
+python -c "import zipfile,glob; [zipfile.ZipFile(z).extractall('data_csv', [n for n in zipfile.ZipFile(z).namelist() if not n.startswith('__MACOSX')]) for z in glob.glob('data/*/*.zip')]"
+python process_data.py data_csv
+```
+
+To load the processed CSVs in MySQL Workbench, run [database_setup.sql](./mySql/database_setup.sql) first, then execute the entire [database_load_data.sql](./mySql/database_load_data.sql) file with `LOAD DATA LOCAL INFILE` enabled (Edit Connection > Advanced > Others: `OPT_LOCAL_INFILE=1`). Also make sure that your DBMS connection read timeout interval is increased from 30 seconds. There is a lot of data being processed so it takes time. On my machine, it took about 20 minutes. Additionally, make sure that safe mode is off so that the procedure can write to the database. The CSV paths in it are absolute; replace the folder prefix before `data_processed/` with your own path, using forward slashes. The file imports the listed CSVs and calls a stored procedure to populate the tables. Unnamed station endpoints are assigned an `Unknown station` placeholder. The file list covers the CSVs currently in `data_processed`; update it if that set changes.
 
 
 ## Helpful Queries
 
+The queries below are in [interesting_queries.sql](./mySql/interesting_queries.sql).
+
 **the following qeuries used the data sample from data_test*
 
-### 1. Fetch Most Recent Station Locations
+### 1. What is the most recent location for each station?
 
-Reports each station's most recent known latitude and longitude.
+Reports the latitude and longitude most recently added for each station.
 
 ```sql
 SELECT
@@ -199,51 +208,9 @@ ORDER BY s.station_name;
 | 10 | 300 Summer St | 42.349784 | -71.048935 | 2025-03-22 17:59:45 |
 | ...|
 
-### 2. Fetch Station Traffic for 2024
+### 2. What does gender ridership look like before 2020?
 
-Fetch station names and the number of rides starting or ending at each station during 2024.
-
-```sql
-SELECT
-  s.station_id,
-  s.station_name,
-  COUNT(*) AS ride_count
-FROM station AS s
-JOIN (
-  SELECT start_station_id AS station_id
-  FROM ride
-  WHERE start_time >= '2024-01-01'
-    AND start_time < '2025-01-01'
-  UNION ALL
-  SELECT end_station_id AS station_id
-  FROM ride
-  WHERE end_time >= '2024-01-01'
-    AND end_time < '2025-01-01'
-) AS station_traffic
-  ON station_traffic.station_id = s.station_id
-GROUP BY s.station_id, s.station_name
-ORDER BY ride_count DESC, s.station_name;
-```
-
-#### Results
-
-| station_id | station_name | ride_count |
-|---|---|---|
-| 481 | Nashua Street at Red Auerbach Way | 67 |
-| 44 | Ames St at Main St | 59 |
-| 247 | Davis Square | 49 |
-| 208 | Commonwealth Ave at Agganis Way | 48 |
-| 700 | Washington St at Rutland St | 43 |
-| 395 | Kendall T | 41 |
-| 453 | Maverick St at Massport Path | 41 |
-| 419 | Longwood Ave at Binney St | 40 |
-| 593 | South Station - 700 Atlantic Ave | 38 |
-| 458 | Medford Sq - Riverside Ave at River St | 36 |
-| ...|
-
-### 3. Compare Gender Ridership Before 2020
-
-Compare male and female ridership
+Compares male and female ridership. Gender was only recorded before 2020; `NULL` means no gender was recorded for the ride.
 
 ```sql
 SELECT
@@ -263,9 +230,9 @@ ORDER BY ride_count DESC;
 | female | 1132 |
 | NULL | 904 |
 
-### 4. Compare Age Ridership Before 2020
+### 3. How does age ridership compare in 2019?
 
-Compare different aged riders during 2019.
+Groups 2019 rides into age ranges using each rider's birth year. `Other` covers ages under 18.
 
 ```sql
 SELECT
@@ -299,9 +266,9 @@ ORDER BY MIN(YEAR(r.start_time) - r.birth_year);
 | 55-64 | 64 |
 | 65+ | 6 |
 
-### 5. Find the Most Popular Routes
+### 4. What are the 100 most popular routes?
 
-Reports the busiest start-and-end station pairs, useful for identifying common travel corridors.
+Reports the busiest start-and-end station pairs and their average trip length, useful for identifying common travel corridors.
 
 ```sql
 SELECT
@@ -321,7 +288,7 @@ ORDER BY ride_count DESC
 LIMIT 100;
 ```
 
-##### Results
+#### Results
 
 | start_station | end_station | ride_count | average_minutes |
 |---|---|---|---|
@@ -337,9 +304,9 @@ LIMIT 100;
 | One Kendall Square at Hampshire St / Portland St | Ames St at Main St | 19 | 3.4 |
 | ... |
 
-### 6. Compare Usage by Hour and Rider Type
+### 5. What is the usage by hour and rider type and how does it compare?
 
-Shows how member and casual ridership varies by hour of the day.
+Shows how ridership for each rider type varies by hour of the day. Rider type labels changed over time: members appear as `Member` (2011–2014), `Subscriber` (2015–March 2023), and `member` (April 2023 on); casual riders appear as `Casual`, `Customer`, and `casual`.
 
 ```sql
 SELECT
@@ -353,7 +320,7 @@ GROUP BY HOUR(r.start_time), rt.rider_type_name
 ORDER BY start_hour, ride_count DESC;
 ```
 
-##### Results
+#### Results
 
 | start_hour | rider_type_name | ride_count |
 |---|---|---|
@@ -369,45 +336,39 @@ ORDER BY start_hour, ride_count DESC;
 | 2 | Customer | 97 |
 | ... |
 
-### 7. Rank Station Traffic for 2024
+### 6. What does ranked station traffic for 2024 look like?
 
-Combines starting and ending rides, totals traffic per station, joins station names, and ranks stations by 2024 activity.
+Combines rides starting and ending at each station in 2024, totals the traffic per station, joins station names, and ranks the stations by activity.
 
 ```sql
-WITH station_traffic AS (
-  SELECT start_station_id AS station_id
-  FROM ride
-  WHERE start_time >= '2024-01-01'
-    AND start_time < '2025-01-01'
-
-  UNION ALL
-
-  SELECT end_station_id AS station_id
-  FROM ride
-  WHERE end_time >= '2024-01-01'
-    AND end_time < '2025-01-01'
-),
-traffic_totals AS (
+SELECT
+  s.station_id,
+  s.station_name,
+  traffic_totals.ride_count,
+  DENSE_RANK() OVER (ORDER BY traffic_totals.ride_count DESC) AS traffic_rank
+FROM (
   SELECT station_id, COUNT(*) AS ride_count
-  FROM station_traffic
+  FROM (
+    SELECT start_station_id AS station_id
+    FROM ride
+    WHERE start_time >= '2024-01-01'
+      AND start_time < '2025-01-01'
+
+    UNION ALL
+
+    SELECT end_station_id AS station_id
+    FROM ride
+    WHERE end_time >= '2024-01-01'
+      AND end_time < '2025-01-01'
+  ) AS station_traffic
   GROUP BY station_id
-),
-ranked_stations AS (
-  SELECT
-    s.station_id,
-    s.station_name,
-    t.ride_count,
-    DENSE_RANK() OVER (ORDER BY t.ride_count DESC) AS traffic_rank
-  FROM traffic_totals AS t
-  JOIN station AS s
-    ON s.station_id = t.station_id
-)
-SELECT station_id, station_name, ride_count, traffic_rank
-FROM ranked_stations
-ORDER BY traffic_rank, station_name;
+) AS traffic_totals
+JOIN station AS s
+  ON s.station_id = traffic_totals.station_id
+ORDER BY traffic_rank, s.station_name;
 ```
 
-##### Results
+#### Results
 
 | station_id | station_name | ride_count | traffic_rank |
 |---|---|---|---|
@@ -423,51 +384,47 @@ ORDER BY traffic_rank, station_name;
 | 458 | Medford Sq - Riverside Ave at River St | 36 | 9 |
 | ... |
 
-### 8. Find Bike Types with Above-Average Ride Duration
+### 7. How many rides have above-average ride duration for each bike type?
 
-Joins ride, bike, and bike type records, calculates the average ride duration for each bike type, and compares it with the database-wide average.
+Joins rides to their bike type and compares each ride with the database-wide average ride duration, which is calculated once in a subquery. For every bike type it reports how many rides, and what percentage of its rides, are longer than that average, along with the type's own average. Bike types were only recorded from April 2023 on, so earlier rides are `unknown`.
 
 ```sql
 SELECT
   bt.bike_type_name,
   COUNT(*) AS ride_count,
-  ROUND(AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)), 1) AS average_minutes
+  SUM(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time) > overall.average_minutes)
+    AS above_average_rides,
+  ROUND(100 * SUM(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time) > overall.average_minutes)
+    / COUNT(*), 1) AS pct_above_average,
+  ROUND(AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)), 1) AS average_minutes,
+  ROUND(overall.average_minutes, 1) AS overall_average_minutes
 FROM ride AS r
-JOIN bike AS b
-  ON b.bike_id = r.bike_id
 JOIN bikeType AS bt
   ON bt.bike_type_id = r.bike_type_id
-WHERE r.end_time >= r.start_time
-GROUP BY bt.bike_type_id, bt.bike_type_name
-HAVING AVG(TIMESTAMPDIFF(MINUTE, r.start_time, r.end_time)) > (
-  SELECT AVG(TIMESTAMPDIFF(MINUTE, start_time, end_time))
+CROSS JOIN (
+  SELECT AVG(TIMESTAMPDIFF(MINUTE, start_time, end_time)) AS average_minutes
   FROM ride
   WHERE end_time >= start_time
-)
-ORDER BY average_minutes DESC;
+) AS overall
+WHERE r.end_time >= r.start_time
+GROUP BY bt.bike_type_id, bt.bike_type_name, overall.average_minutes
+ORDER BY pct_above_average DESC;
 ```
 
-##### Results
+#### Results
 
-| bike_type_name | ride_count | average_minutes |
-|---|---|---|
-| unknown | 10081 | 100.2 |
+| bike_type_name | ride_count | above_average_rides | pct_above_average | average_minutes | overall_average_minutes |
+|---|---|---|---|---|---|
+| docked_bike | 792 | 26 | 3.3 | 74.7 | 78.5 |
+| unknown | 10081 | 162 | 1.6 | 100.2 | 78.5 |
+| classic_bike | 2373 | 36 | 1.5 | 17.9 | 78.5 |
+| electric_bike | 1092 | 12 | 1.1 | 13.6 | 78.5 |
 
-### 9. Compare Monthly Rider-Type Distribution
+### 8. How does the rider-type distribution change each month?
 
-Uses monthly aggregation and window functions to show each rider type's ride count and percentage of all rides for that month.
+Uses monthly aggregation and window functions to show each rider type's ride count and percentage of all rides for each month of 2024.
 
 ```sql
-WITH monthly_totals AS (
-  SELECT
-    DATE_FORMAT(r.start_time, '%Y-%m') AS ride_month,
-    r.rider_type_id,
-    COUNT(*) AS ride_count
-  FROM ride AS r
-  WHERE r.start_time >= '2024-01-01'
-    AND r.start_time < '2025-01-01'
-  GROUP BY DATE_FORMAT(r.start_time, '%Y-%m'), r.rider_type_id
-)
 SELECT
   m.ride_month,
   rt.rider_type_name,
@@ -481,13 +438,22 @@ SELECT
     ),
     1
   ) AS percent_of_month
-FROM monthly_totals AS m
+FROM (
+  SELECT
+    DATE_FORMAT(r.start_time, '%Y-%m') AS ride_month,
+    r.rider_type_id,
+    COUNT(*) AS ride_count
+  FROM ride AS r
+  WHERE r.start_time >= '2024-01-01'
+    AND r.start_time < '2025-01-01'
+  GROUP BY DATE_FORMAT(r.start_time, '%Y-%m'), r.rider_type_id
+) AS m
 JOIN riderType AS rt
   ON rt.rider_type_id = m.rider_type_id
 ORDER BY m.ride_month, percent_of_month DESC;
 ```
 
-##### Results
+#### Results
 
 | ride_month | rider_type_name | ride_count | monthly_ride_count | percent_of_month |
 |---|---|---|---|---|
