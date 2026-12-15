@@ -6,3 +6,5 @@
 
 # extra backups for mysql files
 *.bak
+
+backup.sql
