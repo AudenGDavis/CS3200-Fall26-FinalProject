@@ -1,3 +1,4 @@
+
 DROP DATABASE IF EXISTS blue_bike;
 CREATE DATABASE  IF NOT EXISTS blue_bike;
 USE blue_bike;
@@ -62,7 +63,7 @@ CREATE TABLE ride (
   bike_id INT,
   bike_type_id INT NOT NULL,
   rider_type_id INT NOT NULL,
-  zipcode VARCHAR(10),
+  zipcode VARCHAR(32),
   gender ENUM("male", "female"),
   CONSTRAINT fk_start_station FOREIGN KEY (start_station_id) REFERENCES station (station_id),
   CONSTRAINT fk_end_station FOREIGN KEY (end_station_id) REFERENCES station (station_id),
