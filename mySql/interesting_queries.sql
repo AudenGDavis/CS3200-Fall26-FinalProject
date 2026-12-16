@@ -1,6 +1,6 @@
 USE blue_bike;
 
--- What is the most recently added location for each station?
+-- Query 1: What is the most recently added location for each station?
 SELECT
   s.station_id,
   s.station_name,
@@ -19,7 +19,7 @@ WHERE sc.moved_as_of = (
 )
 ORDER BY s.station_name;
 
--- What does gender ridership look like before 2020?
+-- Query 2: What does gender ridership look like before 2020?
 SELECT
   r.gender,
   COUNT(*) AS ride_count
@@ -28,7 +28,7 @@ WHERE r.start_time < '2020-01-01'
 GROUP BY r.gender
 ORDER BY ride_count DESC;
 
--- How does age ridership compare in 2019?
+-- Query 3: How does age ridership compare in 2019?
 SELECT
   CASE
     WHEN YEAR(r.start_time) - r.birth_year BETWEEN 18 AND 24 THEN '18-24'
@@ -47,7 +47,7 @@ WHERE r.start_time >= '2019-01-01'
 GROUP BY age_range
 ORDER BY MIN(YEAR(r.start_time) - r.birth_year);
 
--- What are the 100 most popular routes?
+-- Query 4: What are the 100 most popular routes?
 SELECT
   start_station.station_name AS start_station,
   end_station.station_name AS end_station,
@@ -64,7 +64,7 @@ HAVING COUNT(*) >= 1
 ORDER BY ride_count DESC
 LIMIT 100;
 
--- What is the usage by hour and rider type and how does it compare?
+-- Query 5: What is the usage by hour and rider type and how does it compare?
 SELECT
   HOUR(r.start_time) AS start_hour,
   rt.rider_type_name,
@@ -75,7 +75,7 @@ JOIN riderType AS rt
 GROUP BY HOUR(r.start_time), rt.rider_type_name
 ORDER BY start_hour, ride_count DESC;
 
--- What does ranked station traffic for 2024 look like?
+-- Query 6: What does ranked station traffic for 2024 look like?
 SELECT
   s.station_id,
   s.station_name,
@@ -102,7 +102,7 @@ JOIN station AS s
   ON s.station_id = traffic_totals.station_id
 ORDER BY traffic_rank, s.station_name;
 
--- How many rides have above-average ride duration for each bike type?
+-- Query 7: How many rides have above-average ride duration for each bike type?
 SELECT
   bt.bike_type_name,
   COUNT(*) AS ride_count,
@@ -124,7 +124,7 @@ WHERE r.end_time >= r.start_time
 GROUP BY bt.bike_type_id, bt.bike_type_name, overall.average_minutes
 ORDER BY pct_above_average DESC;
 
--- How does the rider-type distribution change each month?
+-- Query 8: How does the rider-type distribution change each month?
 SELECT
   m.ride_month,
   rt.rider_type_name,
